@@ -1622,282 +1622,6 @@
                       },
                       {
                         "category": "product_version",
-                        "name": "4.0.0-alpha.3",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.3",
-                          "product_id": "@loopback/rest@4.0.0-alpha.3",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.3:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.3"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.4",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.4",
-                          "product_id": "@loopback/rest@4.0.0-alpha.4",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.4:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.4"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.5",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.5",
-                          "product_id": "@loopback/rest@4.0.0-alpha.5",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.5:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.5"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.6",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.6",
-                          "product_id": "@loopback/rest@4.0.0-alpha.6",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.6:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.6"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.7",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.7",
-                          "product_id": "@loopback/rest@4.0.0-alpha.7",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.7:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.7"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.8",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.8",
-                          "product_id": "@loopback/rest@4.0.0-alpha.8",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.8:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.8"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.9",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.9",
-                          "product_id": "@loopback/rest@4.0.0-alpha.9",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.9:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.9"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.10",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.10",
-                          "product_id": "@loopback/rest@4.0.0-alpha.10",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.10:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.10"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.11",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.11",
-                          "product_id": "@loopback/rest@4.0.0-alpha.11",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.11:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.11"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.12",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.12",
-                          "product_id": "@loopback/rest@4.0.0-alpha.12",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.12:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.12"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.13",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.13",
-                          "product_id": "@loopback/rest@4.0.0-alpha.13",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.13:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.13"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.14",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.14",
-                          "product_id": "@loopback/rest@4.0.0-alpha.14",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.14:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.14"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.15",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.15",
-                          "product_id": "@loopback/rest@4.0.0-alpha.15",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.15:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.15"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.16",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.16",
-                          "product_id": "@loopback/rest@4.0.0-alpha.16",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.16:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.16"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.17",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.17",
-                          "product_id": "@loopback/rest@4.0.0-alpha.17",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.17:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.17"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.18",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.18",
-                          "product_id": "@loopback/rest@4.0.0-alpha.18",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.18:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.18"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.19",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.19",
-                          "product_id": "@loopback/rest@4.0.0-alpha.19",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.19:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.19"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.21",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.21",
-                          "product_id": "@loopback/rest@4.0.0-alpha.21",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.21:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.21"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.22",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.22",
-                          "product_id": "@loopback/rest@4.0.0-alpha.22",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.22:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.22"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.23",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.23",
-                          "product_id": "@loopback/rest@4.0.0-alpha.23",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.23:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.23"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.24",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.24",
-                          "product_id": "@loopback/rest@4.0.0-alpha.24",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.24:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.24"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.25",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.25",
-                          "product_id": "@loopback/rest@4.0.0-alpha.25",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.25:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.25"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
-                        "name": "4.0.0-alpha.26",
-                        "product": {
-                          "name": "@loopback/rest@4.0.0-alpha.26",
-                          "product_id": "@loopback/rest@4.0.0-alpha.26",
-                          "product_identification_helper": {
-                            "cpe": "cpe:2.3:a:loopback:loopback_rest:4.0.0-alpha.26:*:*:*:*:*:*:*",
-                            "purl": "pkg:npm/%40loopback/rest@4.0.0-alpha.26"
-                          }
-                        }
-                      },
-                      {
-                        "category": "product_version",
                         "name": "4.0.0",
                         "product": {
                           "name": "@loopback/rest@4.0.0",
@@ -2256,29 +1980,6 @@
           "@loopback/rest@3.3.0",
           "@loopback/rest@3.3.1",
           "@loopback/rest@3.3.2",
-          "@loopback/rest@4.0.0-alpha.3",
-          "@loopback/rest@4.0.0-alpha.4",
-          "@loopback/rest@4.0.0-alpha.5",
-          "@loopback/rest@4.0.0-alpha.6",
-          "@loopback/rest@4.0.0-alpha.7",
-          "@loopback/rest@4.0.0-alpha.8",
-          "@loopback/rest@4.0.0-alpha.9",
-          "@loopback/rest@4.0.0-alpha.10",
-          "@loopback/rest@4.0.0-alpha.11",
-          "@loopback/rest@4.0.0-alpha.12",
-          "@loopback/rest@4.0.0-alpha.13",
-          "@loopback/rest@4.0.0-alpha.14",
-          "@loopback/rest@4.0.0-alpha.15",
-          "@loopback/rest@4.0.0-alpha.16",
-          "@loopback/rest@4.0.0-alpha.17",
-          "@loopback/rest@4.0.0-alpha.18",
-          "@loopback/rest@4.0.0-alpha.19",
-          "@loopback/rest@4.0.0-alpha.21",
-          "@loopback/rest@4.0.0-alpha.22",
-          "@loopback/rest@4.0.0-alpha.23",
-          "@loopback/rest@4.0.0-alpha.24",
-          "@loopback/rest@4.0.0-alpha.25",
-          "@loopback/rest@4.0.0-alpha.26",
           "@loopback/rest@4.0.0",
           "@loopback/rest@5.0.0",
           "@loopback/rest@5.0.1",
@@ -2304,7 +2005,7 @@
       "references": [
         {
           "category": "external",
-          "summary": "GitHub Commit: LoopBack 4",
+          "summary": "GitHub Commit: loopbackio/loopback-next",
           "url": "https://github.com/loopbackio/loopback-next/commit/ae0b9936e7eadbf6f0ee7c72e1a04b87dda7c2c5"
         },
         {
@@ -2314,7 +2015,7 @@
         },
         {
           "category": "external",
-          "summary": "GitHub Commit: LoopBack Juggler 2.x",
+          "summary": "GitHub Commit: loopbackio/loopback-datasource-juggler (LoopBack Juggler 2.x)",
           "url": "https://github.com/loopbackio/loopback-datasource-juggler/commit/3d71ea1571428e3c3b4816227fec88c9ab1cdd69"
         },
         {
@@ -2324,7 +2025,7 @@
         },
         {
           "category": "external",
-          "summary": "GitHub Commit: LoopBack Juggler 3.x",
+          "summary": "GitHub Commit: loopbackio/loopback-datasource-juggler (LoopBack Juggler 3.x)",
           "url": "https://github.com/loopbackio/loopback-datasource-juggler/commit/454fd0f1b2dddb6a26bc665756c1881d4cae4f10"
         },
         {
@@ -2471,29 +2172,6 @@
             "@loopback/rest@3.3.0",
             "@loopback/rest@3.3.1",
             "@loopback/rest@3.3.2",
-            "@loopback/rest@4.0.0-alpha.3",
-            "@loopback/rest@4.0.0-alpha.4",
-            "@loopback/rest@4.0.0-alpha.5",
-            "@loopback/rest@4.0.0-alpha.6",
-            "@loopback/rest@4.0.0-alpha.7",
-            "@loopback/rest@4.0.0-alpha.8",
-            "@loopback/rest@4.0.0-alpha.9",
-            "@loopback/rest@4.0.0-alpha.10",
-            "@loopback/rest@4.0.0-alpha.11",
-            "@loopback/rest@4.0.0-alpha.12",
-            "@loopback/rest@4.0.0-alpha.13",
-            "@loopback/rest@4.0.0-alpha.14",
-            "@loopback/rest@4.0.0-alpha.15",
-            "@loopback/rest@4.0.0-alpha.16",
-            "@loopback/rest@4.0.0-alpha.17",
-            "@loopback/rest@4.0.0-alpha.18",
-            "@loopback/rest@4.0.0-alpha.19",
-            "@loopback/rest@4.0.0-alpha.21",
-            "@loopback/rest@4.0.0-alpha.22",
-            "@loopback/rest@4.0.0-alpha.23",
-            "@loopback/rest@4.0.0-alpha.24",
-            "@loopback/rest@4.0.0-alpha.25",
-            "@loopback/rest@4.0.0-alpha.26",
             "@loopback/rest@4.0.0",
             "@loopback/rest@5.0.0",
             "@loopback/rest@5.0.1",
@@ -2660,29 +2338,6 @@
             "@loopback/rest@3.3.0",
             "@loopback/rest@3.3.1",
             "@loopback/rest@3.3.2",
-            "@loopback/rest@4.0.0-alpha.3",
-            "@loopback/rest@4.0.0-alpha.4",
-            "@loopback/rest@4.0.0-alpha.5",
-            "@loopback/rest@4.0.0-alpha.6",
-            "@loopback/rest@4.0.0-alpha.7",
-            "@loopback/rest@4.0.0-alpha.8",
-            "@loopback/rest@4.0.0-alpha.9",
-            "@loopback/rest@4.0.0-alpha.10",
-            "@loopback/rest@4.0.0-alpha.11",
-            "@loopback/rest@4.0.0-alpha.12",
-            "@loopback/rest@4.0.0-alpha.13",
-            "@loopback/rest@4.0.0-alpha.14",
-            "@loopback/rest@4.0.0-alpha.15",
-            "@loopback/rest@4.0.0-alpha.16",
-            "@loopback/rest@4.0.0-alpha.17",
-            "@loopback/rest@4.0.0-alpha.18",
-            "@loopback/rest@4.0.0-alpha.19",
-            "@loopback/rest@4.0.0-alpha.21",
-            "@loopback/rest@4.0.0-alpha.22",
-            "@loopback/rest@4.0.0-alpha.23",
-            "@loopback/rest@4.0.0-alpha.24",
-            "@loopback/rest@4.0.0-alpha.25",
-            "@loopback/rest@4.0.0-alpha.26",
             "@loopback/rest@4.0.0",
             "@loopback/rest@5.0.0",
             "@loopback/rest@5.0.1",

@@ -3,7 +3,9 @@
 
 // Advisory → OSV (https://ossf.github.io/osv-schema/)
 
+import semver from 'semver';
 import {config} from '../../config.ts';
+import {affectedRuns} from '../versions.ts';
 import type {
   Advisory,
   AffectedPackage,
@@ -62,18 +64,40 @@ function aliases(advisory: Advisory): string[] {
 function affected(pkg: AffectedPackage) {
   return {
     package: {ecosystem: 'npm', name: pkg.name, purl: pkg.purl},
-    ranges: [semverRange(pkg.ranges), ...gitRanges(pkg.ranges)],
+    ranges: [semverRange(pkg), ...gitRanges(pkg.ranges)],
     versions: pkg.ranges.flatMap(r => r.affectedVersions),
   };
 }
 
 /** All ranges of a package as one SEMVER range of introduced/fixed pairs. */
-function semverRange(ranges: AffectedRange[]) {
-  const events = ranges.flatMap(r => [
-    {introduced: r.introduced},
-    ...(r.fixed ? [{fixed: r.fixed}] : []),
-  ]);
+/**
+ * One SEMVER range of introduced/fixed pairs, built from the affected versions
+ * rather than copied from the YAML. OSV compares by plain semver order, so a
+ * prerelease stream node-semver leaves out (say 4.0.0-alpha.*) must end a
+ * pair: `[0.1.0, 4.0.0-0)` then `[4.0.0, 9.0.0)`.
+ */
+function semverRange(pkg: AffectedPackage) {
+  const affected = new Set(pkg.ranges.flatMap(r => r.affectedVersions));
+  const startsAtZero = pkg.ranges.some(r => r.introduced === '0');
+  const runs = affectedRuns(pkg.publishedVersions, affected);
+
+  const events = runs.flatMap(({versions, endsBefore}) => {
+    const first = versions[0];
+    const introduced =
+      startsAtZero && first === pkg.publishedVersions[0] ? '0' : first;
+    return endsBefore
+      ? [{introduced}, {fixed: lowestOfRelease(endsBefore)}]
+      : [{introduced}];
+  });
   return {type: 'SEMVER', events};
+}
+
+/** A real release ends a run as is; a prerelease ends it at `M.m.p-0`. */
+function lowestOfRelease(version: string): string {
+  const parsed = semver.parse(version)!;
+  return parsed.prerelease.length
+    ? `${parsed.major}.${parsed.minor}.${parsed.patch}-0`
+    : version;
 }
 
 /**

@@ -16,7 +16,7 @@ import type {
 export function buildReferences(source: Source): Reference[] {
   const all = [
     ...(source.aliases?.flatMap(aliasReferences) ?? []),
-    ...source.affected.flatMap(fixCommitReferences),
+    ...fixCommitReferences(source),
     ...source.affected.map(range => packageReference(range.package)),
     ...(source.reported_via?.url
       ? [inferred(source.reported_via.url, 'report')]
@@ -70,10 +70,22 @@ function aliasReferences(alias: string): Reference[] {
   return [];
 }
 
-function fixCommitReferences(range: Source['affected'][number]): Reference[] {
-  return (range.fix_commits ?? []).map(sha =>
-    inferred(`${range.repo}/commit/${sha}`, 'fix', range.family),
-  );
+/**
+ * Fix commits from `affected`. Their summary names the repository (see
+ * `inferred`); when fixes for several ranges live in one repository, the
+ * family is added so they can be told apart.
+ */
+function fixCommitReferences(source: Source): Reference[] {
+  const withCommits = source.affected.filter(r => r.fix_commits?.length);
+  const repoIsShared = (repo?: string) =>
+    withCommits.filter(r => r.repo === repo).length > 1;
+
+  return withCommits.flatMap(range => {
+    const label = repoIsShared(range.repo) ? range.family : undefined;
+    return range.fix_commits!.map(sha =>
+      inferred(`${range.repo}/commit/${sha}`, 'fix', label),
+    );
+  });
 }
 
 function packageReference(packageName: string): Reference {
@@ -173,8 +185,23 @@ function inferred(url: string, role?: Role, label?: string): Reference {
   const finalRole = role ?? rule?.role ?? 'web';
   const base =
     rule && rule.role === finalRole ? rule.summary : roleSummaries[finalRole];
-  const summary = [base, label].filter(Boolean).join(': ');
-  return {url, role: finalRole, summary};
+  return {url, role: finalRole, summary: summarize(url, base, label)};
+}
+
+/**
+ * `GitHub Commit: strongloop/loopback (LoopBack 2)` for commits, which always
+ * name their repository; `<summary>: <label>` for everything else.
+ */
+function summarize(url: string, base: string, label?: string): string {
+  const commit = /^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/commit\//.exec(
+    url,
+  );
+  if (commit) {
+    return label
+      ? `GitHub Commit: ${commit[1]} (${label})`
+      : `GitHub Commit: ${commit[1]}`;
+  }
+  return [base, label].filter(Boolean).join(': ');
 }
 
 // ---------------------------------------------------------------------------

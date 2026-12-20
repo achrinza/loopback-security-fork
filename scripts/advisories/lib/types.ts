@@ -178,6 +178,8 @@ export interface AffectedPackage {
   name: string;
   /** Package URL without a version, e.g. `pkg:npm/%40loopback/rest`. */
   purl: string;
+  /** Every version ever published, oldest first. */
+  publishedVersions: string[];
   ranges: AffectedRange[];
 }
 

@@ -34,7 +34,11 @@ async function fetchPublishTimes(
   return Object.fromEntries(versions.map(v => [v, packument.time[v]]));
 }
 
-/** Versions of `range.package` from `introduced` up to, not including, `fixed`. */
+/**
+ * Versions of `range.package` from `introduced` up to, not including, `fixed`.
+ * Prereleases follow node-semver: `4.0.0-alpha.3` is only in a range whose
+ * bound is itself a 4.0.0 prerelease, not in `>=0.1.0 <9.0.0`.
+ */
 export function versionsInRange(
   range: SourceAffected,
   cache: VersionCache,
@@ -47,11 +51,37 @@ export function isInRange(
   version: string,
   range: Pick<SourceAffected, 'introduced' | 'fixed'>,
 ): boolean {
-  const fromIntroduced =
-    range.introduced === '0' || semver.gte(version, range.introduced);
-  const beforeFixed =
-    range.fixed === undefined || semver.lt(version, range.fixed);
-  return fromIntroduced && beforeFixed;
+  return semver.satisfies(version, semverRange(range));
+}
+
+export function rangesOverlap(
+  a: Pick<SourceAffected, 'introduced' | 'fixed'>,
+  b: Pick<SourceAffected, 'introduced' | 'fixed'>,
+): boolean {
+  return semver.intersects(semverRange(a), semverRange(b));
+}
+
+/**
+ * Splits the published versions into runs of consecutive affected ones, each
+ * with the version that ends it. OSV compares versions by plain semver order,
+ * so this is how its ranges leave out versions node-semver excludes.
+ */
+export function affectedRuns(
+  published: string[],
+  affected: Set<string>,
+): {versions: string[]; endsBefore?: string}[] {
+  const runs: {versions: string[]; endsBefore?: string}[] = [];
+  let current: string[] = [];
+  for (const version of sortVersions(published)) {
+    if (affected.has(version)) {
+      current.push(version);
+    } else if (current.length) {
+      runs.push({versions: current, endsBefore: version});
+      current = [];
+    }
+  }
+  if (current.length) runs.push({versions: current});
+  return runs;
 }
 
 /** `>=2.0.0 <2.42.0`, the node-semver form of a range. */

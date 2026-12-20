@@ -11,7 +11,7 @@ import {advisoryFiles, relative} from '../files.ts';
 import {error, warning, type Problem} from '../problems.ts';
 import {matchUrlRule} from '../references.ts';
 import type {Source, SourceAffected, VersionCache} from '../types.ts';
-import {isInRange, versionsInRange} from '../versions.ts';
+import {rangesOverlap, versionsInRange} from '../versions.ts';
 
 export async function checkSource(
   slug: string,
@@ -190,12 +190,6 @@ function checkOverlaps(file: string, affected: SourceAffected[]): Problem[] {
         : [];
     }),
   );
-}
-
-function rangesOverlap(a: SourceAffected, b: SourceAffected): boolean {
-  const startOf = (r: SourceAffected) =>
-    r.introduced === '0' ? '0.0.0-0' : r.introduced;
-  return isInRange(startOf(a), b) || isInRange(startOf(b), a);
 }
 
 // ---------------------------------------------------------------------------

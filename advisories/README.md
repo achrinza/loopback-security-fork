@@ -57,6 +57,11 @@ Only facts a person decides. Everything else is derived:
 | Reference types and summaries                                        | The reference's URL, unless `role` is set               |
 | Upgrade instructions ("Solution", CSAF `vendor_fix`, Gemnasium text) | `affected[].fixed`                                      |
 
+Affected versions follow node-semver's range rules: a prerelease such as
+`4.0.0-alpha.3` only counts as affected when a range bound is itself a
+prerelease of the same version. The OSV range is split around any such stream,
+because OSV compares versions in plain semver order.
+
 Two fields accept more than their simplest form:
 
 - **`cwe`** takes one CWE or a chain in [Red Hat's notation][cwe-chains]:

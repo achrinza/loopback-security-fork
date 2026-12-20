@@ -19,7 +19,7 @@ import type {
   SourceAffected,
   VersionCache,
 } from './types.ts';
-import {versionsInRange} from './versions.ts';
+import {sortVersions, versionsInRange} from './versions.ts';
 
 export async function resolveAdvisory(
   source: Source,
@@ -84,6 +84,7 @@ function groupByPackage(
   return names.map(name => ({
     name,
     purl: npmPurl(name),
+    publishedVersions: sortVersions(Object.keys(cache[name] ?? {})),
     ranges: affected
       .filter(a => a.package === name)
       .map(range => toRange(range, cache)),
