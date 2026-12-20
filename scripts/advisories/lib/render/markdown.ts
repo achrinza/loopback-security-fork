@@ -5,6 +5,7 @@
 // keeping the layout of the existing hand-written pages.
 
 import {config} from '../../config.ts';
+import {fixers, reporters} from '../credits.ts';
 import type {
   Advisory,
   AffectedPackage,
@@ -20,7 +21,10 @@ export function renderMarkdown(advisory: Advisory): string {
     section('Description', advisory.description),
     advisory.fix && section('The Fix', advisory.fix),
     advisory.workaround && section('Workaround', advisory.workaround),
-    advisory.credits.length > 0 && section('Reported by', reportedBy(advisory)),
+    reporters(advisory.credits).length > 0 &&
+      section('Reported by', reportedBy(advisory)),
+    fixers(advisory.credits).length > 0 &&
+      section('Fixed by', fixedBy(advisory)),
     section('Versions affected', versionsAffected(advisory)),
     section('Solution', solution(advisory)),
     section('References', references(advisory)),
@@ -72,11 +76,19 @@ function keyFacts(advisory: Advisory): string {
 
 /** `[@gabjauf](https://github.com/gabjauf) via [GitHub issue](…)`, or a list. */
 function reportedBy(advisory: Advisory): string {
-  const people = advisory.credits.map(creditLink);
+  const people = reporters(advisory.credits).map(creditLink);
   const via = advisory.reportedVia ? ` via ${reportChannel(advisory)}` : '';
   return people.length === 1
     ? `${people[0]}${via}.`
     : `${people.map(p => `- ${p}`).join('\n')}\n\nReported${via}.`;
+}
+
+/** The people who wrote the fix, one per line when there are several. */
+function fixedBy(advisory: Advisory): string {
+  const people = fixers(advisory.credits).map(creditLink);
+  return people.length === 1
+    ? `${people[0]}.`
+    : people.map(p => `- ${p}`).join('\n');
 }
 
 function creditLink(credit: Credit): string {

@@ -6,13 +6,13 @@
 
 import {config} from '../../config.ts';
 import {cpeName} from '../cpe.ts';
+import {reporters, roleSummaries} from '../credits.ts';
 import {channelName} from '../references.ts';
 import {npmPurl} from '../resolve.ts';
 import type {
   Advisory,
   AffectedPackage,
   AffectedRange,
-  Credit,
   Cvss3,
   Reference,
 } from '../types.ts';
@@ -50,21 +50,16 @@ export function tracking(advisory: Advisory) {
  */
 export function acknowledgments(advisory: Advisory) {
   if (advisory.credits.length === 0) return undefined;
+  const reportedBy = new Set(reporters(advisory.credits));
   return advisory.credits.map(credit => ({
     names: [credit.displayName],
     organization: credit.affiliation,
-    summary: reportedThisWay(credit)
-      ? `Reported via ${channelName(advisory.reportedVia!)}`
-      : undefined,
+    summary:
+      reportedBy.has(credit) && advisory.reportedVia
+        ? `Reported via ${channelName(advisory.reportedVia)}`
+        : credit.type && roleSummaries[credit.type],
     urls: credit.urls.length ? credit.urls : undefined,
   }));
-
-  function reportedThisWay(credit: Credit): boolean {
-    const reporterTypes = [undefined, 'finder', 'reporter'];
-    return (
-      advisory.reportedVia !== undefined && reporterTypes.includes(credit.type)
-    );
-  }
 }
 
 // ---------------------------------------------------------------------------

@@ -34,6 +34,9 @@ fix: |
 credits:
   - github: zbarbuto
     type: reporter
+  - name: Taranveer Virk
+    github: virkt25
+    type: remediation_developer
 reported_via:
   channel: chat
 

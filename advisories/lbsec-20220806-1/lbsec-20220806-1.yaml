@@ -43,6 +43,9 @@ credits:
     affiliation: 6 River Systems
     github: mgabeler-lee-6rs
     type: finder
+  - name: Rifa Achrinza
+    github: achrinza
+    type: remediation_developer
 
 affected:
   - package: loopback-connector-postgresql

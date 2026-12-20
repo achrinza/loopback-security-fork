@@ -5,6 +5,7 @@
 // Format: https://gitlab.com/gitlab-org/security-products/gemnasium-db
 
 import {createHash} from 'node:crypto';
+import {reporters} from '../credits.ts';
 import type {Advisory, AffectedPackage, AffectedRange} from '../types.ts';
 import {semverRange} from '../versions.ts';
 
@@ -29,7 +30,11 @@ export function renderGemnasium(advisory: Advisory, pkg: AffectedPackage) {
     fixed_versions: fixed,
     affected_versions: pkg.ranges.map(describeRange).join(', '),
     solution: solution(pkg.name, fixed),
-    credit: advisory.credits.map(c => c.label).join('; ') || undefined,
+    // GitLab's `credit` is for finding the vulnerability.
+    credit:
+      reporters(advisory.credits)
+        .map(c => c.label)
+        .join('; ') || undefined,
     urls: urls(advisory),
     // Gemnasium accepts base metrics only.
     cvss_v3: advisory.cvss?.baseVector,

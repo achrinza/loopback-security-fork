@@ -13,6 +13,15 @@
         "names": [
           "Aidan Harbison"
         ]
+      },
+      {
+        "names": [
+          "@loay"
+        ],
+        "summary": "Developed the fix",
+        "urls": [
+          "https://github.com/loay"
+        ]
       }
     ],
     "aggregate_severity": {

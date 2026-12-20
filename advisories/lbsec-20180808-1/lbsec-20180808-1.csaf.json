@@ -9,6 +9,15 @@
         "urls": [
           "https://github.com/zbarbuto"
         ]
+      },
+      {
+        "names": [
+          "Taranveer Virk"
+        ],
+        "summary": "Developed the fix",
+        "urls": [
+          "https://github.com/virkt25"
+        ]
       }
     ],
     "aggregate_severity": {

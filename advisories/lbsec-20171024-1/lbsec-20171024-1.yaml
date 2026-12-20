@@ -27,6 +27,9 @@ fix: |
 credits:
   - github: sebastianfelipe
     type: reporter
+  - name: Miroslav Bajtoš
+    github: bajtos
+    type: remediation_developer
 reported_via:
   channel: github-issue
   url: https://github.com/strongloop/loopback/issues/3577

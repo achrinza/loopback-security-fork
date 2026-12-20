@@ -9,6 +9,15 @@
         "urls": [
           "https://github.com/gabjauf"
         ]
+      },
+      {
+        "names": [
+          "Hage Yaapa"
+        ],
+        "summary": "Developed the fix",
+        "urls": [
+          "https://github.com/hacksparrow"
+        ]
       }
     ],
     "aggregate_severity": {

@@ -12,6 +12,15 @@
           "Olivier Beg"
         ],
         "summary": "Reported via email"
+      },
+      {
+        "names": [
+          "Raymond Feng"
+        ],
+        "summary": "Developed the fix",
+        "urls": [
+          "https://github.com/raymondfeng"
+        ]
       }
     ],
     "aggregate_severity": {

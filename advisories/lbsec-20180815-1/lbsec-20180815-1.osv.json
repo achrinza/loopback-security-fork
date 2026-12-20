@@ -109,6 +109,13 @@
       ],
       "name": "Nelson Brandão",
       "type": "REPORTER"
+    },
+    {
+      "contact": [
+        "https://github.com/virkt25"
+      ],
+      "name": "Taranveer Virk",
+      "type": "REMEDIATION_DEVELOPER"
     }
   ],
   "database_specific": {

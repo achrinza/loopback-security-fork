@@ -51,6 +51,9 @@ credits:
   - name: Nelson Brandão
     github: NelsonBrandao
     type: reporter
+  - name: Taranveer Virk
+    github: virkt25
+    type: remediation_developer
 reported_via:
   channel: github-issue
   url: https://github.com/loopbackio/loopback-connector-mongodb/issues/403

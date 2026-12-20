@@ -58,6 +58,13 @@
       ],
       "name": "@sebastianfelipe",
       "type": "REPORTER"
+    },
+    {
+      "contact": [
+        "https://github.com/bajtos"
+      ],
+      "name": "Miroslav Bajtoš",
+      "type": "REMEDIATION_DEVELOPER"
     }
   ],
   "database_specific": {

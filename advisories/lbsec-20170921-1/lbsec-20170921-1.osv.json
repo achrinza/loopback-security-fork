@@ -76,6 +76,13 @@
     {
       "name": "Aidan Harbison",
       "type": "REPORTER"
+    },
+    {
+      "contact": [
+        "https://github.com/loay"
+      ],
+      "name": "@loay",
+      "type": "REMEDIATION_DEVELOPER"
     }
   ],
   "database_specific": {

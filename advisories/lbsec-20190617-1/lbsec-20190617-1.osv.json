@@ -183,6 +183,13 @@
       ],
       "name": "@gabjauf",
       "type": "REPORTER"
+    },
+    {
+      "contact": [
+        "https://github.com/hacksparrow"
+      ],
+      "name": "Hage Yaapa",
+      "type": "REMEDIATION_DEVELOPER"
     }
   ],
   "database_specific": {

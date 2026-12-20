@@ -111,6 +111,13 @@
       ],
       "name": "Matthew Gabeler-Lee (6 River Systems)",
       "type": "FINDER"
+    },
+    {
+      "contact": [
+        "https://github.com/achrinza"
+      ],
+      "name": "Rifa Achrinza",
+      "type": "REMEDIATION_DEVELOPER"
     }
   ],
   "database_specific": {

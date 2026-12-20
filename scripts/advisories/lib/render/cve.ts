@@ -7,6 +7,7 @@
 // the OpenJS CNA tools send (https://github.com/UlisesGascon/openjs-cna-tools),
 // so the file can go straight to `openjs-cna-experimental publish`.
 
+import semver from 'semver';
 import {config} from '../../config.ts';
 import {cpeName} from '../cpe.ts';
 import type {
@@ -111,17 +112,39 @@ function affected(pkg: AffectedPackage) {
     repo: pkg.ranges.find(r => r.repo)?.repo,
     cpes: [cpeName(pkg.name, '*')],
     defaultStatus: 'unaffected',
-    versions: pkg.ranges.map(version),
+    versions: pkg.ranges.flatMap(versionsByMajor),
   };
 }
 
-function version(range: AffectedRange) {
-  return {
-    version: range.introduced,
-    status: 'affected',
-    versionType: 'semver',
-    ...(range.fixed ? {lessThan: range.fixed} : {lessThanOrEqual: '*'}),
-  };
+/**
+ * One entry per major version, so `version` and `lessThan` never span majors
+ * (the OpenJS CNA reviewer flags that as a likely typo). Every major but the
+ * one with the fix ends at its last affected published version.
+ */
+function versionsByMajor(range: AffectedRange) {
+  const majors = groupByMajor(range.affectedVersions);
+  const fixedMajor = range.fixed && semver.major(range.fixed);
+  return majors.map((versions, i) => {
+    const first = versions[0];
+    const isLast = i === majors.length - 1;
+    const end =
+      semver.major(first) === fixedMajor
+        ? {lessThan: range.fixed}
+        : // With no fix, every later version is affected too.
+          {lessThanOrEqual: isLast && !range.fixed ? '*' : versions.at(-1)};
+    return {version: first, status: 'affected', versionType: 'semver', ...end};
+  });
+}
+
+/** Sorted versions → runs of the same major. */
+function groupByMajor(versions: string[]): string[][] {
+  const runs: string[][] = [];
+  for (const v of versions) {
+    const run = runs.at(-1);
+    if (run && semver.major(run[0]) === semver.major(v)) run.push(v);
+    else runs.push([v]);
+  }
+  return runs;
 }
 
 /** The same ranges as CPE matches, the shape NVD itself uses. */

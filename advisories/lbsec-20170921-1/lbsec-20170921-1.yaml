@@ -38,6 +38,8 @@ credits:
     type: reporter
   - name: Aidan Harbison
     type: reporter
+  - github: loay
+    type: remediation_developer
 
 affected:
   - package: loopback-connector-couchdb2

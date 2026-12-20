@@ -38,6 +38,9 @@ credits:
     type: reporter
   - name: Olivier Beg
     type: reporter
+  - name: Raymond Feng
+    github: raymondfeng
+    type: remediation_developer
 reported_via:
   channel: email
 

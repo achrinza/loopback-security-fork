@@ -68,6 +68,13 @@
     {
       "name": "Juho Nurminen (2NS - Second Nature Security Oy)",
       "type": "FINDER"
+    },
+    {
+      "contact": [
+        "https://github.com/loay"
+      ],
+      "name": "@loay",
+      "type": "REMEDIATION_DEVELOPER"
     }
   ],
   "database_specific": {

@@ -40,6 +40,9 @@ fix: |
 credits:
   - github: gabjauf
     type: reporter
+  - name: Hage Yaapa
+    github: hacksparrow
+    type: remediation_developer
 reported_via:
   channel: github-issue
   url: https://github.com/strongloop/loopback/issues/4195

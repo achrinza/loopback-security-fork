@@ -9,6 +9,15 @@
         "urls": [
           "https://github.com/mgabeler-lee-6rs"
         ]
+      },
+      {
+        "names": [
+          "Rifa Achrinza"
+        ],
+        "summary": "Developed the fix",
+        "urls": [
+          "https://github.com/achrinza"
+        ]
       }
     ],
     "aggregate_severity": {

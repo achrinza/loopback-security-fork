@@ -29,6 +29,8 @@ credits:
   - name: Juho Nurminen
     affiliation: 2NS - Second Nature Security Oy
     type: finder
+  - github: loay
+    type: remediation_developer
 
 affected:
   - package: loopback-component-storage

@@ -172,6 +172,13 @@
     {
       "name": "Zach Metcalf (Super Humane)",
       "type": "FINDER"
+    },
+    {
+      "contact": [
+        "https://github.com/virkt25"
+      ],
+      "name": "Taranveer Virk",
+      "type": "REMEDIATION_DEVELOPER"
     }
   ],
   "database_specific": {

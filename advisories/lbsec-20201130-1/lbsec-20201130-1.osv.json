@@ -193,6 +193,13 @@
     {
       "name": "Olivier Beg",
       "type": "REPORTER"
+    },
+    {
+      "contact": [
+        "https://github.com/raymondfeng"
+      ],
+      "name": "Raymond Feng",
+      "type": "REMEDIATION_DEVELOPER"
     }
   ],
   "database_specific": {

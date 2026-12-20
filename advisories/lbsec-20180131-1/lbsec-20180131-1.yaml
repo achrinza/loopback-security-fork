@@ -40,6 +40,9 @@ credits:
   - name: Zach Metcalf
     affiliation: Super Humane
     type: finder
+  - name: Taranveer Virk
+    github: virkt25
+    type: remediation_developer
 reported_via:
   channel: email
 
