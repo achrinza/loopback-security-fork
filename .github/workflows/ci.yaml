@@ -7,41 +7,53 @@ on:
     branches:
       - main
   pull_request: {}
+permissions:
+  contents: read
 jobs:
-  code-lint:
-    name: Code Lint
+  advisories:
+    name: Advisories (Node.js ${{ matrix.node-version }})
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [22, 24]
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           submodules: recursive
-      - uses: actions/setup-node@v2
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 16
+          node-version: ${{ matrix.node-version }}
+          cache: npm
       - name: Install dependencies
-        run: |
-          npm ci --ignore-scripts
-          npm run-script --ignore-scripts install
-      - name: Build project
-        run: npm run --ignore-scripts build
-      - name: Code lint check
-        run: |
-          npm run-script --ignore-scripts prettier:check
-          npm run-script --ignore-scripts validate
-      - name: REUSE compliance check
-        uses: fsfe/reuse-action@43bd643263f2a557a37e023e538ab9f83dce92a6 #v1.1.1
+        run: npm ci --ignore-scripts
+      - name: Check the lockfile
+        run: sh scripts/meta/vaidate-lockfile.sh
+      - name: Type-check and format check
+        run: npm run lint
+      # Checks every advisory's YAML, checks the generated CSAF (2.0 and 2.1),
+      # OSV and Gemnasium files with their official validators, and fails if
+      # any committed file differs from what the generator makes now.
+      - name: Validate advisories
+        run: npm run validate
+  reuse:
+    name: REUSE compliance
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: fsfe/reuse-action@676e2d560c9a403aa252096d99fcab3e1132b0f5 # v6.0.0
   commit-lint:
     name: Commit Lint
     if: github.event.pull_request
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@v2
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 16
+          node-version: 22
+          cache: npm
       - name: Install dependencies
         run: npm ci --ignore-scripts
       - name: Commit lint check
-        run: npx --no-install commitlint --from=origin/main --to=HEAD --verbose
+        run: npx --no-install commitlint --from=${{ github.event.pull_request.base.sha }} --to=HEAD --verbose
