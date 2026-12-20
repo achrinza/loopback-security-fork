@@ -118,21 +118,29 @@ function affected(pkg: AffectedPackage) {
 
 /**
  * One entry per major version, so `version` and `lessThan` never span majors
- * (the OpenJS CNA reviewer flags that as a likely typo). Every major but the
- * one with the fix ends at its last affected published version.
+ * (the OpenJS CNA reviewer flags that as a likely typo). A major without the
+ * fix ends at `<major>.*`, CVE's "the rest of this major", so a later
+ * release on an old major counts as affected until a range says otherwise.
  */
 function versionsByMajor(range: AffectedRange) {
   const majors = groupByMajor(range.affectedVersions);
   const fixedMajor = range.fixed && semver.major(range.fixed);
   return majors.map((versions, i) => {
     const first = versions[0];
+    const major = semver.major(first);
     const isLast = i === majors.length - 1;
-    const end =
-      semver.major(first) === fixedMajor
-        ? {lessThan: range.fixed}
-        : // With no fix, every later version is affected too.
-          {lessThanOrEqual: isLast && !range.fixed ? '*' : versions.at(-1)};
-    return {version: first, status: 'affected', versionType: 'semver', ...end};
+    const lessThan =
+      major === fixedMajor
+        ? range.fixed
+        : isLast && !range.fixed
+          ? '*'
+          : `${major}.*`;
+    return {
+      version: first,
+      status: 'affected',
+      versionType: 'semver',
+      lessThan,
+    };
   });
 }
 
