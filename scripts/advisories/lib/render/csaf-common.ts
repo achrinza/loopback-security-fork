@@ -251,7 +251,7 @@ export function remediations(advisory: Advisory) {
 function upgrades(advisory: Advisory) {
   return advisory.packages.flatMap(pkg =>
     pkg.ranges.map(range => {
-      const product_ids = range.affectedVersions.map(v =>
+      const productIds = range.affectedVersions.map(v =>
         productId(pkg.name, v),
       );
       return range.fixed
@@ -259,12 +259,12 @@ function upgrades(advisory: Advisory) {
             category: 'vendor_fix',
             date: range.fixedAt,
             details: `Upgrade to \`${pkg.name}@${range.fixed}\` or later.`,
-            product_ids,
+            product_ids: productIds,
           }
         : {
             category: 'none_available',
             details: 'No fix is available yet.',
-            product_ids,
+            product_ids: productIds,
           };
     }),
   );

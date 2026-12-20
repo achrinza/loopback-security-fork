@@ -184,7 +184,7 @@ function inferred(url: string, role?: Role, label?: string): Reference {
   const rule = matchUrlRule(url);
   const finalRole = role ?? rule?.role ?? 'web';
   const base =
-    rule && rule.role === finalRole ? rule.summary : roleSummaries[finalRole];
+    rule?.role === finalRole ? rule.summary : roleSummaries[finalRole];
   return {url, role: finalRole, summary: summarize(url, base, label)};
 }
 

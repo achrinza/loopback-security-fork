@@ -9,8 +9,9 @@
     "advisories:resolve": "node scripts/advisories/resolve-versions.ts",
     "advisories:generate": "node scripts/advisories/generate.ts",
     "validate": "node scripts/advisories/validate.ts",
-    "lint": "npm run typecheck && npm run prettier:check",
-    "lint:fix": "npm run prettier:fix",
+    "lint": "npm run typecheck && npm run eslint && npm run prettier:check",
+    "lint:fix": "npm run eslint -- --fix && npm run prettier:fix",
+    "eslint": "eslint --report-unused-disable-directives .",
     "typecheck": "tsc -p scripts/tsconfig.json",
     "prettier:cli": "prettier '**/*.ts' '**/*.js' 'scripts/**/*.json' '**/*.md'",
     "prettier:check": "npm run prettier:cli -- -l",
@@ -32,16 +33,20 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
+    "@eslint/js": "^10.0.1",
     "@secvisogram/csaf-validator-lib": "^4.0.1",
     "@types/node": "^22.19.0",
     "@types/semver": "^7.8.0",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
     "husky": "^9.1.7",
     "lockfile-lint": "^5.1.1",
     "prettier": "^3.10.3",
     "semver": "^7.8.6",
-    "typescript": "^7.1.2",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.76.0",
     "yaml": "^2.9.1"
   }
 }

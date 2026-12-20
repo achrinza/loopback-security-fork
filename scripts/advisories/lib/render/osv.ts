@@ -25,7 +25,7 @@ export function renderOsv(advisory: Advisory) {
     summary: advisory.summary,
     details: details(advisory),
     severity: [{type: 'CVSS_V3', score: advisory.cvss.vector}],
-    affected: advisory.packages.map(affected),
+    affected: advisory.packages.map(affectedEntry),
     references: references(advisory),
     credits: advisory.credits.map(credit),
     database_specific: databaseSpecific(advisory),
@@ -61,7 +61,7 @@ function aliases(advisory: Advisory): string[] {
 // affected[]
 // ---------------------------------------------------------------------------
 
-function affected(pkg: AffectedPackage) {
+function affectedEntry(pkg: AffectedPackage) {
   return {
     package: {ecosystem: 'npm', name: pkg.name, purl: pkg.purl},
     ranges: [semverRange(pkg), ...gitRanges(pkg.ranges)],
@@ -69,7 +69,6 @@ function affected(pkg: AffectedPackage) {
   };
 }
 
-/** All ranges of a package as one SEMVER range of introduced/fixed pairs. */
 /**
  * One SEMVER range of introduced/fixed pairs, built from the affected versions
  * rather than copied from the YAML. OSV compares by plain semver order, so a
