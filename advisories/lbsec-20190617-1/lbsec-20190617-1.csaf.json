@@ -2,11 +2,16 @@
   "document": {
     "acknowledgments": [
       {
-        "names": ["@gabjauf"],
-        "urls": ["https://github.com/gabjauf"]
+        "names": [
+          "@gabjauf"
+        ],
+        "summary": "Reported via GitHub issue",
+        "urls": [
+          "https://github.com/gabjauf"
+        ]
       }
     ],
-    "category": "security_advisory",
+    "category": "csaf_security_advisory",
     "csaf_version": "2.0",
     "distribution": {
       "text": "Disclosure is not limited.\nSPDX-FileCopyrightText: LoopBack Contributors\nSPDX-License-Identifier: MIT",
@@ -23,38 +28,49 @@
     "references": [
       {
         "category": "self",
-        "summary": "LBSEC-20190617-1: LoopBack Security Advisory 11-30-2020 - CSAF Version",
-        "url": "https://security.loopback.io/en/advisories/csaf/lbsa-20190617-1.csaf.json"
+        "summary": "LoopBack Security Advisory 06-17-2019 - CSAF Version",
+        "url": "https://security.loopback.io/en/advisories/csaf/lbsec-20190617-1.json"
       },
       {
         "category": "self",
-        "summary": "LBSEC-20190617-1: LoopBack Security Advisory 11-30-2020 - HTML Version",
-        "url": "https://security.loopback.io/en/advisories/html/lbsa-20190617-1.html"
+        "summary": "LoopBack Security Advisory 06-17-2019 - HTML Version",
+        "url": "https://loopback.io/doc/en/sec/Security-advisory-06-17-2019.html"
       },
       {
         "category": "self",
-        "summary": "LBSEC-20190617-1: LoopBack Security Advisory 11-30-2020 - OSV Version",
-        "url": "https://security.loopback.io/en/advisories/osv/lbsa-20190617-1.osv.json"
+        "summary": "LoopBack Security Advisory 06-17-2019 - OSV Version",
+        "url": "https://security.loopback.io/en/advisories/osv/lbsec-20190617-1.osv.json"
       },
       {
+        "category": "external",
         "summary": "GitHub Security Advisory",
         "url": "https://github.com/advisories/GHSA-724c-6vrf-99rq"
       }
     ],
-    "title": "LBSEC-20190617-1: LoopBack Security Advisory 11-30-2020",
+    "title": "LoopBack Security Advisory 06-17-2019",
     "tracking": {
-      "current_release_date": "1970-01-01T00:00:00.000Z",
+      "current_release_date": "2026-12-20T00:00:00.000Z",
+      "generator": {
+        "engine": {
+          "name": "loopbackio/security advisory generator"
+        }
+      },
       "id": "LBSEC-20190617-1",
-      "initial_release_date": "1970-01-01T00:00:00.000Z",
+      "initial_release_date": "2019-06-17T00:00:00.000Z",
       "revision_history": [
         {
-          "date": "1970-01-01T00:00:00.000Z",
-          "number": "0.1.0",
-          "summary": "Draft version."
+          "date": "2019-06-17T00:00:00.000Z",
+          "number": "1",
+          "summary": "Initial release."
+        },
+        {
+          "date": "2026-12-20T00:00:00.000Z",
+          "number": "2",
+          "summary": "Published as CSAF and OSV, generated from one source."
         }
       ],
-      "status": "draft",
-      "version": "0.1.0"
+      "status": "final",
+      "version": "2"
     }
   },
   "product_tree": {
@@ -72,7 +88,7 @@
                         "name": "2.0.0",
                         "product": {
                           "name": "loopback@2.0.0",
-                          "product_id": "1",
+                          "product_id": "loopback@2.0.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.0.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.0.0"
@@ -84,7 +100,7 @@
                         "name": "2.0.1",
                         "product": {
                           "name": "loopback@2.0.1",
-                          "product_id": "2",
+                          "product_id": "loopback@2.0.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.0.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.0.1"
@@ -96,7 +112,7 @@
                         "name": "2.0.2",
                         "product": {
                           "name": "loopback@2.0.2",
-                          "product_id": "3",
+                          "product_id": "loopback@2.0.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.0.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.0.2"
@@ -108,7 +124,7 @@
                         "name": "2.1.0",
                         "product": {
                           "name": "loopback@2.1.0",
-                          "product_id": "4",
+                          "product_id": "loopback@2.1.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.1.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.1.0"
@@ -120,7 +136,7 @@
                         "name": "2.1.1",
                         "product": {
                           "name": "loopback@2.1.1",
-                          "product_id": "5",
+                          "product_id": "loopback@2.1.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.1.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.1.1"
@@ -132,7 +148,7 @@
                         "name": "2.1.2",
                         "product": {
                           "name": "loopback@2.1.2",
-                          "product_id": "6",
+                          "product_id": "loopback@2.1.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.1.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.1.2"
@@ -144,7 +160,7 @@
                         "name": "2.1.3",
                         "product": {
                           "name": "loopback@2.1.3",
-                          "product_id": "7",
+                          "product_id": "loopback@2.1.3",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.1.3:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.1.3"
@@ -156,7 +172,7 @@
                         "name": "2.1.4",
                         "product": {
                           "name": "loopback@2.1.4",
-                          "product_id": "8",
+                          "product_id": "loopback@2.1.4",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.1.4:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.1.4"
@@ -168,7 +184,7 @@
                         "name": "2.2.0",
                         "product": {
                           "name": "loopback@2.2.0",
-                          "product_id": "9",
+                          "product_id": "loopback@2.2.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.2.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.2.0"
@@ -180,7 +196,7 @@
                         "name": "2.3.0",
                         "product": {
                           "name": "loopback@2.3.0",
-                          "product_id": "10",
+                          "product_id": "loopback@2.3.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.3.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.3.0"
@@ -192,7 +208,7 @@
                         "name": "2.3.1",
                         "product": {
                           "name": "loopback@2.3.1",
-                          "product_id": "11",
+                          "product_id": "loopback@2.3.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.3.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.3.1"
@@ -204,7 +220,7 @@
                         "name": "2.4.0",
                         "product": {
                           "name": "loopback@2.4.0",
-                          "product_id": "12",
+                          "product_id": "loopback@2.4.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.4.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.4.0"
@@ -216,7 +232,7 @@
                         "name": "2.4.1",
                         "product": {
                           "name": "loopback@2.4.1",
-                          "product_id": "13",
+                          "product_id": "loopback@2.4.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.4.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.4.1"
@@ -228,7 +244,7 @@
                         "name": "2.5.0",
                         "product": {
                           "name": "loopback@2.5.0",
-                          "product_id": "14",
+                          "product_id": "loopback@2.5.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.5.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.5.0"
@@ -240,7 +256,7 @@
                         "name": "2.6.0",
                         "product": {
                           "name": "loopback@2.6.0",
-                          "product_id": "15",
+                          "product_id": "loopback@2.6.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.6.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.6.0"
@@ -252,7 +268,7 @@
                         "name": "2.7.0",
                         "product": {
                           "name": "loopback@2.7.0",
-                          "product_id": "16",
+                          "product_id": "loopback@2.7.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.7.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.7.0"
@@ -264,7 +280,7 @@
                         "name": "2.8.0",
                         "product": {
                           "name": "loopback@2.8.0",
-                          "product_id": "17",
+                          "product_id": "loopback@2.8.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.8.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.8.0"
@@ -276,7 +292,7 @@
                         "name": "2.8.1",
                         "product": {
                           "name": "loopback@2.8.1",
-                          "product_id": "18",
+                          "product_id": "loopback@2.8.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.8.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.8.1"
@@ -288,7 +304,7 @@
                         "name": "2.8.2",
                         "product": {
                           "name": "loopback@2.8.2",
-                          "product_id": "19",
+                          "product_id": "loopback@2.8.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.8.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.8.2"
@@ -300,7 +316,7 @@
                         "name": "2.8.3",
                         "product": {
                           "name": "loopback@2.8.3",
-                          "product_id": "20",
+                          "product_id": "loopback@2.8.3",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.8.3:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.8.3"
@@ -312,7 +328,7 @@
                         "name": "2.8.4",
                         "product": {
                           "name": "loopback@2.8.4",
-                          "product_id": "21",
+                          "product_id": "loopback@2.8.4",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.8.4:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.8.4"
@@ -324,7 +340,7 @@
                         "name": "2.8.5",
                         "product": {
                           "name": "loopback@2.8.5",
-                          "product_id": "22",
+                          "product_id": "loopback@2.8.5",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.8.5:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.8.5"
@@ -336,7 +352,7 @@
                         "name": "2.8.6",
                         "product": {
                           "name": "loopback@2.8.6",
-                          "product_id": "23",
+                          "product_id": "loopback@2.8.6",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.8.6:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.8.6"
@@ -348,7 +364,7 @@
                         "name": "2.8.7",
                         "product": {
                           "name": "loopback@2.8.7",
-                          "product_id": "24",
+                          "product_id": "loopback@2.8.7",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.8.7:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.8.7"
@@ -360,7 +376,7 @@
                         "name": "2.8.8",
                         "product": {
                           "name": "loopback@2.8.8",
-                          "product_id": "25",
+                          "product_id": "loopback@2.8.8",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.8.8:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.8.8"
@@ -372,7 +388,7 @@
                         "name": "2.9.0",
                         "product": {
                           "name": "loopback@2.9.0",
-                          "product_id": "26",
+                          "product_id": "loopback@2.9.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.9.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.9.0"
@@ -384,7 +400,7 @@
                         "name": "2.10.0",
                         "product": {
                           "name": "loopback@2.10.0",
-                          "product_id": "27",
+                          "product_id": "loopback@2.10.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.10.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.10.0"
@@ -396,7 +412,7 @@
                         "name": "2.10.1",
                         "product": {
                           "name": "loopback@2.10.1",
-                          "product_id": "28",
+                          "product_id": "loopback@2.10.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.10.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.10.1"
@@ -408,7 +424,7 @@
                         "name": "2.10.2",
                         "product": {
                           "name": "loopback@2.10.2",
-                          "product_id": "29",
+                          "product_id": "loopback@2.10.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.10.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.10.2"
@@ -420,7 +436,7 @@
                         "name": "2.11.0",
                         "product": {
                           "name": "loopback@2.11.0",
-                          "product_id": "30",
+                          "product_id": "loopback@2.11.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.11.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.11.0"
@@ -432,7 +448,7 @@
                         "name": "2.12.0",
                         "product": {
                           "name": "loopback@2.12.0",
-                          "product_id": "31",
+                          "product_id": "loopback@2.12.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.12.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.12.0"
@@ -444,7 +460,7 @@
                         "name": "2.12.1",
                         "product": {
                           "name": "loopback@2.12.1",
-                          "product_id": "32",
+                          "product_id": "loopback@2.12.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.12.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.12.1"
@@ -456,7 +472,7 @@
                         "name": "2.13.0",
                         "product": {
                           "name": "loopback@2.13.0",
-                          "product_id": "33",
+                          "product_id": "loopback@2.13.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.13.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.13.0"
@@ -468,7 +484,7 @@
                         "name": "2.14.0",
                         "product": {
                           "name": "loopback@2.14.0",
-                          "product_id": "34",
+                          "product_id": "loopback@2.14.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.14.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.14.0"
@@ -480,7 +496,7 @@
                         "name": "2.15.0",
                         "product": {
                           "name": "loopback@2.15.0",
-                          "product_id": "35",
+                          "product_id": "loopback@2.15.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.15.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.15.0"
@@ -492,7 +508,7 @@
                         "name": "2.16.0",
                         "product": {
                           "name": "loopback@2.16.0",
-                          "product_id": "36",
+                          "product_id": "loopback@2.16.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.16.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.16.0"
@@ -504,7 +520,7 @@
                         "name": "2.16.1",
                         "product": {
                           "name": "loopback@2.16.1",
-                          "product_id": "37",
+                          "product_id": "loopback@2.16.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.16.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.16.1"
@@ -516,7 +532,7 @@
                         "name": "2.16.3",
                         "product": {
                           "name": "loopback@2.16.3",
-                          "product_id": "38",
+                          "product_id": "loopback@2.16.3",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.16.3:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.16.3"
@@ -528,7 +544,7 @@
                         "name": "2.17.0",
                         "product": {
                           "name": "loopback@2.17.0",
-                          "product_id": "39",
+                          "product_id": "loopback@2.17.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.17.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.17.0"
@@ -540,7 +556,7 @@
                         "name": "2.17.1",
                         "product": {
                           "name": "loopback@2.17.1",
-                          "product_id": "40",
+                          "product_id": "loopback@2.17.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.17.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.17.1"
@@ -552,7 +568,7 @@
                         "name": "2.17.2",
                         "product": {
                           "name": "loopback@2.17.2",
-                          "product_id": "41",
+                          "product_id": "loopback@2.17.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.17.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.17.2"
@@ -564,7 +580,7 @@
                         "name": "2.17.3",
                         "product": {
                           "name": "loopback@2.17.3",
-                          "product_id": "42",
+                          "product_id": "loopback@2.17.3",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.17.3:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.17.3"
@@ -576,7 +592,7 @@
                         "name": "2.18.0",
                         "product": {
                           "name": "loopback@2.18.0",
-                          "product_id": "43",
+                          "product_id": "loopback@2.18.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.18.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.18.0"
@@ -588,7 +604,7 @@
                         "name": "2.19.0",
                         "product": {
                           "name": "loopback@2.19.0",
-                          "product_id": "44",
+                          "product_id": "loopback@2.19.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.19.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.19.0"
@@ -600,7 +616,7 @@
                         "name": "2.19.1",
                         "product": {
                           "name": "loopback@2.19.1",
-                          "product_id": "45",
+                          "product_id": "loopback@2.19.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.19.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.19.1"
@@ -612,7 +628,7 @@
                         "name": "2.20.0",
                         "product": {
                           "name": "loopback@2.20.0",
-                          "product_id": "46",
+                          "product_id": "loopback@2.20.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.20.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.20.0"
@@ -624,7 +640,7 @@
                         "name": "2.21.0",
                         "product": {
                           "name": "loopback@2.21.0",
-                          "product_id": "47",
+                          "product_id": "loopback@2.21.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.21.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.21.0"
@@ -636,7 +652,7 @@
                         "name": "2.22.0",
                         "product": {
                           "name": "loopback@2.22.0",
-                          "product_id": "48",
+                          "product_id": "loopback@2.22.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.22.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.22.0"
@@ -648,7 +664,7 @@
                         "name": "2.22.1",
                         "product": {
                           "name": "loopback@2.22.1",
-                          "product_id": "49",
+                          "product_id": "loopback@2.22.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.22.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.22.1"
@@ -660,7 +676,7 @@
                         "name": "2.22.2",
                         "product": {
                           "name": "loopback@2.22.2",
-                          "product_id": "50",
+                          "product_id": "loopback@2.22.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.22.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.22.2"
@@ -672,7 +688,7 @@
                         "name": "2.23.0",
                         "product": {
                           "name": "loopback@2.23.0",
-                          "product_id": "51",
+                          "product_id": "loopback@2.23.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.23.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.23.0"
@@ -684,7 +700,7 @@
                         "name": "2.25.0",
                         "product": {
                           "name": "loopback@2.25.0",
-                          "product_id": "52",
+                          "product_id": "loopback@2.25.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.25.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.25.0"
@@ -696,7 +712,7 @@
                         "name": "2.26.0",
                         "product": {
                           "name": "loopback@2.26.0",
-                          "product_id": "53",
+                          "product_id": "loopback@2.26.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.26.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.26.0"
@@ -708,7 +724,7 @@
                         "name": "2.26.1",
                         "product": {
                           "name": "loopback@2.26.1",
-                          "product_id": "54",
+                          "product_id": "loopback@2.26.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.26.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.26.1"
@@ -720,7 +736,7 @@
                         "name": "2.26.2",
                         "product": {
                           "name": "loopback@2.26.2",
-                          "product_id": "55",
+                          "product_id": "loopback@2.26.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.26.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.26.2"
@@ -732,7 +748,7 @@
                         "name": "2.27.0",
                         "product": {
                           "name": "loopback@2.27.0",
-                          "product_id": "56",
+                          "product_id": "loopback@2.27.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.27.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.27.0"
@@ -744,7 +760,7 @@
                         "name": "2.28.0",
                         "product": {
                           "name": "loopback@2.28.0",
-                          "product_id": "57",
+                          "product_id": "loopback@2.28.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.28.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.28.0"
@@ -756,7 +772,7 @@
                         "name": "2.29.0",
                         "product": {
                           "name": "loopback@2.29.0",
-                          "product_id": "58",
+                          "product_id": "loopback@2.29.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.29.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.29.0"
@@ -768,7 +784,7 @@
                         "name": "2.29.1",
                         "product": {
                           "name": "loopback@2.29.1",
-                          "product_id": "59",
+                          "product_id": "loopback@2.29.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.29.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.29.1"
@@ -780,7 +796,7 @@
                         "name": "2.30.0",
                         "product": {
                           "name": "loopback@2.30.0",
-                          "product_id": "60",
+                          "product_id": "loopback@2.30.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.30.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.30.0"
@@ -792,7 +808,7 @@
                         "name": "2.31.0",
                         "product": {
                           "name": "loopback@2.31.0",
-                          "product_id": "61",
+                          "product_id": "loopback@2.31.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.31.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.31.0"
@@ -804,7 +820,7 @@
                         "name": "2.32.0",
                         "product": {
                           "name": "loopback@2.32.0",
-                          "product_id": "62",
+                          "product_id": "loopback@2.32.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.32.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.32.0"
@@ -816,7 +832,7 @@
                         "name": "2.33.0",
                         "product": {
                           "name": "loopback@2.33.0",
-                          "product_id": "63",
+                          "product_id": "loopback@2.33.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.33.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.33.0"
@@ -828,7 +844,7 @@
                         "name": "2.34.0",
                         "product": {
                           "name": "loopback@2.34.0",
-                          "product_id": "64",
+                          "product_id": "loopback@2.34.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.34.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.34.0"
@@ -840,7 +856,7 @@
                         "name": "2.34.1",
                         "product": {
                           "name": "loopback@2.34.1",
-                          "product_id": "65",
+                          "product_id": "loopback@2.34.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.34.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.34.1"
@@ -852,7 +868,7 @@
                         "name": "2.35.0",
                         "product": {
                           "name": "loopback@2.35.0",
-                          "product_id": "66",
+                          "product_id": "loopback@2.35.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.35.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.35.0"
@@ -864,7 +880,7 @@
                         "name": "2.36.0",
                         "product": {
                           "name": "loopback@2.36.0",
-                          "product_id": "67",
+                          "product_id": "loopback@2.36.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.36.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.36.0"
@@ -876,7 +892,7 @@
                         "name": "2.36.2",
                         "product": {
                           "name": "loopback@2.36.2",
-                          "product_id": "68",
+                          "product_id": "loopback@2.36.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.36.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.36.2"
@@ -888,7 +904,7 @@
                         "name": "2.37.0",
                         "product": {
                           "name": "loopback@2.37.0",
-                          "product_id": "69",
+                          "product_id": "loopback@2.37.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.37.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.37.0"
@@ -900,7 +916,7 @@
                         "name": "2.37.1",
                         "product": {
                           "name": "loopback@2.37.1",
-                          "product_id": "70",
+                          "product_id": "loopback@2.37.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.37.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.37.1"
@@ -912,7 +928,7 @@
                         "name": "2.38.0",
                         "product": {
                           "name": "loopback@2.38.0",
-                          "product_id": "71",
+                          "product_id": "loopback@2.38.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.38.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.38.0"
@@ -924,7 +940,7 @@
                         "name": "2.38.1",
                         "product": {
                           "name": "loopback@2.38.1",
-                          "product_id": "72",
+                          "product_id": "loopback@2.38.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.38.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.38.1"
@@ -936,7 +952,7 @@
                         "name": "2.38.2",
                         "product": {
                           "name": "loopback@2.38.2",
-                          "product_id": "73",
+                          "product_id": "loopback@2.38.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.38.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.38.2"
@@ -948,7 +964,7 @@
                         "name": "2.38.3",
                         "product": {
                           "name": "loopback@2.38.3",
-                          "product_id": "74",
+                          "product_id": "loopback@2.38.3",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.38.3:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.38.3"
@@ -960,7 +976,7 @@
                         "name": "2.39.0",
                         "product": {
                           "name": "loopback@2.39.0",
-                          "product_id": "75",
+                          "product_id": "loopback@2.39.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.39.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.39.0"
@@ -972,7 +988,7 @@
                         "name": "2.39.1",
                         "product": {
                           "name": "loopback@2.39.1",
-                          "product_id": "76",
+                          "product_id": "loopback@2.39.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.39.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.39.1"
@@ -984,7 +1000,7 @@
                         "name": "2.39.2",
                         "product": {
                           "name": "loopback@2.39.2",
-                          "product_id": "77",
+                          "product_id": "loopback@2.39.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.39.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.39.2"
@@ -996,7 +1012,7 @@
                         "name": "2.40.0",
                         "product": {
                           "name": "loopback@2.40.0",
-                          "product_id": "78",
+                          "product_id": "loopback@2.40.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.40.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.40.0"
@@ -1008,7 +1024,7 @@
                         "name": "2.41.0",
                         "product": {
                           "name": "loopback@2.41.0",
-                          "product_id": "79",
+                          "product_id": "loopback@2.41.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.41.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.41.0"
@@ -1020,7 +1036,7 @@
                         "name": "2.41.1",
                         "product": {
                           "name": "loopback@2.41.1",
-                          "product_id": "80",
+                          "product_id": "loopback@2.41.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.41.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.41.1"
@@ -1032,7 +1048,7 @@
                         "name": "2.41.2",
                         "product": {
                           "name": "loopback@2.41.2",
-                          "product_id": "81",
+                          "product_id": "loopback@2.41.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.41.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.41.2"
@@ -1044,7 +1060,7 @@
                         "name": "2.42.0",
                         "product": {
                           "name": "loopback@2.42.0",
-                          "product_id": "82",
+                          "product_id": "loopback@2.42.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:2.42.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@2.42.0"
@@ -1068,7 +1084,7 @@
                         "name": "3.0.0",
                         "product": {
                           "name": "loopback@3.0.0",
-                          "product_id": "83",
+                          "product_id": "loopback@3.0.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.0.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.0.0"
@@ -1080,7 +1096,7 @@
                         "name": "3.1.0",
                         "product": {
                           "name": "loopback@3.1.0",
-                          "product_id": "84",
+                          "product_id": "loopback@3.1.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.1.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.1.0"
@@ -1092,7 +1108,7 @@
                         "name": "3.1.1",
                         "product": {
                           "name": "loopback@3.1.1",
-                          "product_id": "85",
+                          "product_id": "loopback@3.1.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.1.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.1.1"
@@ -1104,7 +1120,7 @@
                         "name": "3.2.0",
                         "product": {
                           "name": "loopback@3.2.0",
-                          "product_id": "86",
+                          "product_id": "loopback@3.2.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.2.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.2.0"
@@ -1116,7 +1132,7 @@
                         "name": "3.2.1",
                         "product": {
                           "name": "loopback@3.2.1",
-                          "product_id": "87",
+                          "product_id": "loopback@3.2.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.2.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.2.1"
@@ -1128,7 +1144,7 @@
                         "name": "3.3.0",
                         "product": {
                           "name": "loopback@3.3.0",
-                          "product_id": "88",
+                          "product_id": "loopback@3.3.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.3.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.3.0"
@@ -1140,7 +1156,7 @@
                         "name": "3.4.0",
                         "product": {
                           "name": "loopback@3.4.0",
-                          "product_id": "89",
+                          "product_id": "loopback@3.4.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.4.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.4.0"
@@ -1152,7 +1168,7 @@
                         "name": "3.5.0",
                         "product": {
                           "name": "loopback@3.5.0",
-                          "product_id": "90",
+                          "product_id": "loopback@3.5.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.5.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.5.0"
@@ -1164,7 +1180,7 @@
                         "name": "3.6.0",
                         "product": {
                           "name": "loopback@3.6.0",
-                          "product_id": "91",
+                          "product_id": "loopback@3.6.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.6.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.6.0"
@@ -1176,7 +1192,7 @@
                         "name": "3.7.0",
                         "product": {
                           "name": "loopback@3.7.0",
-                          "product_id": "92",
+                          "product_id": "loopback@3.7.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.7.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.7.0"
@@ -1188,7 +1204,7 @@
                         "name": "3.8.0",
                         "product": {
                           "name": "loopback@3.8.0",
-                          "product_id": "93",
+                          "product_id": "loopback@3.8.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.8.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.8.0"
@@ -1200,7 +1216,7 @@
                         "name": "3.9.0",
                         "product": {
                           "name": "loopback@3.9.0",
-                          "product_id": "94",
+                          "product_id": "loopback@3.9.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.9.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.9.0"
@@ -1212,7 +1228,7 @@
                         "name": "3.10.0",
                         "product": {
                           "name": "loopback@3.10.0",
-                          "product_id": "95",
+                          "product_id": "loopback@3.10.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.10.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.10.0"
@@ -1224,7 +1240,7 @@
                         "name": "3.10.1",
                         "product": {
                           "name": "loopback@3.10.1",
-                          "product_id": "96",
+                          "product_id": "loopback@3.10.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.10.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.10.1"
@@ -1236,7 +1252,7 @@
                         "name": "3.11.0",
                         "product": {
                           "name": "loopback@3.11.0",
-                          "product_id": "97",
+                          "product_id": "loopback@3.11.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.11.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.11.0"
@@ -1248,7 +1264,7 @@
                         "name": "3.11.1",
                         "product": {
                           "name": "loopback@3.11.1",
-                          "product_id": "98",
+                          "product_id": "loopback@3.11.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.11.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.11.1"
@@ -1260,7 +1276,7 @@
                         "name": "3.12.0",
                         "product": {
                           "name": "loopback@3.12.0",
-                          "product_id": "99",
+                          "product_id": "loopback@3.12.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.12.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.12.0"
@@ -1272,7 +1288,7 @@
                         "name": "3.13.0",
                         "product": {
                           "name": "loopback@3.13.0",
-                          "product_id": "100",
+                          "product_id": "loopback@3.13.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.13.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.13.0"
@@ -1284,7 +1300,7 @@
                         "name": "3.14.0",
                         "product": {
                           "name": "loopback@3.14.0",
-                          "product_id": "101",
+                          "product_id": "loopback@3.14.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.14.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.14.0"
@@ -1296,7 +1312,7 @@
                         "name": "3.15.0",
                         "product": {
                           "name": "loopback@3.15.0",
-                          "product_id": "102",
+                          "product_id": "loopback@3.15.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.15.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.15.0"
@@ -1308,7 +1324,7 @@
                         "name": "3.16.0",
                         "product": {
                           "name": "loopback@3.16.0",
-                          "product_id": "103",
+                          "product_id": "loopback@3.16.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.16.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.16.0"
@@ -1320,7 +1336,7 @@
                         "name": "3.16.1",
                         "product": {
                           "name": "loopback@3.16.1",
-                          "product_id": "104",
+                          "product_id": "loopback@3.16.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.16.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.16.1"
@@ -1332,7 +1348,7 @@
                         "name": "3.16.2",
                         "product": {
                           "name": "loopback@3.16.2",
-                          "product_id": "105",
+                          "product_id": "loopback@3.16.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.16.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.16.2"
@@ -1344,7 +1360,7 @@
                         "name": "3.17.0",
                         "product": {
                           "name": "loopback@3.17.0",
-                          "product_id": "106",
+                          "product_id": "loopback@3.17.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.17.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.17.0"
@@ -1356,7 +1372,7 @@
                         "name": "3.17.1",
                         "product": {
                           "name": "loopback@3.17.1",
-                          "product_id": "107",
+                          "product_id": "loopback@3.17.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.17.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.17.1"
@@ -1368,7 +1384,7 @@
                         "name": "3.18.0",
                         "product": {
                           "name": "loopback@3.18.0",
-                          "product_id": "108",
+                          "product_id": "loopback@3.18.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.18.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.18.0"
@@ -1380,7 +1396,7 @@
                         "name": "3.18.1",
                         "product": {
                           "name": "loopback@3.18.1",
-                          "product_id": "109",
+                          "product_id": "loopback@3.18.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.18.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.18.1"
@@ -1392,7 +1408,7 @@
                         "name": "3.18.2",
                         "product": {
                           "name": "loopback@3.18.2",
-                          "product_id": "110",
+                          "product_id": "loopback@3.18.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.18.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.18.2"
@@ -1404,7 +1420,7 @@
                         "name": "3.18.3",
                         "product": {
                           "name": "loopback@3.18.3",
-                          "product_id": "111",
+                          "product_id": "loopback@3.18.3",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.18.3:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.18.3"
@@ -1416,7 +1432,7 @@
                         "name": "3.19.0",
                         "product": {
                           "name": "loopback@3.19.0",
-                          "product_id": "112",
+                          "product_id": "loopback@3.19.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.19.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.19.0"
@@ -1428,7 +1444,7 @@
                         "name": "3.19.1",
                         "product": {
                           "name": "loopback@3.19.1",
-                          "product_id": "113",
+                          "product_id": "loopback@3.19.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.19.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.19.1"
@@ -1440,7 +1456,7 @@
                         "name": "3.19.2",
                         "product": {
                           "name": "loopback@3.19.2",
-                          "product_id": "114",
+                          "product_id": "loopback@3.19.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.19.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.19.2"
@@ -1452,7 +1468,7 @@
                         "name": "3.19.3",
                         "product": {
                           "name": "loopback@3.19.3",
-                          "product_id": "115",
+                          "product_id": "loopback@3.19.3",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.19.3:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.19.3"
@@ -1464,7 +1480,7 @@
                         "name": "3.20.0",
                         "product": {
                           "name": "loopback@3.20.0",
-                          "product_id": "116",
+                          "product_id": "loopback@3.20.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.20.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.20.0"
@@ -1476,7 +1492,7 @@
                         "name": "3.21.0",
                         "product": {
                           "name": "loopback@3.21.0",
-                          "product_id": "117",
+                          "product_id": "loopback@3.21.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.21.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.21.0"
@@ -1488,7 +1504,7 @@
                         "name": "3.22.0",
                         "product": {
                           "name": "loopback@3.22.0",
-                          "product_id": "118",
+                          "product_id": "loopback@3.22.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.22.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.22.0"
@@ -1500,7 +1516,7 @@
                         "name": "3.22.1",
                         "product": {
                           "name": "loopback@3.22.1",
-                          "product_id": "119",
+                          "product_id": "loopback@3.22.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.22.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.22.1"
@@ -1512,7 +1528,7 @@
                         "name": "3.22.2",
                         "product": {
                           "name": "loopback@3.22.2",
-                          "product_id": "120",
+                          "product_id": "loopback@3.22.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.22.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.22.2"
@@ -1524,7 +1540,7 @@
                         "name": "3.22.3",
                         "product": {
                           "name": "loopback@3.22.3",
-                          "product_id": "121",
+                          "product_id": "loopback@3.22.3",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.22.3:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.22.3"
@@ -1536,7 +1552,7 @@
                         "name": "3.23.0",
                         "product": {
                           "name": "loopback@3.23.0",
-                          "product_id": "122",
+                          "product_id": "loopback@3.23.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.23.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.23.0"
@@ -1548,7 +1564,7 @@
                         "name": "3.23.1",
                         "product": {
                           "name": "loopback@3.23.1",
-                          "product_id": "123",
+                          "product_id": "loopback@3.23.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.23.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.23.1"
@@ -1560,7 +1576,7 @@
                         "name": "3.23.2",
                         "product": {
                           "name": "loopback@3.23.2",
-                          "product_id": "124",
+                          "product_id": "loopback@3.23.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.23.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.23.2"
@@ -1572,7 +1588,7 @@
                         "name": "3.24.0",
                         "product": {
                           "name": "loopback@3.24.0",
-                          "product_id": "125",
+                          "product_id": "loopback@3.24.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.24.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.24.0"
@@ -1584,7 +1600,7 @@
                         "name": "3.24.1",
                         "product": {
                           "name": "loopback@3.24.1",
-                          "product_id": "126",
+                          "product_id": "loopback@3.24.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.24.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.24.1"
@@ -1596,7 +1612,7 @@
                         "name": "3.24.2",
                         "product": {
                           "name": "loopback@3.24.2",
-                          "product_id": "127",
+                          "product_id": "loopback@3.24.2",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.24.2:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.24.2"
@@ -1608,7 +1624,7 @@
                         "name": "3.25.0",
                         "product": {
                           "name": "loopback@3.25.0",
-                          "product_id": "128",
+                          "product_id": "loopback@3.25.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.25.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.25.0"
@@ -1620,7 +1636,7 @@
                         "name": "3.25.1",
                         "product": {
                           "name": "loopback@3.25.1",
-                          "product_id": "129",
+                          "product_id": "loopback@3.25.1",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.25.1:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.25.1"
@@ -1632,7 +1648,7 @@
                         "name": "3.26.0",
                         "product": {
                           "name": "loopback@3.26.0",
-                          "product_id": "130",
+                          "product_id": "loopback@3.26.0",
                           "product_identification_helper": {
                             "cpe": "cpe:2.3:a:loopback:loopback:3.26.0:*:*:*:*:*:*:*",
                             "purl": "pkg:npm/loopback@3.26.0"
@@ -1655,203 +1671,220 @@
         "category": "vendor",
         "name": "LoopBack"
       }
-    ],
-    "product_groups": [
-      {
-        "group_id": "1",
-        "product_ids": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5",
-          "6",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13",
-          "14",
-          "15",
-          "16",
-          "17",
-          "18",
-          "19",
-          "20",
-          "21",
-          "22",
-          "23",
-          "24",
-          "25",
-          "26",
-          "27",
-          "28",
-          "29",
-          "30",
-          "31",
-          "32",
-          "33",
-          "34",
-          "35",
-          "36",
-          "37",
-          "38",
-          "39",
-          "40",
-          "41",
-          "42",
-          "43",
-          "44",
-          "45",
-          "46",
-          "47",
-          "48",
-          "49",
-          "50",
-          "51",
-          "52",
-          "53",
-          "54",
-          "55",
-          "56",
-          "57",
-          "58",
-          "59",
-          "60",
-          "61",
-          "62",
-          "63",
-          "64",
-          "65",
-          "66",
-          "67",
-          "68",
-          "69",
-          "70",
-          "71",
-          "72",
-          "73",
-          "74",
-          "75",
-          "76",
-          "77",
-          "78",
-          "79",
-          "80",
-          "81"
-        ],
-        "summary": "Affected LoopBack 2 products."
-      },
-      {
-        "group_id": "2",
-        "product_ids": [
-          "82",
-          "83",
-          "84",
-          "85",
-          "86",
-          "87",
-          "88",
-          "89",
-          "90",
-          "91",
-          "92",
-          "93",
-          "94",
-          "95",
-          "96",
-          "97",
-          "98",
-          "99",
-          "100",
-          "101",
-          "102",
-          "103",
-          "104",
-          "105",
-          "106",
-          "107",
-          "108",
-          "109",
-          "110",
-          "111",
-          "112",
-          "113",
-          "114",
-          "115",
-          "116",
-          "117",
-          "118",
-          "119",
-          "120",
-          "121",
-          "122",
-          "123",
-          "124",
-          "125",
-          "126",
-          "127",
-          "128",
-          "129"
-        ],
-        "summary": "Affected LoopBack 3 products."
-      }
     ]
   },
   "vulnerabilities": [
     {
       "cwe": {
         "id": "CWE-89",
-        "name": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+        "name": "Improper Neutralization of Special Elements used in an SQL Command"
       },
+      "ids": [
+        {
+          "system_name": "GitHub",
+          "text": "GHSA-724c-6vrf-99rq"
+        },
+        {
+          "system_name": "GitLab",
+          "text": "GMS-2020-358"
+        }
+      ],
       "notes": [
         {
           "audience": "all",
           "category": "description",
-          "text": "The built-in `User` model's `login` method allows search criteria objects to be passed as values for its `email`, `username`, and `realm` parameters.\nUsing conditional properties like `neq` and `regexp`, an unspecific but valid username or email can be used for trying the weak password.\n\nFor example, if the hacker guesses there are some users in the system have a weak password 'x', this query:\n\n```js\nUser.login({username: {'regexp': '^ap'}, password: 'x'});\n```\n\nwill set the username to the first user whose username starts with `ap`, against whose account the password-guessing attack can be performed."
+          "text": "The built-in `User` model's `login` method allows search criteria objects to be passed as values for its `email`, `username`, and `realm` parameters.\nUsing conditional properties like `neq` and `regexp`, an unspecific but valid username or email can be used for trying the weak password.\n\nFor example, if the hacker guesses there are some users in the system have a weak password 'x', this query:\n\n```js\nUser.login({username: {'regexp': '^ap'}, password: 'x'});\n```\n\nwill set the username to the first user whose username starts with `ap`, against whose account the password-guessing attack can be performed.",
+          "title": "Description"
         },
         {
           "audience": "all",
           "category": "summary",
-          "text": "`loopback@2.x` or `loopback@3.x` allows logging into a user account by trying weak passwords without knowing the exact username/email."
+          "text": "`loopback@2.x` or `loopback@3.x` allows logging into a user account by trying weak passwords without knowing the exact username/email.",
+          "title": "Summary"
+        },
+        {
+          "audience": "all",
+          "category": "details",
+          "text": "`User.login` does not accept objects as parameters anymore. `email`, `username`, and `realm` values must be strings, else\na 400 Bad Request error is returned.",
+          "title": "The fix"
         }
       ],
       "product_status": {
-        "first_affected": ["1", "83"],
-        "known_affected": ["81", "129"],
-        "last_affected": ["81", "129"],
-        "fixed": ["82", "130"],
-        "recommended": ["82", "130"]
+        "first_affected": [
+          "loopback@2.0.0",
+          "loopback@3.0.0"
+        ],
+        "fixed": [
+          "loopback@2.42.0",
+          "loopback@3.26.0"
+        ],
+        "known_affected": [
+          "loopback@2.0.0",
+          "loopback@2.0.1",
+          "loopback@2.0.2",
+          "loopback@2.1.0",
+          "loopback@2.1.1",
+          "loopback@2.1.2",
+          "loopback@2.1.3",
+          "loopback@2.1.4",
+          "loopback@2.2.0",
+          "loopback@2.3.0",
+          "loopback@2.3.1",
+          "loopback@2.4.0",
+          "loopback@2.4.1",
+          "loopback@2.5.0",
+          "loopback@2.6.0",
+          "loopback@2.7.0",
+          "loopback@2.8.0",
+          "loopback@2.8.1",
+          "loopback@2.8.2",
+          "loopback@2.8.3",
+          "loopback@2.8.4",
+          "loopback@2.8.5",
+          "loopback@2.8.6",
+          "loopback@2.8.7",
+          "loopback@2.8.8",
+          "loopback@2.9.0",
+          "loopback@2.10.0",
+          "loopback@2.10.1",
+          "loopback@2.10.2",
+          "loopback@2.11.0",
+          "loopback@2.12.0",
+          "loopback@2.12.1",
+          "loopback@2.13.0",
+          "loopback@2.14.0",
+          "loopback@2.15.0",
+          "loopback@2.16.0",
+          "loopback@2.16.1",
+          "loopback@2.16.3",
+          "loopback@2.17.0",
+          "loopback@2.17.1",
+          "loopback@2.17.2",
+          "loopback@2.17.3",
+          "loopback@2.18.0",
+          "loopback@2.19.0",
+          "loopback@2.19.1",
+          "loopback@2.20.0",
+          "loopback@2.21.0",
+          "loopback@2.22.0",
+          "loopback@2.22.1",
+          "loopback@2.22.2",
+          "loopback@2.23.0",
+          "loopback@2.25.0",
+          "loopback@2.26.0",
+          "loopback@2.26.1",
+          "loopback@2.26.2",
+          "loopback@2.27.0",
+          "loopback@2.28.0",
+          "loopback@2.29.0",
+          "loopback@2.29.1",
+          "loopback@2.30.0",
+          "loopback@2.31.0",
+          "loopback@2.32.0",
+          "loopback@2.33.0",
+          "loopback@2.34.0",
+          "loopback@2.34.1",
+          "loopback@2.35.0",
+          "loopback@2.36.0",
+          "loopback@2.36.2",
+          "loopback@2.37.0",
+          "loopback@2.37.1",
+          "loopback@2.38.0",
+          "loopback@2.38.1",
+          "loopback@2.38.2",
+          "loopback@2.38.3",
+          "loopback@2.39.0",
+          "loopback@2.39.1",
+          "loopback@2.39.2",
+          "loopback@2.40.0",
+          "loopback@2.41.0",
+          "loopback@2.41.1",
+          "loopback@2.41.2",
+          "loopback@3.0.0",
+          "loopback@3.1.0",
+          "loopback@3.1.1",
+          "loopback@3.2.0",
+          "loopback@3.2.1",
+          "loopback@3.3.0",
+          "loopback@3.4.0",
+          "loopback@3.5.0",
+          "loopback@3.6.0",
+          "loopback@3.7.0",
+          "loopback@3.8.0",
+          "loopback@3.9.0",
+          "loopback@3.10.0",
+          "loopback@3.10.1",
+          "loopback@3.11.0",
+          "loopback@3.11.1",
+          "loopback@3.12.0",
+          "loopback@3.13.0",
+          "loopback@3.14.0",
+          "loopback@3.15.0",
+          "loopback@3.16.0",
+          "loopback@3.16.1",
+          "loopback@3.16.2",
+          "loopback@3.17.0",
+          "loopback@3.17.1",
+          "loopback@3.18.0",
+          "loopback@3.18.1",
+          "loopback@3.18.2",
+          "loopback@3.18.3",
+          "loopback@3.19.0",
+          "loopback@3.19.1",
+          "loopback@3.19.2",
+          "loopback@3.19.3",
+          "loopback@3.20.0",
+          "loopback@3.21.0",
+          "loopback@3.22.0",
+          "loopback@3.22.1",
+          "loopback@3.22.2",
+          "loopback@3.22.3",
+          "loopback@3.23.0",
+          "loopback@3.23.1",
+          "loopback@3.23.2",
+          "loopback@3.24.0",
+          "loopback@3.24.1",
+          "loopback@3.24.2",
+          "loopback@3.25.0",
+          "loopback@3.25.1"
+        ],
+        "last_affected": [
+          "loopback@2.41.2",
+          "loopback@3.25.1"
+        ],
+        "recommended": [
+          "loopback@2.42.0",
+          "loopback@3.26.0"
+        ]
       },
       "references": [
         {
-          "category": "self",
-          "summary": "GitHub Commit: LoopBack 2.x",
-          "url": "https://github.com/strongloop/loopback/commit/2dd98a368b719e85644c7cd901694ac38393d808"
-        },
-        {
-          "category": "self",
-          "summary": "GitHub Commit: LoopBack 3.x",
-          "url": "https://github.com/strongloop/loopback/commit/58a0e6c8e95c346442a055510bc14e36207e7d85"
-        },
-        {
-          "category": "self",
+          "category": "external",
           "summary": "GitHub Issue",
           "url": "https://github.com/strongloop/loopback/issues/4195"
         },
         {
-          "category": "self",
-          "summary": "GitHub Pull Request: LoopBack 3.x",
-          "url": "https://github.com/strongloop/loopback/pull/4213"
+          "category": "external",
+          "summary": "GitHub Commit: LoopBack 2",
+          "url": "https://github.com/strongloop/loopback/commit/2dd98a368b719e85644c7cd901694ac38393d808"
         },
         {
-          "category": "self",
-          "summary": "GitHub Pull Request: LoopBack 3.x",
+          "category": "external",
+          "summary": "GitHub Commit: LoopBack 3",
+          "url": "https://github.com/strongloop/loopback/commit/58a0e6c8e95c346442a055510bc14e36207e7d85"
+        },
+        {
+          "category": "external",
+          "summary": "GitHub Pull Request",
           "url": "https://github.com/strongloop/loopback/pull/4208"
         },
         {
+          "category": "external",
+          "summary": "GitHub Pull Request",
+          "url": "https://github.com/strongloop/loopback/pull/4213"
+        },
+        {
+          "category": "external",
           "summary": "NPM",
           "url": "https://www.npmjs.com/package/loopback"
         }
@@ -1860,14 +1893,144 @@
         {
           "category": "vendor_fix",
           "date": "2019-06-04T17:45:17.255Z",
-          "details": "Upgrade to `loopback@2.42.0` or later",
-          "group_ids": ["1"]
+          "details": "Upgrade to `loopback@2.42.0` or later.",
+          "product_ids": [
+            "loopback@2.0.0",
+            "loopback@2.0.1",
+            "loopback@2.0.2",
+            "loopback@2.1.0",
+            "loopback@2.1.1",
+            "loopback@2.1.2",
+            "loopback@2.1.3",
+            "loopback@2.1.4",
+            "loopback@2.2.0",
+            "loopback@2.3.0",
+            "loopback@2.3.1",
+            "loopback@2.4.0",
+            "loopback@2.4.1",
+            "loopback@2.5.0",
+            "loopback@2.6.0",
+            "loopback@2.7.0",
+            "loopback@2.8.0",
+            "loopback@2.8.1",
+            "loopback@2.8.2",
+            "loopback@2.8.3",
+            "loopback@2.8.4",
+            "loopback@2.8.5",
+            "loopback@2.8.6",
+            "loopback@2.8.7",
+            "loopback@2.8.8",
+            "loopback@2.9.0",
+            "loopback@2.10.0",
+            "loopback@2.10.1",
+            "loopback@2.10.2",
+            "loopback@2.11.0",
+            "loopback@2.12.0",
+            "loopback@2.12.1",
+            "loopback@2.13.0",
+            "loopback@2.14.0",
+            "loopback@2.15.0",
+            "loopback@2.16.0",
+            "loopback@2.16.1",
+            "loopback@2.16.3",
+            "loopback@2.17.0",
+            "loopback@2.17.1",
+            "loopback@2.17.2",
+            "loopback@2.17.3",
+            "loopback@2.18.0",
+            "loopback@2.19.0",
+            "loopback@2.19.1",
+            "loopback@2.20.0",
+            "loopback@2.21.0",
+            "loopback@2.22.0",
+            "loopback@2.22.1",
+            "loopback@2.22.2",
+            "loopback@2.23.0",
+            "loopback@2.25.0",
+            "loopback@2.26.0",
+            "loopback@2.26.1",
+            "loopback@2.26.2",
+            "loopback@2.27.0",
+            "loopback@2.28.0",
+            "loopback@2.29.0",
+            "loopback@2.29.1",
+            "loopback@2.30.0",
+            "loopback@2.31.0",
+            "loopback@2.32.0",
+            "loopback@2.33.0",
+            "loopback@2.34.0",
+            "loopback@2.34.1",
+            "loopback@2.35.0",
+            "loopback@2.36.0",
+            "loopback@2.36.2",
+            "loopback@2.37.0",
+            "loopback@2.37.1",
+            "loopback@2.38.0",
+            "loopback@2.38.1",
+            "loopback@2.38.2",
+            "loopback@2.38.3",
+            "loopback@2.39.0",
+            "loopback@2.39.1",
+            "loopback@2.39.2",
+            "loopback@2.40.0",
+            "loopback@2.41.0",
+            "loopback@2.41.1",
+            "loopback@2.41.2"
+          ]
         },
         {
           "category": "vendor_fix",
           "date": "2019-05-31T07:06:20.417Z",
-          "details": "Upgrade to `loopback@3.26.0` or later",
-          "group_ids": ["2"]
+          "details": "Upgrade to `loopback@3.26.0` or later.",
+          "product_ids": [
+            "loopback@3.0.0",
+            "loopback@3.1.0",
+            "loopback@3.1.1",
+            "loopback@3.2.0",
+            "loopback@3.2.1",
+            "loopback@3.3.0",
+            "loopback@3.4.0",
+            "loopback@3.5.0",
+            "loopback@3.6.0",
+            "loopback@3.7.0",
+            "loopback@3.8.0",
+            "loopback@3.9.0",
+            "loopback@3.10.0",
+            "loopback@3.10.1",
+            "loopback@3.11.0",
+            "loopback@3.11.1",
+            "loopback@3.12.0",
+            "loopback@3.13.0",
+            "loopback@3.14.0",
+            "loopback@3.15.0",
+            "loopback@3.16.0",
+            "loopback@3.16.1",
+            "loopback@3.16.2",
+            "loopback@3.17.0",
+            "loopback@3.17.1",
+            "loopback@3.18.0",
+            "loopback@3.18.1",
+            "loopback@3.18.2",
+            "loopback@3.18.3",
+            "loopback@3.19.0",
+            "loopback@3.19.1",
+            "loopback@3.19.2",
+            "loopback@3.19.3",
+            "loopback@3.20.0",
+            "loopback@3.21.0",
+            "loopback@3.22.0",
+            "loopback@3.22.1",
+            "loopback@3.22.2",
+            "loopback@3.22.3",
+            "loopback@3.23.0",
+            "loopback@3.23.1",
+            "loopback@3.23.2",
+            "loopback@3.24.0",
+            "loopback@3.24.1",
+            "loopback@3.24.2",
+            "loopback@3.25.0",
+            "loopback@3.25.1"
+          ]
         }
       ],
       "scores": [
@@ -1875,11 +2038,11 @@
           "cvss_v3": {
             "attackComplexity": "LOW",
             "attackVector": "NETWORK",
-            "availability": "NONE",
+            "availabilityImpact": "NONE",
             "baseScore": 5.3,
             "baseSeverity": "MEDIUM",
-            "confidentiality": "LOW",
-            "integrity": "NONE",
+            "confidentialityImpact": "LOW",
+            "integrityImpact": "NONE",
             "privilegesRequired": "NONE",
             "scope": "UNCHANGED",
             "userInteraction": "NONE",
@@ -1887,135 +2050,134 @@
             "version": "3.0"
           },
           "products": [
-            "1",
-            "2",
-            "3",
-            "4",
-            "5",
-            "6",
-            "7",
-            "8",
-            "9",
-            "10",
-            "11",
-            "12",
-            "13",
-            "14",
-            "15",
-            "16",
-            "17",
-            "18",
-            "19",
-            "20",
-            "21",
-            "22",
-            "23",
-            "24",
-            "25",
-            "26",
-            "27",
-            "28",
-            "29",
-            "30",
-            "31",
-            "32",
-            "33",
-            "34",
-            "35",
-            "36",
-            "37",
-            "38",
-            "39",
-            "40",
-            "41",
-            "42",
-            "43",
-            "44",
-            "45",
-            "46",
-            "47",
-            "48",
-            "49",
-            "50",
-            "51",
-            "52",
-            "53",
-            "54",
-            "55",
-            "56",
-            "57",
-            "58",
-            "59",
-            "60",
-            "61",
-            "62",
-            "63",
-            "64",
-            "65",
-            "66",
-            "67",
-            "68",
-            "69",
-            "70",
-            "71",
-            "72",
-            "73",
-            "74",
-            "75",
-            "76",
-            "77",
-            "78",
-            "79",
-            "80",
-            "81",
-            "82",
-            "83",
-            "84",
-            "85",
-            "86",
-            "87",
-            "88",
-            "89",
-            "90",
-            "91",
-            "92",
-            "93",
-            "94",
-            "95",
-            "96",
-            "97",
-            "98",
-            "99",
-            "100",
-            "101",
-            "102",
-            "103",
-            "104",
-            "105",
-            "106",
-            "107",
-            "108",
-            "109",
-            "110",
-            "111",
-            "112",
-            "113",
-            "114",
-            "115",
-            "116",
-            "117",
-            "118",
-            "119",
-            "120",
-            "121",
-            "122",
-            "123",
-            "124",
-            "125",
-            "126",
-            "127",
-            "128",
-            "129"
+            "loopback@2.0.0",
+            "loopback@2.0.1",
+            "loopback@2.0.2",
+            "loopback@2.1.0",
+            "loopback@2.1.1",
+            "loopback@2.1.2",
+            "loopback@2.1.3",
+            "loopback@2.1.4",
+            "loopback@2.2.0",
+            "loopback@2.3.0",
+            "loopback@2.3.1",
+            "loopback@2.4.0",
+            "loopback@2.4.1",
+            "loopback@2.5.0",
+            "loopback@2.6.0",
+            "loopback@2.7.0",
+            "loopback@2.8.0",
+            "loopback@2.8.1",
+            "loopback@2.8.2",
+            "loopback@2.8.3",
+            "loopback@2.8.4",
+            "loopback@2.8.5",
+            "loopback@2.8.6",
+            "loopback@2.8.7",
+            "loopback@2.8.8",
+            "loopback@2.9.0",
+            "loopback@2.10.0",
+            "loopback@2.10.1",
+            "loopback@2.10.2",
+            "loopback@2.11.0",
+            "loopback@2.12.0",
+            "loopback@2.12.1",
+            "loopback@2.13.0",
+            "loopback@2.14.0",
+            "loopback@2.15.0",
+            "loopback@2.16.0",
+            "loopback@2.16.1",
+            "loopback@2.16.3",
+            "loopback@2.17.0",
+            "loopback@2.17.1",
+            "loopback@2.17.2",
+            "loopback@2.17.3",
+            "loopback@2.18.0",
+            "loopback@2.19.0",
+            "loopback@2.19.1",
+            "loopback@2.20.0",
+            "loopback@2.21.0",
+            "loopback@2.22.0",
+            "loopback@2.22.1",
+            "loopback@2.22.2",
+            "loopback@2.23.0",
+            "loopback@2.25.0",
+            "loopback@2.26.0",
+            "loopback@2.26.1",
+            "loopback@2.26.2",
+            "loopback@2.27.0",
+            "loopback@2.28.0",
+            "loopback@2.29.0",
+            "loopback@2.29.1",
+            "loopback@2.30.0",
+            "loopback@2.31.0",
+            "loopback@2.32.0",
+            "loopback@2.33.0",
+            "loopback@2.34.0",
+            "loopback@2.34.1",
+            "loopback@2.35.0",
+            "loopback@2.36.0",
+            "loopback@2.36.2",
+            "loopback@2.37.0",
+            "loopback@2.37.1",
+            "loopback@2.38.0",
+            "loopback@2.38.1",
+            "loopback@2.38.2",
+            "loopback@2.38.3",
+            "loopback@2.39.0",
+            "loopback@2.39.1",
+            "loopback@2.39.2",
+            "loopback@2.40.0",
+            "loopback@2.41.0",
+            "loopback@2.41.1",
+            "loopback@2.41.2",
+            "loopback@3.0.0",
+            "loopback@3.1.0",
+            "loopback@3.1.1",
+            "loopback@3.2.0",
+            "loopback@3.2.1",
+            "loopback@3.3.0",
+            "loopback@3.4.0",
+            "loopback@3.5.0",
+            "loopback@3.6.0",
+            "loopback@3.7.0",
+            "loopback@3.8.0",
+            "loopback@3.9.0",
+            "loopback@3.10.0",
+            "loopback@3.10.1",
+            "loopback@3.11.0",
+            "loopback@3.11.1",
+            "loopback@3.12.0",
+            "loopback@3.13.0",
+            "loopback@3.14.0",
+            "loopback@3.15.0",
+            "loopback@3.16.0",
+            "loopback@3.16.1",
+            "loopback@3.16.2",
+            "loopback@3.17.0",
+            "loopback@3.17.1",
+            "loopback@3.18.0",
+            "loopback@3.18.1",
+            "loopback@3.18.2",
+            "loopback@3.18.3",
+            "loopback@3.19.0",
+            "loopback@3.19.1",
+            "loopback@3.19.2",
+            "loopback@3.19.3",
+            "loopback@3.20.0",
+            "loopback@3.21.0",
+            "loopback@3.22.0",
+            "loopback@3.22.1",
+            "loopback@3.22.2",
+            "loopback@3.22.3",
+            "loopback@3.23.0",
+            "loopback@3.23.1",
+            "loopback@3.23.2",
+            "loopback@3.24.0",
+            "loopback@3.24.1",
+            "loopback@3.24.2",
+            "loopback@3.25.0",
+            "loopback@3.25.1"
           ]
         }
       ]

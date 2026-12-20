@@ -1,0 +1,50 @@
+# SPDX-FileCopyrightText: LoopBack Contributors
+# SPDX-License-Identifier: MIT
+# Generated from the advisory YAML by `npm run advisories:generate`. Do not edit.
+identifier: "GMS-2019-37"
+identifiers:
+  - "GHSA-hxwc-5vw9-2w4w"
+  - "GHSA-m734-r4g6-34f9"
+  - "GMS-2019-37"
+  - "GMS-2020-360"
+  - "SNYK-JS-LOOPBACKCONNECTORMONGODB-73555"
+  - "LBSEC-20180815-1"
+package_slug: "npm/loopback-connector-mongodb"
+title: "LoopBack Security Advisory 08-15-2018"
+description: "MongoDB Connector for LoopBack fails to properly sanitize a filter passed to query the database by allowing the dangerous `$where` property to be passed to the MongoDB Driver. The Driver allows the special `$where` property in a filter to execute JavaScript (client can pass in a malicious script) on the database Driver. This is an [intended feature of MongoDB](https://docs.mongodb.com/manual/core/server-side-javascript/) unless [disabled (instructions here)](https://docs.mongodb.com/manual/core/server-side-javascript/#disable-server-side-js).
+
+
+  An example malicious query:
+
+
+  ```
+
+  GET /POST filter={\"where\": {\"$where\": \"function(){sleep(5000); return this.title.contains('Hello');}\"}}
+
+  ```
+
+
+  The above makes the database sleep for 5 seconds and then returns all \"Posts\" with the title containing the word `Hello`."
+date: "2026-12-20"
+pubdate: "2018-08-15"
+affected_range: "<3.6.0"
+fixed_versions:
+  - "3.6.0"
+affected_versions: "All versions before 3.6.0"
+solution: "Upgrade to `loopback-connector-mongodb@3.6.0` or later."
+credit: "Nelson Brandão"
+urls:
+  - "https://security.loopback.io/en/advisories/csaf/lbsec-20180815-1.json"
+  - "https://loopback.io/doc/en/sec/Security-advisory-08-15-2018.html"
+  - "https://security.loopback.io/en/advisories/osv/lbsec-20180815-1.osv.json"
+  - "https://github.com/advisories/GHSA-hxwc-5vw9-2w4w"
+  - "https://github.com/advisories/GHSA-m734-r4g6-34f9"
+  - "https://security.snyk.io/vuln/SNYK-JS-LOOPBACKCONNECTORMONGODB-73555"
+  - "https://github.com/loopbackio/loopback-connector-mongodb/issues/403"
+  - "https://github.com/loopbackio/loopback-connector-mongodb/commit/ee24cd08b8ccc32711264831c71b1da628df357b"
+  - "https://github.com/loopbackio/loopback-connector-mongodb/pull/452"
+  - "https://www.npmjs.com/package/loopback-connector-mongodb"
+cvss_v3: "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N"
+cwe_ids:
+  - "CWE-89"
+uuid: "dc4e6474-f25d-5ccb-948a-adbd5251e20c"

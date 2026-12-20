@@ -10,7 +10,27 @@
         {
           "events": [
             {
-              "introduced": ""
+              "introduced": "2.0.0"
+            },
+            {
+              "fixed": "2.42.0"
+            },
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.26.0"
+            }
+          ],
+          "type": "SEMVER"
+        },
+        {
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2dd98a368b719e85644c7cd901694ac38393d808"
             },
             {
               "fixed": "58a0e6c8e95c346442a055510bc14e36207e7d85"
@@ -18,40 +38,6 @@
           ],
           "repo": "https://github.com/strongloop/loopback.git",
           "type": "GIT"
-        },
-        {
-          "events": [
-            {
-              "introduced": "2.0.0"
-            },
-            {
-              "fixed": "2.41.1"
-            }
-          ],
-          "type": "SEMVER"
-        },
-        {
-          "events": [
-            {
-              "introduced": ""
-            },
-            {
-              "fixed": "2dd98a368b719e85644c7cd901694ac38393d808"
-            }
-          ],
-          "repo": "https://github.com/strongloop/loopback.git",
-          "type": "GIT"
-        },
-        {
-          "events": [
-            {
-              "introduced": "3.0.0"
-            },
-            {
-              "fixed": "3.24.1"
-            }
-          ],
-          "type": "SEMVER"
         }
       ],
       "versions": [
@@ -134,6 +120,8 @@
         "2.39.2",
         "2.40.0",
         "2.41.0",
+        "2.41.1",
+        "2.41.2",
         "3.0.0",
         "3.1.0",
         "3.1.1",
@@ -176,70 +164,79 @@
         "3.23.0",
         "3.23.1",
         "3.23.2",
-        "3.24.0"
+        "3.24.0",
+        "3.24.1",
+        "3.24.2",
+        "3.25.0",
+        "3.25.1"
       ]
     }
   ],
-  "aliases": ["GHSA-724c-6vrf-99rq", "GMS-2020-358"],
+  "aliases": [
+    "GHSA-724c-6vrf-99rq",
+    "GMS-2020-358"
+  ],
   "credits": [
     {
+      "contact": [
+        "https://github.com/gabjauf"
+      ],
       "name": "@gabjauf",
-      "urls": ["https://github.com/gabjauf"]
+      "type": "REPORTER"
     }
   ],
   "database_specific": {
-    "CWE": "CWE-89"
+    "cwe_ids": [
+      "CWE-89"
+    ]
   },
-  "details": "The built-in `User` model's `login` method allows search criteria objects to be passed as values for its `email`, `username`, and `realm` parameters.\nUsing conditional properties like `neq` and `regexp`, an unspecific but valid username or email can be used for trying the weak password.\n\nFor example, if the hacker guesses there are some users in the system have a weak password 'x', this query:\n\n```js\nUser.login({username: {'regexp': '^ap'}, password: 'x'});\n```\n\nwill set the username to the first user whose username starts with `ap`, against whose account the password-guessing attack can be performed.",
+  "details": "The built-in `User` model's `login` method allows search criteria objects to be passed as values for its `email`, `username`, and `realm` parameters.\nUsing conditional properties like `neq` and `regexp`, an unspecific but valid username or email can be used for trying the weak password.\n\nFor example, if the hacker guesses there are some users in the system have a weak password 'x', this query:\n\n```js\nUser.login({username: {'regexp': '^ap'}, password: 'x'});\n```\n\nwill set the username to the first user whose username starts with `ap`, against whose account the password-guessing attack can be performed.\n\n### The fix\n\n`User.login` does not accept objects as parameters anymore. `email`, `username`, and `realm` values must be strings, else\na 400 Bad Request error is returned.",
   "id": "LBSEC-20190617-1",
-  "modified": "1970-01-01T00:00:00.000Z",
+  "modified": "2026-12-20T00:00:00.000Z",
+  "published": "2019-06-17T00:00:00.000Z",
   "references": [
     {
       "type": "ADVISORY",
+      "url": "https://security.loopback.io/en/advisories/csaf/lbsec-20190617-1.json"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://loopback.io/doc/en/sec/Security-advisory-06-17-2019.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://security.loopback.io/en/advisories/osv/lbsec-20190617-1.osv.json"
+    },
+    {
+      "type": "ADVISORY",
       "url": "https://github.com/advisories/GHSA-724c-6vrf-99rq"
-    },
-    {
-      "type": "ADVISORY",
-      "url": "https://security.loopback.io/en/advisories/csaf/lbsa-20190617-1.csaf.json"
-    },
-    {
-      "type": "ADVISORY",
-      "url": "https://security.loopback.io/en/advisories/html/lbsa-20190617-1.html"
-    },
-    {
-      "type": "ADVISORY",
-      "url": "https://security.loopback.io/en/advisories/osv/lbsa-20190617-1.osv.json"
-    },
-    {
-      "type": "PACKAGE",
-      "url": "https://loopback.io"
-    },
-    {
-      "type": "PACKAGE",
-      "url": "https://www.npmjs.com/package/loopback"
     },
     {
       "type": "REPORT",
       "url": "https://github.com/strongloop/loopback/issues/4195"
     },
     {
-      "type": "WEB",
+      "type": "FIX",
       "url": "https://github.com/strongloop/loopback/commit/2dd98a368b719e85644c7cd901694ac38393d808"
     },
     {
-      "type": "WEB",
+      "type": "FIX",
       "url": "https://github.com/strongloop/loopback/commit/58a0e6c8e95c346442a055510bc14e36207e7d85"
     },
     {
-      "type": "WEB",
+      "type": "FIX",
+      "url": "https://github.com/strongloop/loopback/pull/4208"
+    },
+    {
+      "type": "FIX",
       "url": "https://github.com/strongloop/loopback/pull/4213"
     },
     {
-      "type": "WEB",
-      "url": "https://github.com/strongloop/loopback/pull/4208"
+      "type": "PACKAGE",
+      "url": "https://www.npmjs.com/package/loopback"
     }
   ],
-  "schema_version": "1.2.0",
+  "schema_version": "1.9.3",
   "severity": [
     {
       "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
