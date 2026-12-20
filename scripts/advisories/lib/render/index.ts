@@ -1,0 +1,107 @@
+// SPDX-FileCopyrightText: LoopBack Contributors
+// SPDX-License-Identifier: MIT
+
+// Every file generated for one advisory, as text ready to write or compare.
+
+import {config} from '../../config.ts';
+import {advisoryFiles, formatJson, formatYaml} from '../files.ts';
+import type {Advisory} from '../types.ts';
+import {renderCsaf20} from './csaf20.ts';
+import {renderCsaf21} from './csaf21.ts';
+import {renderGemnasium} from './gemnasium.ts';
+import {renderMarkdown} from './markdown.ts';
+import {renderOsv} from './osv.ts';
+
+export interface OutputFile {
+  path: string;
+  /** What the file is, for messages and for picking a validator. */
+  format: 'csaf-2.0' | 'csaf-2.1' | 'osv' | 'gemnasium' | 'markdown';
+  /** The rendered object, before formatting. */
+  data: unknown;
+  text: string;
+}
+
+/** The files that are committed to the repository. */
+export function renderPublished(advisory: Advisory): OutputFile[] {
+  const files = advisoryFiles(advisory.slug);
+  const csaf = config.publishedCsafVersion === '2.0' ? csaf20File : csaf21File;
+  return [
+    csaf(advisory, files.csaf),
+    jsonFile(files.osv, 'osv', renderOsv(advisory)),
+    markdownFile(files.markdown, renderMarkdown(advisory)),
+    ...advisory.packages.map(pkg =>
+      yamlFile(
+        files.gemnasium(pkg.name),
+        'gemnasium',
+        renderGemnasium(advisory, pkg),
+      ),
+    ),
+  ];
+}
+
+/** The CSAF version that isn't published, so CI can keep it valid too. */
+export function renderUnpublished(advisory: Advisory): OutputFile[] {
+  const file = advisoryFiles(advisory.slug).csaf.replace(
+    '.csaf.json',
+    '.unpublished.csaf.json',
+  );
+  return [
+    config.publishedCsafVersion === '2.0'
+      ? csaf21File(advisory, file)
+      : csaf20File(advisory, file),
+  ];
+}
+
+function csaf20File(advisory: Advisory, path: string): OutputFile {
+  return jsonFile(path, 'csaf-2.0', renderCsaf20(advisory));
+}
+
+function csaf21File(advisory: Advisory, path: string): OutputFile {
+  return jsonFile(path, 'csaf-2.1', renderCsaf21(advisory));
+}
+
+function jsonFile(
+  path: string,
+  format: OutputFile['format'],
+  data: object,
+): OutputFile {
+  // Validators see exactly what is written, key order included.
+  const clean = sortKeys(withoutUndefined(data));
+  return {path, format, data: clean, text: formatJson(clean)};
+}
+
+function markdownFile(path: string, text: string): OutputFile {
+  return {path, format: 'markdown', data: text, text};
+}
+
+function yamlFile(
+  path: string,
+  format: OutputFile['format'],
+  data: object,
+): OutputFile {
+  const clean = withoutUndefined(data);
+  return {path, format, data: clean, text: formatYaml(clean, yamlHeader)};
+}
+
+// REUSE-IgnoreStart
+const yamlHeader =
+  '# SPDX-FileCopyrightText: LoopBack Contributors\n' +
+  '# SPDX-License-Identifier: MIT\n' +
+  '# Generated from the advisory YAML by `npm run advisories:generate`. Do not edit.\n';
+// REUSE-IgnoreEnd
+
+/** Keys in alphabetical order at every level, so output never reorders. */
+function sortKeys(value: unknown): unknown {
+  if (Array.isArray(value)) return value.map(sortKeys);
+  if (value === null || typeof value !== 'object') return value;
+  return Object.fromEntries(
+    Object.keys(value)
+      .sort()
+      .map(key => [key, sortKeys((value as Record<string, unknown>)[key])]),
+  );
+}
+
+/** Optional fields are `undefined` in the renderers; drop them before output. */
+function withoutUndefined<T>(value: T): T {
+  return JSON.parse(JSON.stringify(value));
+}

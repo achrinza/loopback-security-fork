@@ -1,0 +1,96 @@
+// SPDX-FileCopyrightText: LoopBack Contributors
+// SPDX-License-Identifier: MIT
+
+// Where each advisory's files live, and how they're read and written.
+
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import YAML from 'yaml';
+
+export const repoRoot = path.resolve(import.meta.dirname, '../../..');
+export const advisoriesDir = path.join(repoRoot, 'advisories');
+
+/** Every file that belongs to one advisory, by role. */
+export interface AdvisoryFiles {
+  dir: string;
+  source: string;
+  versions: string;
+  csaf: string;
+  osv: string;
+  markdown: string;
+  /** Gemnasium files are per package; call with the package name. */
+  gemnasium(packageName: string): string;
+}
+
+export function advisoryFiles(slug: string): AdvisoryFiles {
+  const dir = path.join(advisoriesDir, slug);
+  const file = (suffix: string) => path.join(dir, `${slug}.${suffix}`);
+  return {
+    dir,
+    source: file('yaml'),
+    versions: file('versions.json'),
+    csaf: file('csaf.json'),
+    osv: file('osv.json'),
+    markdown: file('md'),
+    gemnasium: packageName =>
+      file(`${packageFileName(packageName)}.gemnasium.yaml`),
+  };
+}
+
+/** `@loopback/rest` → `loopback-rest`. */
+function packageFileName(packageName: string): string {
+  return packageName.replace(/^@/, '').replace(/\//g, '-');
+}
+
+/** Slugs of every advisory that has a source YAML, oldest first. */
+export async function listAdvisories(): Promise<string[]> {
+  const entries = await fs.readdir(advisoriesDir, {withFileTypes: true});
+  const slugs = entries.filter(e => e.isDirectory()).map(e => e.name);
+  const withSource = await Promise.all(
+    slugs.map(async slug =>
+      (await exists(advisoryFiles(slug).source)) ? slug : undefined,
+    ),
+  );
+  return withSource.filter((s): s is string => s !== undefined).sort();
+}
+
+export async function exists(file: string): Promise<boolean> {
+  return fs.access(file).then(
+    () => true,
+    () => false,
+  );
+}
+
+export async function readYaml(file: string): Promise<unknown> {
+  return YAML.parse(await fs.readFile(file, 'utf8'));
+}
+
+export async function readJson(file: string): Promise<unknown> {
+  return JSON.parse(await fs.readFile(file, 'utf8'));
+}
+
+/** All generated files use the same formatting, so diffs stay small. */
+export function formatJson(value: unknown): string {
+  return JSON.stringify(value, undefined, 2) + '\n';
+}
+
+/**
+ * Every string double-quoted, as GitLab's own advisories are. Unquoted, a
+ * date like 2020-11-30 would be read as a Date by YAML 1.1 parsers.
+ */
+export function formatYaml(value: unknown, headerComment: string): string {
+  const body = YAML.stringify(value, {
+    lineWidth: 0,
+    defaultStringType: 'QUOTE_DOUBLE',
+    defaultKeyType: 'PLAIN',
+  });
+  return headerComment + body;
+}
+
+export async function writeText(file: string, text: string): Promise<void> {
+  await fs.writeFile(file, text, 'utf8');
+}
+
+export function relative(file: string): string {
+  return path.relative(repoRoot, file);
+}

@@ -1,0 +1,256 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/loopbackio/security/scripts/advisories/advisory.schema.json",
+  "title": "LoopBack Security Advisory source",
+  "description": "The hand-written source of one advisory. CSAF, OSV and Gemnasium files are generated from it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "status",
+    "revisions",
+    "cwe",
+    "cvss",
+    "summary",
+    "description",
+    "affected"
+  ],
+  "properties": {
+    "id": {
+      "description": "Advisory ID. The folder and file names are its lower-case form.",
+      "type": "string",
+      "pattern": "^LBSEC-[0-9]{8}-[1-9][0-9]*$"
+    },
+    "title": {
+      "description": "Title without the ID; the ID is prefixed when generating.",
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "description": "CSAF document status.",
+      "enum": ["draft", "interim", "final"]
+    },
+    "revisions": {
+      "description": "Revision history, oldest first.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["number", "date", "summary"],
+        "properties": {
+          "number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "date": {
+            "description": "Release date of this revision (YYYY-MM-DD).",
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "aliases": {
+      "description": "IDs other databases gave this vulnerability.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^(CVE-[0-9]{4}-[0-9]{4,}|GHSA(-[23456789cfghjmpqrvwx]{4}){3}|GMS-[0-9]{4}-[0-9]+|SNYK-[A-Z0-9-]+)$"
+      }
+    },
+    "cwe": {
+      "description": "A CWE ID or a chain in Red Hat cwe-toolkit notation: `->` means leads to, `|` means or, e.g. `CWE-20->(CWE-125|CWE-787)`.",
+      "type": "string",
+      "pattern": "^\\(?CWE-[1-9][0-9]*(\\|CWE-[1-9][0-9]*)*\\)?(->\\(?CWE-[1-9][0-9]*(\\|CWE-[1-9][0-9]*)*\\)?)*$"
+    },
+    "cwe_primary": {
+      "description": "Only needed when the chain starts with alternatives: which CWE to use where a format takes one.",
+      "type": "string",
+      "pattern": "^CWE-[1-9][0-9]*$"
+    },
+    "cvss": {
+      "description": "CVSS 3.0 or 3.1 vector. Scores are computed from it.",
+      "type": "string",
+      "pattern": "^CVSS:3\\.[01]/"
+    },
+    "summary": {
+      "description": "One sentence. Markdown allowed.",
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "description": "Full description. Markdown allowed.",
+      "type": "string",
+      "minLength": 1
+    },
+    "fix": {
+      "description": "What was changed to fix it, for people reading the advisory. Markdown allowed.",
+      "type": "string",
+      "minLength": 1
+    },
+    "workaround": {
+      "description": "What users can do if they can't upgrade. Markdown allowed.",
+      "type": "string",
+      "minLength": 1
+    },
+    "credits": {
+      "description": "People and organisations to credit. Email addresses don't belong here: these files are public.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "anyOf": [
+          {
+            "required": ["name"]
+          },
+          {
+            "required": ["github"]
+          }
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "affiliation": {
+            "description": "Employer or organisation, shown in brackets after the name.",
+            "type": "string",
+            "minLength": 1
+          },
+          "github": {
+            "description": "GitHub username, without the @.",
+            "type": "string",
+            "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "type": {
+            "description": "What they did, using OSV's credit types.",
+            "enum": [
+              "finder",
+              "reporter",
+              "analyst",
+              "coordinator",
+              "remediation_developer",
+              "remediation_reviewer",
+              "remediation_verifier",
+              "tool",
+              "sponsor",
+              "other"
+            ]
+          }
+        }
+      }
+    },
+    "reported_via": {
+      "description": "How the vulnerability was reported to the LoopBack team.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["channel"],
+      "properties": {
+        "channel": {
+          "enum": ["email", "github-issue", "github-advisory", "chat", "other"]
+        },
+        "url": {
+          "description": "Public link to the report, if any. Added to the references as a report.",
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "affected": {
+      "description": "One entry per affected version range.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["package", "family", "introduced"],
+        "properties": {
+          "package": {
+            "description": "npm package name.",
+            "type": "string",
+            "pattern": "^(@[a-z0-9._-]+/)?[a-z0-9._-]+$"
+          },
+          "family": {
+            "description": "Product family in the CSAF product tree, e.g. `LoopBack 4`.",
+            "type": "string",
+            "minLength": 1
+          },
+          "repo": {
+            "description": "Git repository of the package; needed for `fix_commits`.",
+            "type": "string",
+            "pattern": "^https://github\\.com/[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$"
+          },
+          "introduced": {
+            "description": "First affected version, or `0` for every version before `fixed`.",
+            "type": "string"
+          },
+          "fixed": {
+            "description": "First fixed version. Leave out when there is no fix yet.",
+            "type": "string"
+          },
+          "fix_commits": {
+            "description": "Full commit SHAs in `repo` that fix this range.",
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            }
+          }
+        }
+      }
+    },
+    "references": {
+      "description": "Links. Fix commits, the npm page and our own published copies are added automatically.",
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["url"],
+            "properties": {
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "role": {
+                "description": "What the link is. Inferred from the URL when left out.",
+                "enum": [
+                  "advisory",
+                  "report",
+                  "fix",
+                  "introduced",
+                  "discussion",
+                  "article",
+                  "evidence",
+                  "detection",
+                  "package",
+                  "web"
+                ]
+              },
+              "label": {
+                "description": "Extra words for the CSAF summary, e.g. `LoopBack 3.x`.",
+                "type": "string"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -5,11 +5,15 @@
 
 # Vendors
 
-This directory contains directories (Usually Git Submodules) that are depended upon by this Git
-repository. If the directory is prefixed with `local-`, it is not a Git Submodule.
+This directory contains directories (usually Git submodules) that this Git
+repository depends on. If the directory is prefixed with `local-`, it is not a
+Git submodule.
 
-| Directory | Used by | Git Submodule?
-|-|-|-
-| `local-cpe/` | [CPE 2.3 Extended Dictionary validation](../cpe/README.md#scripts) | No
-| `osv-schema/` | [OSV 1.2.0 validation](../advisories/README.md#scripts) | Yes
-| `secvisogram/` | [CSAF 2.0 validation](../advisories/README.md#scripts) | Yes
+| Directory          | Used by                                                     | Git Submodule? |
+| ------------------ | ----------------------------------------------------------- | -------------- |
+| `local-gemnasium/` | [Gemnasium validation](../scripts/advisories/lib/schemas.ts) | No             |
+| `osv-schema/`      | [OSV validation](../scripts/advisories/lib/schemas.ts), pinned to v1.9.3 | Yes |
+
+CSAF validation uses the
+[`@secvisogram/csaf-validator-lib`](https://github.com/secvisogram/csaf-validator-lib)
+npm package.
