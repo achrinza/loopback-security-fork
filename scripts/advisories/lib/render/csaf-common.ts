@@ -5,6 +5,7 @@
 // version-specific renderers assemble these and add what differs.
 
 import {config} from '../../config.ts';
+import {cpeName} from '../cpe.ts';
 import {channelName} from '../references.ts';
 import {npmPurl} from '../resolve.ts';
 import type {
@@ -194,7 +195,7 @@ function productVersion(
       name: `${packageName}@${version}`,
       product_id: productId(packageName, version),
       product_identification_helper: identify(
-        cpe(packageName, version),
+        cpeName(packageName, version),
         npmPurl(packageName, version),
       ),
     },
@@ -206,23 +207,6 @@ export type IdentificationHelper = (cpe: string, purl: string) => object;
 
 function branch(category: string, name: string, branches: object[]) {
   return {branches, category, name};
-}
-
-/**
- * `@loopback/rest` 9.0.0 →
- * `cpe:2.3:a:openjsf:\@loopback\/rest:9.0.0:*:*:*:*:node.js:*:*`.
- *
- * This follows NVD's own names for npm packages: the package name as is, with
- * the characters CPE reserves escaped, and `node.js` as the target software.
- */
-function cpe(packageName: string, version: string): string {
-  const product = escapeCpe(packageName);
-  return `cpe:2.3:a:${config.cpeVendor}:${product}:${escapeCpe(version)}:*:*:*:*:node.js:*:*`;
-}
-
-/** CPE 2.3 formatted strings allow letters, digits, `_`, `-` and `.` unescaped. */
-function escapeCpe(value: string): string {
-  return value.replace(/[^A-Za-z0-9_.-]/g, c => `\\${c}`);
 }
 
 export function productStatus(advisory: Advisory) {

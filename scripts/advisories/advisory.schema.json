@@ -64,6 +64,10 @@
         "pattern": "^(CVE-[0-9]{4}-[0-9]{4,}|GHSA(-[23456789cfghjmpqrvwx]{4}){3}|GMS-[0-9]{4}-[0-9]+|SNYK-[A-Z0-9-]+)$"
       }
     },
+    "cna": {
+      "description": "The CVE Numbering Authority that publishes this advisory's CVE record. When set, the record is generated as `<id>.cve.json`. Leave it out when another CNA (such as GitHub) owns the CVE.",
+      "enum": ["openjsf"]
+    },
     "cwe": {
       "description": "A CWE ID or a chain in Red Hat cwe-toolkit notation: `->` means leads to, `|` means or, e.g. `CWE-20->(CWE-125|CWE-787)`.",
       "type": "string",

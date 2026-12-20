@@ -17,6 +17,8 @@
 
 export type Status = 'draft' | 'interim' | 'final';
 
+export type Cna = 'openjsf';
+
 export type SeverityLevel = 'low' | 'medium' | 'high' | 'critical';
 
 export interface Source {
@@ -25,6 +27,8 @@ export interface Source {
   status: Status;
   revisions: SourceRevision[];
   aliases?: string[];
+  /** The CNA that publishes the CVE record; we then write it too. */
+  cna?: Cna;
   cwe: string;
   cwe_primary?: string;
   /** Required unless `severity` is given. */
@@ -107,6 +111,7 @@ export interface Advisory {
   /** Oldest first. */
   revisions: Revision[];
   cve?: string;
+  cna?: Cna;
   otherAliases: Alias[];
   cwe: CweChain;
   cvss?: Cvss3;

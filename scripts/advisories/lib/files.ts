@@ -18,6 +18,8 @@ export interface AdvisoryFiles {
   csaf: string;
   osv: string;
   markdown: string;
+  /** Only for advisories whose CVE we publish (`cna:` in the source). */
+  cve: string;
   /** Gemnasium files are per package; call with the package name. */
   gemnasium(packageName: string): string;
 }
@@ -32,6 +34,7 @@ export function advisoryFiles(slug: string): AdvisoryFiles {
     csaf: file('csaf.json'),
     osv: file('osv.json'),
     markdown: file('md'),
+    cve: file('cve.json'),
     gemnasium: packageName =>
       file(`${packageFileName(packageName)}.gemnasium.yaml`),
   };

@@ -41,6 +41,8 @@ export async function checkOutput(output: OutputFile): Promise<Problem[]> {
       return checkSchema('osv', output.data, file);
     case 'gemnasium':
       return checkSchema('gemnasium', output.data, file);
+    case 'cve':
+      return checkSchema('cve', withPlaceholderCveId(output.data), file);
     case 'markdown':
       // No schema; loopback.io's Jekyll build is the real check.
       return [];
@@ -58,6 +60,21 @@ export async function checkUpToDate(output: OutputFile): Promise<Problem[]> {
   return committed === output.text
     ? []
     : [error(file, '', `out of date; ${hint}`)];
+}
+
+/**
+ * A record for a CVE that isn't reserved yet has no `cveMetadata`, which the
+ * schema requires; the CNA tools add it on publish. Check it as if it had one.
+ */
+function withPlaceholderCveId(record: unknown): unknown {
+  const r = record as {cveMetadata?: unknown};
+  if (r.cveMetadata) return record;
+  const placeholder = {
+    cveId: 'CVE-0000-00000',
+    assignerOrgId: '00000000-0000-4000-8000-000000000000',
+    state: 'PUBLISHED',
+  };
+  return {...r, cveMetadata: placeholder};
 }
 
 // ---------------------------------------------------------------------------

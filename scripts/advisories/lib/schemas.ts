@@ -1,8 +1,8 @@
 // SPDX-FileCopyrightText: LoopBack Contributors
 // SPDX-License-Identifier: MIT
 
-// JSON Schema checks for the source YAML, OSV and Gemnasium files. CSAF has
-// its own validator library (see `checks/output.ts`).
+// JSON Schema checks for the source YAML, OSV, Gemnasium and CVE files. CSAF
+// has its own validator library (see `checks/output.ts`).
 
 import {readFileSync} from 'node:fs';
 import path from 'node:path';
@@ -20,7 +20,22 @@ const schemaFiles = {
   source: 'scripts/advisories/advisory.schema.json',
   osv: 'vendors/osv-schema/validation/schema.json',
   gemnasium: 'vendors/local-gemnasium/schema.json',
+  cve: 'vendors/cve-schema/schema/CVE_Record_Format.json',
 };
+
+/**
+ * The CVE schema pulls in these files by `file:` references, relative to a
+ * checkout of the schema repository.
+ */
+const cveImports = [
+  'tags/adp-tags.json',
+  'tags/cna-tags.json',
+  'tags/reference-tags.json',
+  'imports/cvss/cvss-v2.0.json',
+  'imports/cvss/cvss-v3.0.json',
+  'imports/cvss/cvss-v3.1.json',
+  'imports/cvss/cvss-v4.0.json',
+];
 
 const ajvOptions = {strict: false, allErrors: true};
 
@@ -60,13 +75,28 @@ const cache = new Map<SchemaName, ValidateFunction>();
 
 function compiled(name: SchemaName): ValidateFunction {
   if (!cache.has(name)) {
-    const schema = JSON.parse(
-      readFileSync(path.join(repoRoot, schemaFiles[name]), 'utf8'),
-    );
     const ajv =
       name === 'osv' ? new Ajv2020(ajvOptions) : new Ajv(optionsFor(name));
     addFormats(ajv);
-    cache.set(name, ajv.compile(schema));
+    if (name === 'cve') addCveImports(ajv);
+    cache.set(name, ajv.compile(readJson(schemaFiles[name])));
   }
   return cache.get(name)!;
+}
+
+function addCveImports(ajv: Ajv) {
+  const dir = path.dirname(schemaFiles.cve);
+  for (const file of cveImports) {
+    // The CVSS 2.0 schema is draft-04, which Ajv doesn't ship; the CVSS
+    // schemas also carry draft-04 style `id`s. Neither matters for
+    // validating data, so both go.
+    const schema = readJson(path.join(dir, file));
+    delete schema.$schema;
+    delete schema.id;
+    ajv.addSchema(schema, `file:${file}`);
+  }
+}
+
+function readJson(file: string) {
+  return JSON.parse(readFileSync(path.join(repoRoot, file), 'utf8'));
 }

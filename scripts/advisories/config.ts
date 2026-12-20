@@ -39,6 +39,19 @@ export const config = {
   cpeVendor: 'openjsf',
 
   /**
+   * CVE Numbering Authorities we write CVE records for. An advisory opts in
+   * with `cna:`; the record follows the OpenJS CNA tools' shape
+   * (https://github.com/UlisesGascon/openjs-cna-tools).
+   */
+  cnas: {
+    openjsf: {
+      orgId: 'ce714d77-add3-4f53-aff5-83d477b104bb',
+      /** Every OpenJS CVE record links the CNA's list of advisories. */
+      advisoriesPage: 'https://cna.openjsf.org/security-advisories.html',
+    },
+  },
+
+  /**
    * Where the published CSAF and OSV copies live. CSAF requires the file name
    * to be the lower-case tracking ID plus `.json` (CSAF 2.0 section 5.1).
    */

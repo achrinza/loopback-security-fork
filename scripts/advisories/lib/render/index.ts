@@ -8,6 +8,7 @@ import {advisoryFiles, formatJson, formatYaml} from '../files.ts';
 import type {Advisory} from '../types.ts';
 import {renderCsaf20} from './csaf20.ts';
 import {renderCsaf21} from './csaf21.ts';
+import {renderCve} from './cve.ts';
 import {renderGemnasium} from './gemnasium.ts';
 import {renderMarkdown} from './markdown.ts';
 import {renderOsv} from './osv.ts';
@@ -15,7 +16,7 @@ import {renderOsv} from './osv.ts';
 export interface OutputFile {
   path: string;
   /** What the file is, for messages and for picking a validator. */
-  format: 'csaf-2.0' | 'csaf-2.1' | 'osv' | 'gemnasium' | 'markdown';
+  format: 'csaf-2.0' | 'csaf-2.1' | 'osv' | 'gemnasium' | 'markdown' | 'cve';
   /** The rendered object, before formatting. */
   data: unknown;
   text: string;
@@ -36,19 +37,35 @@ export function renderPublished(advisory: Advisory): OutputFile[] {
         renderGemnasium(advisory, pkg),
       ),
     ),
+    ...(advisory.cna
+      ? [jsonFile(files.cve, 'cve', renderCve(advisory, advisory.cna))]
+      : []),
   ];
 }
 
-/** The CSAF version that isn't published, so CI can keep it valid too. */
+/**
+ * Files that are checked but not written, so CI keeps them valid too: the
+ * CSAF version that isn't published, and the CVE record of advisories whose
+ * CVE another CNA owns, as if the OpenJS CNA were to publish it.
+ */
 export function renderUnpublished(advisory: Advisory): OutputFile[] {
-  const file = advisoryFiles(advisory.slug).csaf.replace(
-    '.csaf.json',
-    '.unpublished.csaf.json',
-  );
+  const files = advisoryFiles(advisory.slug);
+  const unpublished = (file: string) =>
+    file.replace(/\.(\w+)\.json$/, '.unpublished.$1.json');
+  const csaf = unpublished(files.csaf);
   return [
     config.publishedCsafVersion === '2.0'
-      ? csaf21File(advisory, file)
-      : csaf20File(advisory, file),
+      ? csaf21File(advisory, csaf)
+      : csaf20File(advisory, csaf),
+    ...(advisory.cna
+      ? []
+      : [
+          jsonFile(
+            unpublished(files.cve),
+            'cve',
+            renderCve(advisory, 'openjsf'),
+          ),
+        ]),
   ];
 }
 

@@ -20,6 +20,13 @@ is generated from it:
 | `<id>/<id>.osv.json`                 | [OSV 1.9.3][osv]                                       | No       |
 | `<id>/<id>.<package>.gemnasium.yaml` | [GitLab Advisory Database][gemnasium], one per package | No       |
 | `<id>/<id>.md`                       | The page for loopback.io/doc/en/sec/                   | No       |
+| `<id>/<id>.cve.json`                 | [CVE record 5.2][cve], only with `cna: openjsf`        | No       |
+
+The CVE record is written only when the OpenJS Foundation CNA publishes the CVE
+(`cna: openjsf` in the YAML). It follows the shape of the [OpenJS CNA
+tools][cna-tools], so it can be sent with `openjs-cna-experimental publish`.
+Every other advisory's record is still built and checked against the CVE schema,
+but not written, because GitHub owns those CVEs.
 
 `<id>` is the lower-case advisory ID, `lbsec-YYYYMMDD-N`, where `YYYYMMDD` is
 the date the advisory was first published and `N` counts advisories published on
@@ -96,3 +103,5 @@ future plans to add integration:
 [osv]: https://ossf.github.io/osv-schema/
 [gemnasium]: https://gitlab.com/gitlab-org/security-products/gemnasium-db
 [cwe-chains]: https://github.com/RedHatProductSecurity/cwe-toolkit
+[cve]: https://github.com/CVEProject/cve-schema
+[cna-tools]: https://github.com/UlisesGascon/openjs-cna-tools

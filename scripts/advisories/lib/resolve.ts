@@ -37,6 +37,7 @@ export async function resolveAdvisory(
     status: source.status,
     revisions,
     cve: source.aliases?.find(a => a.startsWith('CVE-')),
+    cna: source.cna,
     otherAliases: otherAliases(source.aliases),
     cwe: await resolveCweChain(source.cwe, source.cwe_primary, releaseDate),
     cvss: source.cvss ? parseCvss(source.cvss) : undefined,
