@@ -1,0 +1,339 @@
+{
+  "document": {
+    "acknowledgments": [
+      {
+        "names": [
+          "@konrad-2013"
+        ],
+        "urls": [
+          "https://github.com/konrad-2013"
+        ]
+      },
+      {
+        "names": [
+          "Aidan Harbison"
+        ]
+      }
+    ],
+    "aggregate_severity": {
+      "text": "Medium"
+    },
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Disclosure is not limited.\nSPDX-FileCopyrightText: LoopBack Contributors\nSPDX-License-Identifier: MIT",
+      "tlp": {
+        "label": "WHITE"
+      }
+    },
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "LoopBack",
+      "namespace": "https://loopback.io"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "LoopBack Security Advisory 09-21-2017 - CSAF Version",
+        "url": "https://security.loopback.io/en/advisories/csaf/lbsec-20170921-1.json"
+      },
+      {
+        "category": "self",
+        "summary": "LoopBack Security Advisory 09-21-2017 - HTML Version",
+        "url": "https://loopback.io/doc/en/sec/Security-advisory-09-21-2017.html"
+      },
+      {
+        "category": "self",
+        "summary": "LoopBack Security Advisory 09-21-2017 - OSV Version",
+        "url": "https://security.loopback.io/en/advisories/osv/lbsec-20170921-1.osv.json"
+      }
+    ],
+    "title": "LoopBack Security Advisory 09-21-2017",
+    "tracking": {
+      "current_release_date": "2026-12-20T00:00:00.000Z",
+      "generator": {
+        "engine": {
+          "name": "loopbackio/security advisory generator"
+        }
+      },
+      "id": "LBSEC-20170921-1",
+      "initial_release_date": "2017-09-21T00:00:00.000Z",
+      "revision_history": [
+        {
+          "date": "2017-09-21T00:00:00.000Z",
+          "number": "1",
+          "summary": "Initial release."
+        },
+        {
+          "date": "2026-12-20T00:00:00.000Z",
+          "number": "2",
+          "summary": "Published as CSAF and OSV, generated from one source."
+        }
+      ],
+      "status": "final",
+      "version": "2"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "branches": [
+                  {
+                    "branches": [
+                      {
+                        "category": "product_version",
+                        "name": "0.9.0",
+                        "product": {
+                          "name": "loopback-connector-couchdb2@0.9.0",
+                          "product_id": "loopback-connector-couchdb2@0.9.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-connector-couchdb2:0.9.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-connector-couchdb2@0.9.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.0.0",
+                        "product": {
+                          "name": "loopback-connector-couchdb2@1.0.0",
+                          "product_id": "loopback-connector-couchdb2@1.0.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-connector-couchdb2:1.0.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-connector-couchdb2@1.0.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.0.1",
+                        "product": {
+                          "name": "loopback-connector-couchdb2@1.0.1",
+                          "product_id": "loopback-connector-couchdb2@1.0.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-connector-couchdb2:1.0.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-connector-couchdb2@1.0.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.0.2",
+                        "product": {
+                          "name": "loopback-connector-couchdb2@1.0.2",
+                          "product_id": "loopback-connector-couchdb2@1.0.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-connector-couchdb2:1.0.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-connector-couchdb2@1.0.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.0.3",
+                        "product": {
+                          "name": "loopback-connector-couchdb2@1.0.3",
+                          "product_id": "loopback-connector-couchdb2@1.0.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-connector-couchdb2:1.0.3:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-connector-couchdb2@1.0.3"
+                          }
+                        }
+                      }
+                    ],
+                    "category": "product_name",
+                    "name": "loopback-connector-couchdb2"
+                  },
+                  {
+                    "branches": [
+                      {
+                        "category": "product_version",
+                        "name": "2.0.2",
+                        "product": {
+                          "name": "loopback-connector-cloudant@2.0.2",
+                          "product_id": "loopback-connector-cloudant@2.0.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-connector-cloudant:2.0.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-connector-cloudant@2.0.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.0.3",
+                        "product": {
+                          "name": "loopback-connector-cloudant@2.0.3",
+                          "product_id": "loopback-connector-cloudant@2.0.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-connector-cloudant:2.0.3:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-connector-cloudant@2.0.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.0.4",
+                        "product": {
+                          "name": "loopback-connector-cloudant@2.0.4",
+                          "product_id": "loopback-connector-cloudant@2.0.4",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-connector-cloudant:2.0.4:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-connector-cloudant@2.0.4"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.0.5",
+                        "product": {
+                          "name": "loopback-connector-cloudant@2.0.5",
+                          "product_id": "loopback-connector-cloudant@2.0.5",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-connector-cloudant:2.0.5:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-connector-cloudant@2.0.5"
+                          }
+                        }
+                      }
+                    ],
+                    "category": "product_name",
+                    "name": "loopback-connector-cloudant"
+                  }
+                ],
+                "category": "product_family",
+                "name": "LoopBack Juggler"
+              }
+            ],
+            "category": "product_family",
+            "name": "LoopBack"
+          }
+        ],
+        "category": "vendor",
+        "name": "LoopBack"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cwe": {
+        "id": "CWE-1395",
+        "name": "Dependency on Vulnerable Third-Party Component"
+      },
+      "ids": [
+        {
+          "system_name": "LoopBack Security Advisory",
+          "text": "LBSEC-20170921-1"
+        }
+      ],
+      "notes": [
+        {
+          "audience": "all",
+          "category": "description",
+          "text": "This is a third-party issue. `nano@6.4.0` and earlier use the `follow` package, which depends on two packages with known vulnerabilities:\n\n- `request@2.55.0`: remote memory exposure.\n- `hawk@2.3.1`: regular expression denial of service.\n\n`loopback-connector-couchdb2` allowed these versions of `nano`.\n`loopback-connector-cloudant` depends on `loopback-connector-couchdb2`, so it could be affected as well.",
+          "title": "Description"
+        },
+        {
+          "audience": "all",
+          "category": "summary",
+          "text": "`loopback-connector-couchdb2` depends on a version of `nano` that exposes remote memory.",
+          "title": "Summary"
+        },
+        {
+          "audience": "all",
+          "category": "details",
+          "text": "`loopback-connector-couchdb2` 1.0.3 requires `nano@^6.4.2`, which no longer uses the vulnerable packages.\n`loopback-connector-cloudant` 2.0.5 requires a fixed `loopback-connector-couchdb2`.",
+          "title": "The fix"
+        }
+      ],
+      "product_status": {
+        "first_affected": [
+          "loopback-connector-couchdb2@0.9.0",
+          "loopback-connector-cloudant@2.0.2"
+        ],
+        "fixed": [
+          "loopback-connector-couchdb2@1.0.3",
+          "loopback-connector-cloudant@2.0.5"
+        ],
+        "known_affected": [
+          "loopback-connector-couchdb2@0.9.0",
+          "loopback-connector-couchdb2@1.0.0",
+          "loopback-connector-couchdb2@1.0.1",
+          "loopback-connector-couchdb2@1.0.2",
+          "loopback-connector-cloudant@2.0.2",
+          "loopback-connector-cloudant@2.0.3",
+          "loopback-connector-cloudant@2.0.4"
+        ],
+        "last_affected": [
+          "loopback-connector-couchdb2@1.0.2",
+          "loopback-connector-cloudant@2.0.4"
+        ],
+        "recommended": [
+          "loopback-connector-couchdb2@1.0.3",
+          "loopback-connector-cloudant@2.0.5"
+        ]
+      },
+      "references": [
+        {
+          "category": "external",
+          "summary": "GitHub Commit: strongloop/loopback-connector-couchdb2",
+          "url": "https://github.com/strongloop/loopback-connector-couchdb2/commit/2ddb027979098747f2f1116b06b9b00a04cae2c1"
+        },
+        {
+          "category": "external",
+          "summary": "GitHub Pull Request",
+          "url": "https://github.com/strongloop/loopback-connector-couchdb2/pull/36"
+        },
+        {
+          "category": "external",
+          "summary": "NPM",
+          "url": "https://www.npmjs.com/package/loopback-connector-couchdb2"
+        },
+        {
+          "category": "external",
+          "summary": "NPM",
+          "url": "https://www.npmjs.com/package/loopback-connector-cloudant"
+        }
+      ],
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "date": "2017-09-26T20:03:00.732Z",
+          "details": "Upgrade to `loopback-connector-couchdb2@1.0.3` or later.",
+          "product_ids": [
+            "loopback-connector-couchdb2@0.9.0",
+            "loopback-connector-couchdb2@1.0.0",
+            "loopback-connector-couchdb2@1.0.1",
+            "loopback-connector-couchdb2@1.0.2"
+          ]
+        },
+        {
+          "category": "vendor_fix",
+          "date": "2018-03-22T17:06:57.554Z",
+          "details": "Upgrade to `loopback-connector-cloudant@2.0.5` or later.",
+          "product_ids": [
+            "loopback-connector-cloudant@2.0.2",
+            "loopback-connector-cloudant@2.0.3",
+            "loopback-connector-cloudant@2.0.4"
+          ]
+        },
+        {
+          "category": "workaround",
+          "details": "Make sure your lockfile resolves `nano` to 6.4.2 or later.",
+          "product_ids": [
+            "loopback-connector-couchdb2@0.9.0",
+            "loopback-connector-couchdb2@1.0.0",
+            "loopback-connector-couchdb2@1.0.1",
+            "loopback-connector-couchdb2@1.0.2",
+            "loopback-connector-cloudant@2.0.2",
+            "loopback-connector-cloudant@2.0.3",
+            "loopback-connector-cloudant@2.0.4"
+          ]
+        }
+      ]
+    }
+  ]
+}

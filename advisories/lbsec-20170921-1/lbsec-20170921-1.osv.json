@@ -1,0 +1,123 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "loopback-connector-couchdb2",
+        "purl": "pkg:npm/loopback-connector-couchdb2"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "0.9.0"
+            },
+            {
+              "fixed": "1.0.3"
+            }
+          ],
+          "type": "SEMVER"
+        },
+        {
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2ddb027979098747f2f1116b06b9b00a04cae2c1"
+            }
+          ],
+          "repo": "https://github.com/strongloop/loopback-connector-couchdb2.git",
+          "type": "GIT"
+        }
+      ],
+      "versions": [
+        "0.9.0",
+        "1.0.0",
+        "1.0.1",
+        "1.0.2"
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "loopback-connector-cloudant",
+        "purl": "pkg:npm/loopback-connector-cloudant"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "2.0.2"
+            },
+            {
+              "fixed": "2.0.5"
+            }
+          ],
+          "type": "SEMVER"
+        }
+      ],
+      "versions": [
+        "2.0.2",
+        "2.0.3",
+        "2.0.4"
+      ]
+    }
+  ],
+  "aliases": [],
+  "credits": [
+    {
+      "contact": [
+        "https://github.com/konrad-2013"
+      ],
+      "name": "@konrad-2013",
+      "type": "REPORTER"
+    },
+    {
+      "name": "Aidan Harbison",
+      "type": "REPORTER"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1395"
+    ],
+    "severity": "MEDIUM"
+  },
+  "details": "This is a third-party issue. `nano@6.4.0` and earlier use the `follow` package, which depends on two packages with known vulnerabilities:\n\n- `request@2.55.0`: remote memory exposure.\n- `hawk@2.3.1`: regular expression denial of service.\n\n`loopback-connector-couchdb2` allowed these versions of `nano`.\n`loopback-connector-cloudant` depends on `loopback-connector-couchdb2`, so it could be affected as well.\n\n### The fix\n\n`loopback-connector-couchdb2` 1.0.3 requires `nano@^6.4.2`, which no longer uses the vulnerable packages.\n`loopback-connector-cloudant` 2.0.5 requires a fixed `loopback-connector-couchdb2`.\n\n### Workaround\n\nMake sure your lockfile resolves `nano` to 6.4.2 or later.",
+  "id": "LBSEC-20170921-1",
+  "modified": "2026-12-20T00:00:00.000Z",
+  "published": "2017-09-21T00:00:00.000Z",
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://security.loopback.io/en/advisories/csaf/lbsec-20170921-1.json"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://loopback.io/doc/en/sec/Security-advisory-09-21-2017.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://security.loopback.io/en/advisories/osv/lbsec-20170921-1.osv.json"
+    },
+    {
+      "type": "FIX",
+      "url": "https://github.com/strongloop/loopback-connector-couchdb2/commit/2ddb027979098747f2f1116b06b9b00a04cae2c1"
+    },
+    {
+      "type": "FIX",
+      "url": "https://github.com/strongloop/loopback-connector-couchdb2/pull/36"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://www.npmjs.com/package/loopback-connector-couchdb2"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://www.npmjs.com/package/loopback-connector-cloudant"
+    }
+  ],
+  "schema_version": "1.9.3",
+  "summary": "`loopback-connector-couchdb2` depends on a version of `nano` that exposes remote memory."
+}

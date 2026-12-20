@@ -1,0 +1,51 @@
+# SPDX-FileCopyrightText: LoopBack Contributors
+# SPDX-License-Identifier: MIT
+# yaml-language-server: $schema=../../scripts/advisories/advisory.schema.json
+
+id: LBSEC-20170310-1
+title: LoopBack Security Advisory 03-10-2017
+status: final
+revisions:
+  - number: 1
+    date: 2017-03-10
+    summary: Initial release.
+  - number: 2
+    date: 2026-12-20
+    summary: Published as CSAF and OSV, generated from one source.
+
+cwe: CWE-22
+# The original page rated this "Medium-high" and gave no CVSS vector.
+severity: high
+
+summary: >-
+  `loopback-component-storage` is open to a directory traversal attack.
+description: |
+  A security leak exposed `loopback-component-storage` to a directory traversal attack.
+  An attacker could use a request to retrieve the content of the `server.js` file of a LoopBack application and crash the server.
+fix: |
+  File paths are now joined and expanded safely, so they can't leave the storage root.
+
+credits:
+  - name: Juho Nurminen
+    affiliation: 2NS - Second Nature Security Oy
+    type: finder
+
+affected:
+  - package: loopback-component-storage
+    family: LoopBack 2
+    repo: https://github.com/strongloop/loopback-component-storage
+    introduced: 1.0.5
+    fixed: 1.10.1
+    fix_commits:
+      - 3bf8757721996d1295a060c07fed8622fc052605
+  - package: loopback-component-storage
+    family: LoopBack 3
+    repo: https://github.com/strongloop/loopback-component-storage
+    introduced: 3.0.0
+    fixed: 3.0.1
+    fix_commits:
+      - c6978261c751add0f02d75206c089eeda9ea8ccb
+
+references:
+  - https://github.com/strongloop/loopback-component-storage/pull/189
+  - https://github.com/strongloop/loopback-component-storage/pull/191

@@ -52,13 +52,16 @@ function frontMatter(advisory: Advisory): string {
 
 /** `- **Security risk**: Medium (CVSS: 5.3), CVE-2020-4988` and the summary. */
 function keyFacts(advisory: Advisory): string {
-  const {baseSeverity, baseScore} = advisory.cvss;
-  const severity = baseSeverity.charAt(0) + baseSeverity.slice(1).toLowerCase();
+  const level = advisory.severity;
+  const severity = level.charAt(0).toUpperCase() + level.slice(1);
+  const score = advisory.cvss
+    ? ` (CVSS: ${advisory.cvss.baseScore.toFixed(1)})`
+    : '';
   const cve = advisory.cve
     ? `, [${advisory.cve}](https://www.cve.org/CVERecord?id=${advisory.cve})`
     : '';
   return [
-    `- **Security risk**: ${severity} (CVSS: ${baseScore.toFixed(1)})${cve}`,
+    `- **Security risk**: ${severity}${score}${cve}`,
     `- **Vulnerability**: ${advisory.summary}`,
   ].join('\n');
 }

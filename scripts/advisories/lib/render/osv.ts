@@ -24,7 +24,9 @@ export function renderOsv(advisory: Advisory) {
     aliases: aliases(advisory),
     summary: advisory.summary,
     details: details(advisory),
-    severity: [{type: 'CVSS_V3', score: advisory.cvss.vector}],
+    severity: advisory.cvss
+      ? [{type: 'CVSS_V3', score: advisory.cvss.vector}]
+      : undefined,
     affected: advisory.packages.map(affectedEntry),
     references: references(advisory),
     credits: advisory.credits.map(credit),
@@ -164,5 +166,7 @@ function databaseSpecific(advisory: Advisory) {
   return {
     cwe_ids: cwe.all.map(c => c.id),
     ...(cwe.all.length > 1 ? {cwe_chain: cwe.text} : {}),
+    // OSV has no field for a severity in words; GHSA puts it here too.
+    severity: advisory.severity.toUpperCase(),
   };
 }

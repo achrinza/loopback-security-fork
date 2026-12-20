@@ -32,7 +32,7 @@ export function renderGemnasium(advisory: Advisory, pkg: AffectedPackage) {
     credit: advisory.credits.map(c => c.label).join('; ') || undefined,
     urls: urls(advisory),
     // Gemnasium accepts base metrics only.
-    cvss_v3: advisory.cvss.baseVector,
+    cvss_v3: advisory.cvss?.baseVector,
     cwe_ids: advisory.cwe.all.map(c => c.id),
     uuid: stableUuid(`${advisory.selfLinks.html}#${pkg.name}`),
   };

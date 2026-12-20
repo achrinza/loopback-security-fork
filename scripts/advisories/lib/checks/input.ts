@@ -106,6 +106,7 @@ async function checkCwe(
 }
 
 function checkCvss(file: string, source: Source): Problem[] {
+  if (source.cvss === undefined) return [];
   const problem = cvssVectorProblem(source.cvss);
   return problem ? [error(file, '/cvss', problem)] : [];
 }

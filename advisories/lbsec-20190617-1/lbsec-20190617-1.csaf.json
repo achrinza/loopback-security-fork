@@ -11,6 +11,9 @@
         ]
       }
     ],
+    "aggregate_severity": {
+      "text": "Medium"
+    },
     "category": "csaf_security_advisory",
     "csaf_version": "2.0",
     "distribution": {
@@ -1680,6 +1683,10 @@
         "name": "Improper Neutralization of Special Elements used in an SQL Command"
       },
       "ids": [
+        {
+          "system_name": "LoopBack Security Advisory",
+          "text": "LBSEC-20190617-1"
+        },
         {
           "system_name": "GitHub",
           "text": "GHSA-724c-6vrf-99rq"

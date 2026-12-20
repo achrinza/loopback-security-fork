@@ -1,0 +1,101 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "loopback",
+        "purl": "pkg:npm/loopback"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "3.3.0"
+            },
+            {
+              "fixed": "3.16.0"
+            }
+          ],
+          "type": "SEMVER"
+        },
+        {
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0a2a45512cce883ef4f0a91b560195c151743e63"
+            }
+          ],
+          "repo": "https://github.com/strongloop/loopback.git",
+          "type": "GIT"
+        }
+      ],
+      "versions": [
+        "3.3.0",
+        "3.4.0",
+        "3.5.0",
+        "3.6.0",
+        "3.7.0",
+        "3.8.0",
+        "3.9.0",
+        "3.10.0",
+        "3.10.1",
+        "3.11.0",
+        "3.11.1",
+        "3.12.0",
+        "3.13.0",
+        "3.14.0",
+        "3.15.0"
+      ]
+    }
+  ],
+  "aliases": [],
+  "credits": [
+    {
+      "contact": [
+        "https://github.com/sebastianfelipe"
+      ],
+      "name": "@sebastianfelipe",
+      "type": "REPORTER"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-640"
+    ],
+    "severity": "MEDIUM"
+  },
+  "details": "When multiple User models were deployed, it was possible for a `resetToken` for `UserA` to be used to reset the password for `UserB`, or vice versa.\n\n### The fix\n\n`POST /reset-password` now checks that the access token belongs to the model whose password is being reset.",
+  "id": "LBSEC-20171024-1",
+  "modified": "2026-12-20T00:00:00.000Z",
+  "published": "2017-10-24T00:00:00.000Z",
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://security.loopback.io/en/advisories/csaf/lbsec-20171024-1.json"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://loopback.io/doc/en/sec/Security-advisory-10-24-2017.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://security.loopback.io/en/advisories/osv/lbsec-20171024-1.osv.json"
+    },
+    {
+      "type": "REPORT",
+      "url": "https://github.com/strongloop/loopback/issues/3577"
+    },
+    {
+      "type": "FIX",
+      "url": "https://github.com/strongloop/loopback/commit/0a2a45512cce883ef4f0a91b560195c151743e63"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://www.npmjs.com/package/loopback"
+    }
+  ],
+  "schema_version": "1.9.3",
+  "summary": "With several User models, a password reset token for one user can reset the password of a user of another model."
+}

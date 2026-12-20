@@ -188,7 +188,8 @@
   "database_specific": {
     "cwe_ids": [
       "CWE-89"
-    ]
+    ],
+    "severity": "MEDIUM"
   },
   "details": "The built-in `User` model's `login` method allows search criteria objects to be passed as values for its `email`, `username`, and `realm` parameters.\nUsing conditional properties like `neq` and `regexp`, an unspecific but valid username or email can be used for trying the weak password.\n\nFor example, if the hacker guesses there are some users in the system have a weak password 'x', this query:\n\n```js\nUser.login({username: {'regexp': '^ap'}, password: 'x'});\n```\n\nwill set the username to the first user whose username starts with `ap`, against whose account the password-guessing attack can be performed.\n\n### The fix\n\n`User.login` does not accept objects as parameters anymore. `email`, `username`, and `realm` values must be strings, else\na 400 Bad Request error is returned.",
   "id": "LBSEC-20190617-1",

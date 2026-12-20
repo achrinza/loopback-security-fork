@@ -1,0 +1,27 @@
+# SPDX-FileCopyrightText: LoopBack Contributors
+# SPDX-License-Identifier: MIT
+# Generated from the advisory YAML by `npm run advisories:generate`. Do not edit.
+identifier: "LBSEC-20171024-1"
+identifiers:
+  - "LBSEC-20171024-1"
+package_slug: "npm/loopback"
+title: "LoopBack Security Advisory 10-24-2017"
+description: "When multiple User models were deployed, it was possible for a `resetToken` for `UserA` to be used to reset the password for `UserB`, or vice versa."
+date: "2026-12-20"
+pubdate: "2017-10-24"
+affected_range: ">=3.3.0 <3.16.0"
+fixed_versions:
+  - "3.16.0"
+affected_versions: "All versions starting from 3.3.0 before 3.16.0"
+solution: "Upgrade to `loopback@3.16.0` or later."
+credit: "@sebastianfelipe"
+urls:
+  - "https://security.loopback.io/en/advisories/csaf/lbsec-20171024-1.json"
+  - "https://loopback.io/doc/en/sec/Security-advisory-10-24-2017.html"
+  - "https://security.loopback.io/en/advisories/osv/lbsec-20171024-1.osv.json"
+  - "https://github.com/strongloop/loopback/issues/3577"
+  - "https://github.com/strongloop/loopback/commit/0a2a45512cce883ef4f0a91b560195c151743e63"
+  - "https://www.npmjs.com/package/loopback"
+cwe_ids:
+  - "CWE-640"
+uuid: "eef66e9e-d98b-51bc-b1c1-45335fce0b1d"

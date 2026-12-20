@@ -15,6 +15,7 @@ import type {
   AffectedPackage,
   AffectedRange,
   Revision,
+  SeverityLevel,
   Source,
   SourceAffected,
   VersionCache,
@@ -38,7 +39,8 @@ export async function resolveAdvisory(
     cve: source.aliases?.find(a => a.startsWith('CVE-')),
     otherAliases: otherAliases(source.aliases),
     cwe: await resolveCweChain(source.cwe, source.cwe_primary, releaseDate),
-    cvss: parseCvss(source.cvss),
+    cvss: source.cvss ? parseCvss(source.cvss) : undefined,
+    severity: severityOf(source),
     summary: source.summary.trim(),
     description: source.description.trim(),
     fix: source.fix?.trim(),
@@ -53,6 +55,14 @@ export async function resolveAdvisory(
       html: config.pageHost + config.pagePath(source.id),
     },
   };
+}
+
+/** The CVSS base severity wins; the schema allows only one of the two. */
+function severityOf(source: Source): SeverityLevel {
+  if (source.severity) return source.severity;
+  const level = parseCvss(source.cvss!).baseSeverity.toLowerCase();
+  // A CVSS score of 0.0 has severity NONE; that's never worth an advisory.
+  return level === 'none' ? 'low' : (level as SeverityLevel);
 }
 
 function toCredit(credit: SourceCredit): Credit {

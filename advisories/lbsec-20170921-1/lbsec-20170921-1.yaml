@@ -1,0 +1,56 @@
+# SPDX-FileCopyrightText: LoopBack Contributors
+# SPDX-License-Identifier: MIT
+# yaml-language-server: $schema=../../scripts/advisories/advisory.schema.json
+
+id: LBSEC-20170921-1
+title: LoopBack Security Advisory 09-21-2017
+status: final
+revisions:
+  - number: 1
+    date: 2017-09-21
+    summary: Initial release.
+  - number: 2
+    date: 2026-12-20
+    summary: Published as CSAF and OSV, generated from one source.
+
+cwe: CWE-1395
+severity: medium
+
+summary: >-
+  `loopback-connector-couchdb2` depends on a version of `nano` that exposes
+  remote memory.
+description: |
+  This is a third-party issue. `nano@6.4.0` and earlier use the `follow` package, which depends on two packages with known vulnerabilities:
+
+  - `request@2.55.0`: remote memory exposure.
+  - `hawk@2.3.1`: regular expression denial of service.
+
+  `loopback-connector-couchdb2` allowed these versions of `nano`.
+  `loopback-connector-cloudant` depends on `loopback-connector-couchdb2`, so it could be affected as well.
+fix: |
+  `loopback-connector-couchdb2` 1.0.3 requires `nano@^6.4.2`, which no longer uses the vulnerable packages.
+  `loopback-connector-cloudant` 2.0.5 requires a fixed `loopback-connector-couchdb2`.
+workaround: |
+  Make sure your lockfile resolves `nano` to 6.4.2 or later.
+
+credits:
+  - github: konrad-2013
+    type: reporter
+  - name: Aidan Harbison
+    type: reporter
+
+affected:
+  - package: loopback-connector-couchdb2
+    family: LoopBack Juggler
+    repo: https://github.com/strongloop/loopback-connector-couchdb2
+    introduced: 0.9.0
+    fixed: 1.0.3
+    fix_commits:
+      - 2ddb027979098747f2f1116b06b9b00a04cae2c1
+  - package: loopback-connector-cloudant
+    family: LoopBack Juggler
+    introduced: 2.0.2
+    fixed: 2.0.5
+
+references:
+  - https://github.com/strongloop/loopback-connector-couchdb2/pull/36

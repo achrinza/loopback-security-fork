@@ -1,0 +1,498 @@
+{
+  "document": {
+    "acknowledgments": [
+      {
+        "names": [
+          "Juho Nurminen"
+        ],
+        "organization": "2NS - Second Nature Security Oy"
+      }
+    ],
+    "aggregate_severity": {
+      "text": "High"
+    },
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Disclosure is not limited.\nSPDX-FileCopyrightText: LoopBack Contributors\nSPDX-License-Identifier: MIT",
+      "tlp": {
+        "label": "WHITE"
+      }
+    },
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "LoopBack",
+      "namespace": "https://loopback.io"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "LoopBack Security Advisory 03-10-2017 - CSAF Version",
+        "url": "https://security.loopback.io/en/advisories/csaf/lbsec-20170310-1.json"
+      },
+      {
+        "category": "self",
+        "summary": "LoopBack Security Advisory 03-10-2017 - HTML Version",
+        "url": "https://loopback.io/doc/en/sec/Security-advisory-03-10-2017.html"
+      },
+      {
+        "category": "self",
+        "summary": "LoopBack Security Advisory 03-10-2017 - OSV Version",
+        "url": "https://security.loopback.io/en/advisories/osv/lbsec-20170310-1.osv.json"
+      }
+    ],
+    "title": "LoopBack Security Advisory 03-10-2017",
+    "tracking": {
+      "current_release_date": "2026-12-20T00:00:00.000Z",
+      "generator": {
+        "engine": {
+          "name": "loopbackio/security advisory generator"
+        }
+      },
+      "id": "LBSEC-20170310-1",
+      "initial_release_date": "2017-03-10T00:00:00.000Z",
+      "revision_history": [
+        {
+          "date": "2017-03-10T00:00:00.000Z",
+          "number": "1",
+          "summary": "Initial release."
+        },
+        {
+          "date": "2026-12-20T00:00:00.000Z",
+          "number": "2",
+          "summary": "Published as CSAF and OSV, generated from one source."
+        }
+      ],
+      "status": "final",
+      "version": "2"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "branches": [
+                  {
+                    "branches": [
+                      {
+                        "category": "product_version",
+                        "name": "1.0.5",
+                        "product": {
+                          "name": "loopback-component-storage@1.0.5",
+                          "product_id": "loopback-component-storage@1.0.5",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.0.5:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.0.5"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.0.6",
+                        "product": {
+                          "name": "loopback-component-storage@1.0.6",
+                          "product_id": "loopback-component-storage@1.0.6",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.0.6:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.0.6"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.1.0",
+                        "product": {
+                          "name": "loopback-component-storage@1.1.0",
+                          "product_id": "loopback-component-storage@1.1.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.1.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.1.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.2.0",
+                        "product": {
+                          "name": "loopback-component-storage@1.2.0",
+                          "product_id": "loopback-component-storage@1.2.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.2.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.2.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.3.0",
+                        "product": {
+                          "name": "loopback-component-storage@1.3.0",
+                          "product_id": "loopback-component-storage@1.3.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.3.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.3.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.3.1",
+                        "product": {
+                          "name": "loopback-component-storage@1.3.1",
+                          "product_id": "loopback-component-storage@1.3.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.3.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.3.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.4.0",
+                        "product": {
+                          "name": "loopback-component-storage@1.4.0",
+                          "product_id": "loopback-component-storage@1.4.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.4.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.4.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.5.0",
+                        "product": {
+                          "name": "loopback-component-storage@1.5.0",
+                          "product_id": "loopback-component-storage@1.5.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.5.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.5.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.5.1",
+                        "product": {
+                          "name": "loopback-component-storage@1.5.1",
+                          "product_id": "loopback-component-storage@1.5.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.5.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.5.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.6.0",
+                        "product": {
+                          "name": "loopback-component-storage@1.6.0",
+                          "product_id": "loopback-component-storage@1.6.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.6.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.6.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.6.1",
+                        "product": {
+                          "name": "loopback-component-storage@1.6.1",
+                          "product_id": "loopback-component-storage@1.6.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.6.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.6.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.7.0",
+                        "product": {
+                          "name": "loopback-component-storage@1.7.0",
+                          "product_id": "loopback-component-storage@1.7.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.7.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.7.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.8.0",
+                        "product": {
+                          "name": "loopback-component-storage@1.8.0",
+                          "product_id": "loopback-component-storage@1.8.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.8.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.8.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.8.1",
+                        "product": {
+                          "name": "loopback-component-storage@1.8.1",
+                          "product_id": "loopback-component-storage@1.8.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.8.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.8.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.9.0",
+                        "product": {
+                          "name": "loopback-component-storage@1.9.0",
+                          "product_id": "loopback-component-storage@1.9.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.9.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.9.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.9.1",
+                        "product": {
+                          "name": "loopback-component-storage@1.9.1",
+                          "product_id": "loopback-component-storage@1.9.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.9.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.9.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.9.2",
+                        "product": {
+                          "name": "loopback-component-storage@1.9.2",
+                          "product_id": "loopback-component-storage@1.9.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.9.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.9.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.10.0",
+                        "product": {
+                          "name": "loopback-component-storage@1.10.0",
+                          "product_id": "loopback-component-storage@1.10.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.10.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.10.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.10.1",
+                        "product": {
+                          "name": "loopback-component-storage@1.10.1",
+                          "product_id": "loopback-component-storage@1.10.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:1.10.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@1.10.1"
+                          }
+                        }
+                      }
+                    ],
+                    "category": "product_name",
+                    "name": "loopback-component-storage"
+                  }
+                ],
+                "category": "product_family",
+                "name": "LoopBack 2"
+              },
+              {
+                "branches": [
+                  {
+                    "branches": [
+                      {
+                        "category": "product_version",
+                        "name": "3.0.0",
+                        "product": {
+                          "name": "loopback-component-storage@3.0.0",
+                          "product_id": "loopback-component-storage@3.0.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:3.0.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@3.0.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.0.1",
+                        "product": {
+                          "name": "loopback-component-storage@3.0.1",
+                          "product_id": "loopback-component-storage@3.0.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-component-storage:3.0.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-component-storage@3.0.1"
+                          }
+                        }
+                      }
+                    ],
+                    "category": "product_name",
+                    "name": "loopback-component-storage"
+                  }
+                ],
+                "category": "product_family",
+                "name": "LoopBack 3"
+              }
+            ],
+            "category": "product_family",
+            "name": "LoopBack"
+          }
+        ],
+        "category": "vendor",
+        "name": "LoopBack"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cwe": {
+        "id": "CWE-22",
+        "name": "Improper Limitation of a Pathname to a Restricted Directory"
+      },
+      "ids": [
+        {
+          "system_name": "LoopBack Security Advisory",
+          "text": "LBSEC-20170310-1"
+        }
+      ],
+      "notes": [
+        {
+          "audience": "all",
+          "category": "description",
+          "text": "A security leak exposed `loopback-component-storage` to a directory traversal attack.\nAn attacker could use a request to retrieve the content of the `server.js` file of a LoopBack application and crash the server.",
+          "title": "Description"
+        },
+        {
+          "audience": "all",
+          "category": "summary",
+          "text": "`loopback-component-storage` is open to a directory traversal attack.",
+          "title": "Summary"
+        },
+        {
+          "audience": "all",
+          "category": "details",
+          "text": "File paths are now joined and expanded safely, so they can't leave the storage root.",
+          "title": "The fix"
+        }
+      ],
+      "product_status": {
+        "first_affected": [
+          "loopback-component-storage@1.0.5",
+          "loopback-component-storage@3.0.0"
+        ],
+        "fixed": [
+          "loopback-component-storage@1.10.1",
+          "loopback-component-storage@3.0.1"
+        ],
+        "known_affected": [
+          "loopback-component-storage@1.0.5",
+          "loopback-component-storage@1.0.6",
+          "loopback-component-storage@1.1.0",
+          "loopback-component-storage@1.2.0",
+          "loopback-component-storage@1.3.0",
+          "loopback-component-storage@1.3.1",
+          "loopback-component-storage@1.4.0",
+          "loopback-component-storage@1.5.0",
+          "loopback-component-storage@1.5.1",
+          "loopback-component-storage@1.6.0",
+          "loopback-component-storage@1.6.1",
+          "loopback-component-storage@1.7.0",
+          "loopback-component-storage@1.8.0",
+          "loopback-component-storage@1.8.1",
+          "loopback-component-storage@1.9.0",
+          "loopback-component-storage@1.9.1",
+          "loopback-component-storage@1.9.2",
+          "loopback-component-storage@1.10.0",
+          "loopback-component-storage@3.0.0"
+        ],
+        "last_affected": [
+          "loopback-component-storage@1.10.0",
+          "loopback-component-storage@3.0.0"
+        ],
+        "recommended": [
+          "loopback-component-storage@1.10.1",
+          "loopback-component-storage@3.0.1"
+        ]
+      },
+      "references": [
+        {
+          "category": "external",
+          "summary": "GitHub Commit: strongloop/loopback-component-storage (LoopBack 2)",
+          "url": "https://github.com/strongloop/loopback-component-storage/commit/3bf8757721996d1295a060c07fed8622fc052605"
+        },
+        {
+          "category": "external",
+          "summary": "GitHub Commit: strongloop/loopback-component-storage (LoopBack 3)",
+          "url": "https://github.com/strongloop/loopback-component-storage/commit/c6978261c751add0f02d75206c089eeda9ea8ccb"
+        },
+        {
+          "category": "external",
+          "summary": "GitHub Pull Request",
+          "url": "https://github.com/strongloop/loopback-component-storage/pull/189"
+        },
+        {
+          "category": "external",
+          "summary": "GitHub Pull Request",
+          "url": "https://github.com/strongloop/loopback-component-storage/pull/191"
+        },
+        {
+          "category": "external",
+          "summary": "NPM",
+          "url": "https://www.npmjs.com/package/loopback-component-storage"
+        }
+      ],
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "date": "2017-02-10T23:19:50.210Z",
+          "details": "Upgrade to `loopback-component-storage@1.10.1` or later.",
+          "product_ids": [
+            "loopback-component-storage@1.0.5",
+            "loopback-component-storage@1.0.6",
+            "loopback-component-storage@1.1.0",
+            "loopback-component-storage@1.2.0",
+            "loopback-component-storage@1.3.0",
+            "loopback-component-storage@1.3.1",
+            "loopback-component-storage@1.4.0",
+            "loopback-component-storage@1.5.0",
+            "loopback-component-storage@1.5.1",
+            "loopback-component-storage@1.6.0",
+            "loopback-component-storage@1.6.1",
+            "loopback-component-storage@1.7.0",
+            "loopback-component-storage@1.8.0",
+            "loopback-component-storage@1.8.1",
+            "loopback-component-storage@1.9.0",
+            "loopback-component-storage@1.9.1",
+            "loopback-component-storage@1.9.2",
+            "loopback-component-storage@1.10.0"
+          ]
+        },
+        {
+          "category": "vendor_fix",
+          "date": "2017-02-10T23:22:00.859Z",
+          "details": "Upgrade to `loopback-component-storage@3.0.1` or later.",
+          "product_ids": [
+            "loopback-component-storage@3.0.0"
+          ]
+        }
+      ]
+    }
+  ]
+}

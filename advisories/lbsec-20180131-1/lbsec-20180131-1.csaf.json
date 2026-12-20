@@ -1,0 +1,2050 @@
+{
+  "document": {
+    "acknowledgments": [
+      {
+        "names": [
+          "Josh West"
+        ],
+        "organization": "Super Humane",
+        "summary": "Reported via email"
+      },
+      {
+        "names": [
+          "Zach Metcalf"
+        ],
+        "organization": "Super Humane",
+        "summary": "Reported via email"
+      }
+    ],
+    "aggregate_severity": {
+      "text": "Medium"
+    },
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Disclosure is not limited.\nSPDX-FileCopyrightText: LoopBack Contributors\nSPDX-License-Identifier: MIT",
+      "tlp": {
+        "label": "WHITE"
+      }
+    },
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "LoopBack",
+      "namespace": "https://loopback.io"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "LoopBack Security Advisory 01-31-2018 - CSAF Version",
+        "url": "https://security.loopback.io/en/advisories/csaf/lbsec-20180131-1.json"
+      },
+      {
+        "category": "self",
+        "summary": "LoopBack Security Advisory 01-31-2018 - HTML Version",
+        "url": "https://loopback.io/doc/en/sec/Security-advisory-01-31-2018.html"
+      },
+      {
+        "category": "self",
+        "summary": "LoopBack Security Advisory 01-31-2018 - OSV Version",
+        "url": "https://security.loopback.io/en/advisories/osv/lbsec-20180131-1.osv.json"
+      },
+      {
+        "category": "external",
+        "summary": "Article: IBM API Connect, CVE-2018-1389",
+        "url": "https://www.ibm.com/support/pages/node/304429"
+      }
+    ],
+    "title": "LoopBack Security Advisory 01-31-2018",
+    "tracking": {
+      "current_release_date": "2026-12-20T00:00:00.000Z",
+      "generator": {
+        "engine": {
+          "name": "loopbackio/security advisory generator"
+        }
+      },
+      "id": "LBSEC-20180131-1",
+      "initial_release_date": "2018-01-31T00:00:00.000Z",
+      "revision_history": [
+        {
+          "date": "2018-01-31T00:00:00.000Z",
+          "number": "1",
+          "summary": "Initial release."
+        },
+        {
+          "date": "2026-12-20T00:00:00.000Z",
+          "number": "2",
+          "summary": "Published as CSAF and OSV, generated from one source."
+        }
+      ],
+      "status": "final",
+      "version": "2"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "branches": [
+                  {
+                    "branches": [
+                      {
+                        "category": "product_version",
+                        "name": "2.0.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.0.0",
+                          "product_id": "loopback-datasource-juggler@2.0.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.0.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.0.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.1.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.1.1",
+                          "product_id": "loopback-datasource-juggler@2.1.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.1.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.1.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.2.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.2.1",
+                          "product_id": "loopback-datasource-juggler@2.2.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.2.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.2.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.2.2",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.2.2",
+                          "product_id": "loopback-datasource-juggler@2.2.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.2.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.2.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.3.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.3.0",
+                          "product_id": "loopback-datasource-juggler@2.3.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.3.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.3.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.3.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.3.1",
+                          "product_id": "loopback-datasource-juggler@2.3.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.3.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.3.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.4.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.4.0",
+                          "product_id": "loopback-datasource-juggler@2.4.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.4.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.4.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.4.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.4.1",
+                          "product_id": "loopback-datasource-juggler@2.4.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.4.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.4.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.4.2",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.4.2",
+                          "product_id": "loopback-datasource-juggler@2.4.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.4.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.4.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.5.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.5.0",
+                          "product_id": "loopback-datasource-juggler@2.5.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.5.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.5.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.5.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.5.1",
+                          "product_id": "loopback-datasource-juggler@2.5.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.5.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.5.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.5.2",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.5.2",
+                          "product_id": "loopback-datasource-juggler@2.5.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.5.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.5.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.6.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.6.1",
+                          "product_id": "loopback-datasource-juggler@2.6.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.6.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.6.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.7.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.7.0",
+                          "product_id": "loopback-datasource-juggler@2.7.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.7.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.7.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.8.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.8.0",
+                          "product_id": "loopback-datasource-juggler@2.8.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.8.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.8.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.9.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.9.0",
+                          "product_id": "loopback-datasource-juggler@2.9.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.9.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.9.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.10.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.10.0",
+                          "product_id": "loopback-datasource-juggler@2.10.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.10.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.10.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.10.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.10.1",
+                          "product_id": "loopback-datasource-juggler@2.10.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.10.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.10.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.10.2",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.10.2",
+                          "product_id": "loopback-datasource-juggler@2.10.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.10.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.10.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.10.3",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.10.3",
+                          "product_id": "loopback-datasource-juggler@2.10.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.10.3:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.10.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.11.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.11.0",
+                          "product_id": "loopback-datasource-juggler@2.11.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.11.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.11.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.12.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.12.0",
+                          "product_id": "loopback-datasource-juggler@2.12.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.12.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.12.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.13.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.13.0",
+                          "product_id": "loopback-datasource-juggler@2.13.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.13.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.13.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.14.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.14.0",
+                          "product_id": "loopback-datasource-juggler@2.14.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.14.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.14.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.14.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.14.1",
+                          "product_id": "loopback-datasource-juggler@2.14.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.14.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.14.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.15.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.15.0",
+                          "product_id": "loopback-datasource-juggler@2.15.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.15.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.15.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.16.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.16.0",
+                          "product_id": "loopback-datasource-juggler@2.16.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.16.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.16.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.17.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.17.0",
+                          "product_id": "loopback-datasource-juggler@2.17.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.17.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.17.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.18.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.18.0",
+                          "product_id": "loopback-datasource-juggler@2.18.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.18.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.18.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.18.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.18.1",
+                          "product_id": "loopback-datasource-juggler@2.18.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.18.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.18.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.19.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.19.0",
+                          "product_id": "loopback-datasource-juggler@2.19.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.19.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.19.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.19.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.19.1",
+                          "product_id": "loopback-datasource-juggler@2.19.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.19.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.19.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.19.2",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.19.2",
+                          "product_id": "loopback-datasource-juggler@2.19.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.19.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.19.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.20.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.20.0",
+                          "product_id": "loopback-datasource-juggler@2.20.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.20.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.20.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.21.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.21.0",
+                          "product_id": "loopback-datasource-juggler@2.21.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.21.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.21.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.22.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.22.0",
+                          "product_id": "loopback-datasource-juggler@2.22.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.22.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.22.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.23.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.23.0",
+                          "product_id": "loopback-datasource-juggler@2.23.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.23.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.23.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.24.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.24.0",
+                          "product_id": "loopback-datasource-juggler@2.24.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.24.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.24.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.25.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.25.0",
+                          "product_id": "loopback-datasource-juggler@2.25.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.25.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.25.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.25.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.25.1",
+                          "product_id": "loopback-datasource-juggler@2.25.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.25.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.25.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.26.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.26.0",
+                          "product_id": "loopback-datasource-juggler@2.26.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.26.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.26.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.26.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.26.1",
+                          "product_id": "loopback-datasource-juggler@2.26.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.26.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.26.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.26.2",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.26.2",
+                          "product_id": "loopback-datasource-juggler@2.26.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.26.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.26.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.26.3",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.26.3",
+                          "product_id": "loopback-datasource-juggler@2.26.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.26.3:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.26.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.26.4",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.26.4",
+                          "product_id": "loopback-datasource-juggler@2.26.4",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.26.4:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.26.4"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.27.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.27.0",
+                          "product_id": "loopback-datasource-juggler@2.27.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.27.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.27.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.27.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.27.1",
+                          "product_id": "loopback-datasource-juggler@2.27.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.27.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.27.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.28.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.28.0",
+                          "product_id": "loopback-datasource-juggler@2.28.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.28.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.28.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.28.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.28.1",
+                          "product_id": "loopback-datasource-juggler@2.28.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.28.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.28.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.29.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.29.0",
+                          "product_id": "loopback-datasource-juggler@2.29.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.29.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.29.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.29.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.29.1",
+                          "product_id": "loopback-datasource-juggler@2.29.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.29.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.29.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.29.2",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.29.2",
+                          "product_id": "loopback-datasource-juggler@2.29.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.29.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.29.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.30.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.30.0",
+                          "product_id": "loopback-datasource-juggler@2.30.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.30.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.30.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.30.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.30.1",
+                          "product_id": "loopback-datasource-juggler@2.30.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.30.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.30.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.31.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.31.0",
+                          "product_id": "loopback-datasource-juggler@2.31.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.31.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.31.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.31.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.31.1",
+                          "product_id": "loopback-datasource-juggler@2.31.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.31.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.31.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.32.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.32.0",
+                          "product_id": "loopback-datasource-juggler@2.32.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.32.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.32.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.33.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.33.0",
+                          "product_id": "loopback-datasource-juggler@2.33.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.33.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.33.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.33.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.33.1",
+                          "product_id": "loopback-datasource-juggler@2.33.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.33.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.33.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.33.2",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.33.2",
+                          "product_id": "loopback-datasource-juggler@2.33.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.33.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.33.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.33.3",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.33.3",
+                          "product_id": "loopback-datasource-juggler@2.33.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.33.3:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.33.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.34.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.34.0",
+                          "product_id": "loopback-datasource-juggler@2.34.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.34.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.34.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.35.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.35.0",
+                          "product_id": "loopback-datasource-juggler@2.35.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.35.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.35.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.35.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.35.1",
+                          "product_id": "loopback-datasource-juggler@2.35.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.35.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.35.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.35.2",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.35.2",
+                          "product_id": "loopback-datasource-juggler@2.35.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.35.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.35.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.35.3",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.35.3",
+                          "product_id": "loopback-datasource-juggler@2.35.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.35.3:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.35.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.36.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.36.0",
+                          "product_id": "loopback-datasource-juggler@2.36.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.36.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.36.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.37.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.37.0",
+                          "product_id": "loopback-datasource-juggler@2.37.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.37.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.37.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.38.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.38.0",
+                          "product_id": "loopback-datasource-juggler@2.38.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.38.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.38.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.39.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.39.0",
+                          "product_id": "loopback-datasource-juggler@2.39.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.39.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.39.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.40.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.40.0",
+                          "product_id": "loopback-datasource-juggler@2.40.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.40.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.40.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.40.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.40.1",
+                          "product_id": "loopback-datasource-juggler@2.40.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.40.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.40.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.41.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.41.0",
+                          "product_id": "loopback-datasource-juggler@2.41.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.41.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.41.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.41.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.41.1",
+                          "product_id": "loopback-datasource-juggler@2.41.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.41.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.41.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.41.2",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.41.2",
+                          "product_id": "loopback-datasource-juggler@2.41.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.41.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.41.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.42.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.42.0",
+                          "product_id": "loopback-datasource-juggler@2.42.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.42.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.42.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.43.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.43.0",
+                          "product_id": "loopback-datasource-juggler@2.43.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.43.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.43.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.44.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.44.0",
+                          "product_id": "loopback-datasource-juggler@2.44.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.44.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.44.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.45.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.45.0",
+                          "product_id": "loopback-datasource-juggler@2.45.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.45.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.45.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.45.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.45.1",
+                          "product_id": "loopback-datasource-juggler@2.45.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.45.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.45.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.45.2",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.45.2",
+                          "product_id": "loopback-datasource-juggler@2.45.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.45.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.45.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.46.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.46.0",
+                          "product_id": "loopback-datasource-juggler@2.46.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.46.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.46.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.46.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.46.1",
+                          "product_id": "loopback-datasource-juggler@2.46.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.46.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.46.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.47.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.47.0",
+                          "product_id": "loopback-datasource-juggler@2.47.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.47.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.47.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.48.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.48.0",
+                          "product_id": "loopback-datasource-juggler@2.48.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.48.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.48.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.49.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.49.0",
+                          "product_id": "loopback-datasource-juggler@2.49.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.49.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.49.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.50.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.50.0",
+                          "product_id": "loopback-datasource-juggler@2.50.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.50.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.50.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.51.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.51.0",
+                          "product_id": "loopback-datasource-juggler@2.51.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.51.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.51.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.52.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.52.0",
+                          "product_id": "loopback-datasource-juggler@2.52.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.52.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.52.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.53.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.53.0",
+                          "product_id": "loopback-datasource-juggler@2.53.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.53.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.53.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.53.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.53.1",
+                          "product_id": "loopback-datasource-juggler@2.53.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.53.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.53.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.54.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.54.0",
+                          "product_id": "loopback-datasource-juggler@2.54.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.54.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.54.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.54.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.54.1",
+                          "product_id": "loopback-datasource-juggler@2.54.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.54.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.54.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.54.2",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.54.2",
+                          "product_id": "loopback-datasource-juggler@2.54.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.54.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.54.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.55.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.55.0",
+                          "product_id": "loopback-datasource-juggler@2.55.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.55.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.55.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.55.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.55.1",
+                          "product_id": "loopback-datasource-juggler@2.55.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.55.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.55.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.55.2",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.55.2",
+                          "product_id": "loopback-datasource-juggler@2.55.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.55.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.55.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.55.3",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.55.3",
+                          "product_id": "loopback-datasource-juggler@2.55.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.55.3:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.55.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.56.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@2.56.0",
+                          "product_id": "loopback-datasource-juggler@2.56.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:2.56.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@2.56.0"
+                          }
+                        }
+                      }
+                    ],
+                    "category": "product_name",
+                    "name": "loopback-datasource-juggler"
+                  }
+                ],
+                "category": "product_family",
+                "name": "LoopBack 2"
+              },
+              {
+                "branches": [
+                  {
+                    "branches": [
+                      {
+                        "category": "product_version",
+                        "name": "3.0.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.0.0",
+                          "product_id": "loopback-datasource-juggler@3.0.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.0.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.0.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.1.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.1.0",
+                          "product_id": "loopback-datasource-juggler@3.1.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.1.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.1.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.1.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.1.1",
+                          "product_id": "loopback-datasource-juggler@3.1.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.1.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.1.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.2.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.2.0",
+                          "product_id": "loopback-datasource-juggler@3.2.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.2.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.2.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.3.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.3.0",
+                          "product_id": "loopback-datasource-juggler@3.3.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.3.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.3.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.4.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.4.0",
+                          "product_id": "loopback-datasource-juggler@3.4.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.4.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.4.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.4.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.4.1",
+                          "product_id": "loopback-datasource-juggler@3.4.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.4.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.4.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.5.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.5.0",
+                          "product_id": "loopback-datasource-juggler@3.5.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.5.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.5.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.6.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.6.0",
+                          "product_id": "loopback-datasource-juggler@3.6.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.6.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.6.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.6.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.6.1",
+                          "product_id": "loopback-datasource-juggler@3.6.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.6.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.6.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.7.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.7.0",
+                          "product_id": "loopback-datasource-juggler@3.7.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.7.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.7.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.8.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.8.0",
+                          "product_id": "loopback-datasource-juggler@3.8.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.8.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.8.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.9.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.9.0",
+                          "product_id": "loopback-datasource-juggler@3.9.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.9.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.9.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.9.1",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.9.1",
+                          "product_id": "loopback-datasource-juggler@3.9.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.9.1:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.9.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.9.2",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.9.2",
+                          "product_id": "loopback-datasource-juggler@3.9.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.9.2:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.9.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.9.3",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.9.3",
+                          "product_id": "loopback-datasource-juggler@3.9.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.9.3:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.9.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.10.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.10.0",
+                          "product_id": "loopback-datasource-juggler@3.10.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.10.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.10.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.11.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.11.0",
+                          "product_id": "loopback-datasource-juggler@3.11.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.11.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.11.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.12.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.12.0",
+                          "product_id": "loopback-datasource-juggler@3.12.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.12.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.12.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.13.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.13.0",
+                          "product_id": "loopback-datasource-juggler@3.13.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.13.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.13.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.14.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.14.0",
+                          "product_id": "loopback-datasource-juggler@3.14.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.14.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.14.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.15.0",
+                        "product": {
+                          "name": "loopback-datasource-juggler@3.15.0",
+                          "product_id": "loopback-datasource-juggler@3.15.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:loopback:loopback-datasource-juggler:3.15.0:*:*:*:*:*:*:*",
+                            "purl": "pkg:npm/loopback-datasource-juggler@3.15.0"
+                          }
+                        }
+                      }
+                    ],
+                    "category": "product_name",
+                    "name": "loopback-datasource-juggler"
+                  }
+                ],
+                "category": "product_family",
+                "name": "LoopBack 3"
+              }
+            ],
+            "category": "product_family",
+            "name": "LoopBack"
+          }
+        ],
+        "category": "vendor",
+        "name": "LoopBack"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cwe": {
+        "id": "CWE-639",
+        "name": "Authorization Bypass Through User-Controlled Key"
+      },
+      "ids": [
+        {
+          "system_name": "LoopBack Security Advisory",
+          "text": "LBSEC-20180131-1"
+        }
+      ],
+      "notes": [
+        {
+          "audience": "all",
+          "category": "description",
+          "text": "In a Many-to-Many relationship, it was possible for an authenticated user to edit the foreign keys of records to transfer ownership.\n\nFor example, a Physician has many appointments with many patients.\nPhysician 1 can create an appointment with Patient 1 via a POST, as expected.\nPhysician 1 can then update the intermediate record and change the foreign key `physicianId` to that of a different physician via a PUT request.\n\nPhysician 1 will no longer be able to access the record, but Physician 2 now has an appointment that wasn't created by that physician.",
+          "title": "Description"
+        },
+        {
+          "audience": "all",
+          "category": "summary",
+          "text": "An authenticated user can change the foreign keys of records they own and transfer them to someone else.",
+          "title": "Summary"
+        },
+        {
+          "audience": "all",
+          "category": "details",
+          "text": "The juggler now rejects updates that change a foreign key the user isn't allowed to change.\n`loopback-datasource-juggler` is a default dependency of `loopback`, and `loopback` 3.18.1 requires the fixed version.",
+          "title": "The fix"
+        }
+      ],
+      "product_status": {
+        "first_affected": [
+          "loopback-datasource-juggler@2.0.0",
+          "loopback-datasource-juggler@3.0.0"
+        ],
+        "fixed": [
+          "loopback-datasource-juggler@2.56.0",
+          "loopback-datasource-juggler@3.15.0"
+        ],
+        "known_affected": [
+          "loopback-datasource-juggler@2.0.0",
+          "loopback-datasource-juggler@2.1.1",
+          "loopback-datasource-juggler@2.2.1",
+          "loopback-datasource-juggler@2.2.2",
+          "loopback-datasource-juggler@2.3.0",
+          "loopback-datasource-juggler@2.3.1",
+          "loopback-datasource-juggler@2.4.0",
+          "loopback-datasource-juggler@2.4.1",
+          "loopback-datasource-juggler@2.4.2",
+          "loopback-datasource-juggler@2.5.0",
+          "loopback-datasource-juggler@2.5.1",
+          "loopback-datasource-juggler@2.5.2",
+          "loopback-datasource-juggler@2.6.1",
+          "loopback-datasource-juggler@2.7.0",
+          "loopback-datasource-juggler@2.8.0",
+          "loopback-datasource-juggler@2.9.0",
+          "loopback-datasource-juggler@2.10.0",
+          "loopback-datasource-juggler@2.10.1",
+          "loopback-datasource-juggler@2.10.2",
+          "loopback-datasource-juggler@2.10.3",
+          "loopback-datasource-juggler@2.11.0",
+          "loopback-datasource-juggler@2.12.0",
+          "loopback-datasource-juggler@2.13.0",
+          "loopback-datasource-juggler@2.14.0",
+          "loopback-datasource-juggler@2.14.1",
+          "loopback-datasource-juggler@2.15.0",
+          "loopback-datasource-juggler@2.16.0",
+          "loopback-datasource-juggler@2.17.0",
+          "loopback-datasource-juggler@2.18.0",
+          "loopback-datasource-juggler@2.18.1",
+          "loopback-datasource-juggler@2.19.0",
+          "loopback-datasource-juggler@2.19.1",
+          "loopback-datasource-juggler@2.19.2",
+          "loopback-datasource-juggler@2.20.0",
+          "loopback-datasource-juggler@2.21.0",
+          "loopback-datasource-juggler@2.22.0",
+          "loopback-datasource-juggler@2.23.0",
+          "loopback-datasource-juggler@2.24.0",
+          "loopback-datasource-juggler@2.25.0",
+          "loopback-datasource-juggler@2.25.1",
+          "loopback-datasource-juggler@2.26.0",
+          "loopback-datasource-juggler@2.26.1",
+          "loopback-datasource-juggler@2.26.2",
+          "loopback-datasource-juggler@2.26.3",
+          "loopback-datasource-juggler@2.26.4",
+          "loopback-datasource-juggler@2.27.0",
+          "loopback-datasource-juggler@2.27.1",
+          "loopback-datasource-juggler@2.28.0",
+          "loopback-datasource-juggler@2.28.1",
+          "loopback-datasource-juggler@2.29.0",
+          "loopback-datasource-juggler@2.29.1",
+          "loopback-datasource-juggler@2.29.2",
+          "loopback-datasource-juggler@2.30.0",
+          "loopback-datasource-juggler@2.30.1",
+          "loopback-datasource-juggler@2.31.0",
+          "loopback-datasource-juggler@2.31.1",
+          "loopback-datasource-juggler@2.32.0",
+          "loopback-datasource-juggler@2.33.0",
+          "loopback-datasource-juggler@2.33.1",
+          "loopback-datasource-juggler@2.33.2",
+          "loopback-datasource-juggler@2.33.3",
+          "loopback-datasource-juggler@2.34.0",
+          "loopback-datasource-juggler@2.35.0",
+          "loopback-datasource-juggler@2.35.1",
+          "loopback-datasource-juggler@2.35.2",
+          "loopback-datasource-juggler@2.35.3",
+          "loopback-datasource-juggler@2.36.0",
+          "loopback-datasource-juggler@2.37.0",
+          "loopback-datasource-juggler@2.38.0",
+          "loopback-datasource-juggler@2.39.0",
+          "loopback-datasource-juggler@2.40.0",
+          "loopback-datasource-juggler@2.40.1",
+          "loopback-datasource-juggler@2.41.0",
+          "loopback-datasource-juggler@2.41.1",
+          "loopback-datasource-juggler@2.41.2",
+          "loopback-datasource-juggler@2.42.0",
+          "loopback-datasource-juggler@2.43.0",
+          "loopback-datasource-juggler@2.44.0",
+          "loopback-datasource-juggler@2.45.0",
+          "loopback-datasource-juggler@2.45.1",
+          "loopback-datasource-juggler@2.45.2",
+          "loopback-datasource-juggler@2.46.0",
+          "loopback-datasource-juggler@2.46.1",
+          "loopback-datasource-juggler@2.47.0",
+          "loopback-datasource-juggler@2.48.0",
+          "loopback-datasource-juggler@2.49.0",
+          "loopback-datasource-juggler@2.50.0",
+          "loopback-datasource-juggler@2.51.0",
+          "loopback-datasource-juggler@2.52.0",
+          "loopback-datasource-juggler@2.53.0",
+          "loopback-datasource-juggler@2.53.1",
+          "loopback-datasource-juggler@2.54.0",
+          "loopback-datasource-juggler@2.54.1",
+          "loopback-datasource-juggler@2.54.2",
+          "loopback-datasource-juggler@2.55.0",
+          "loopback-datasource-juggler@2.55.1",
+          "loopback-datasource-juggler@2.55.2",
+          "loopback-datasource-juggler@2.55.3",
+          "loopback-datasource-juggler@3.0.0",
+          "loopback-datasource-juggler@3.1.0",
+          "loopback-datasource-juggler@3.1.1",
+          "loopback-datasource-juggler@3.2.0",
+          "loopback-datasource-juggler@3.3.0",
+          "loopback-datasource-juggler@3.4.0",
+          "loopback-datasource-juggler@3.4.1",
+          "loopback-datasource-juggler@3.5.0",
+          "loopback-datasource-juggler@3.6.0",
+          "loopback-datasource-juggler@3.6.1",
+          "loopback-datasource-juggler@3.7.0",
+          "loopback-datasource-juggler@3.8.0",
+          "loopback-datasource-juggler@3.9.0",
+          "loopback-datasource-juggler@3.9.1",
+          "loopback-datasource-juggler@3.9.2",
+          "loopback-datasource-juggler@3.9.3",
+          "loopback-datasource-juggler@3.10.0",
+          "loopback-datasource-juggler@3.11.0",
+          "loopback-datasource-juggler@3.12.0",
+          "loopback-datasource-juggler@3.13.0",
+          "loopback-datasource-juggler@3.14.0"
+        ],
+        "last_affected": [
+          "loopback-datasource-juggler@2.55.3",
+          "loopback-datasource-juggler@3.14.0"
+        ],
+        "recommended": [
+          "loopback-datasource-juggler@2.56.0",
+          "loopback-datasource-juggler@3.15.0"
+        ]
+      },
+      "references": [
+        {
+          "category": "external",
+          "summary": "GitHub Commit: strongloop/loopback-datasource-juggler (LoopBack 2)",
+          "url": "https://github.com/strongloop/loopback-datasource-juggler/commit/2167e802a9f20f3b8d894b8d96e7609fcfbef124"
+        },
+        {
+          "category": "external",
+          "summary": "GitHub Commit: strongloop/loopback-datasource-juggler (LoopBack 3)",
+          "url": "https://github.com/strongloop/loopback-datasource-juggler/commit/cc60ef8202092ae4ed564fc7bd5aac0dd4119e57"
+        },
+        {
+          "category": "external",
+          "summary": "GitHub Pull Request",
+          "url": "https://github.com/strongloop/loopback-datasource-juggler/pull/1538"
+        },
+        {
+          "category": "external",
+          "summary": "GitHub Pull Request",
+          "url": "https://github.com/strongloop/loopback-datasource-juggler/pull/1540"
+        },
+        {
+          "category": "external",
+          "summary": "NPM",
+          "url": "https://www.npmjs.com/package/loopback-datasource-juggler"
+        }
+      ],
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "date": "2018-01-19T17:56:02.791Z",
+          "details": "Upgrade to `loopback-datasource-juggler@2.56.0` or later.",
+          "product_ids": [
+            "loopback-datasource-juggler@2.0.0",
+            "loopback-datasource-juggler@2.1.1",
+            "loopback-datasource-juggler@2.2.1",
+            "loopback-datasource-juggler@2.2.2",
+            "loopback-datasource-juggler@2.3.0",
+            "loopback-datasource-juggler@2.3.1",
+            "loopback-datasource-juggler@2.4.0",
+            "loopback-datasource-juggler@2.4.1",
+            "loopback-datasource-juggler@2.4.2",
+            "loopback-datasource-juggler@2.5.0",
+            "loopback-datasource-juggler@2.5.1",
+            "loopback-datasource-juggler@2.5.2",
+            "loopback-datasource-juggler@2.6.1",
+            "loopback-datasource-juggler@2.7.0",
+            "loopback-datasource-juggler@2.8.0",
+            "loopback-datasource-juggler@2.9.0",
+            "loopback-datasource-juggler@2.10.0",
+            "loopback-datasource-juggler@2.10.1",
+            "loopback-datasource-juggler@2.10.2",
+            "loopback-datasource-juggler@2.10.3",
+            "loopback-datasource-juggler@2.11.0",
+            "loopback-datasource-juggler@2.12.0",
+            "loopback-datasource-juggler@2.13.0",
+            "loopback-datasource-juggler@2.14.0",
+            "loopback-datasource-juggler@2.14.1",
+            "loopback-datasource-juggler@2.15.0",
+            "loopback-datasource-juggler@2.16.0",
+            "loopback-datasource-juggler@2.17.0",
+            "loopback-datasource-juggler@2.18.0",
+            "loopback-datasource-juggler@2.18.1",
+            "loopback-datasource-juggler@2.19.0",
+            "loopback-datasource-juggler@2.19.1",
+            "loopback-datasource-juggler@2.19.2",
+            "loopback-datasource-juggler@2.20.0",
+            "loopback-datasource-juggler@2.21.0",
+            "loopback-datasource-juggler@2.22.0",
+            "loopback-datasource-juggler@2.23.0",
+            "loopback-datasource-juggler@2.24.0",
+            "loopback-datasource-juggler@2.25.0",
+            "loopback-datasource-juggler@2.25.1",
+            "loopback-datasource-juggler@2.26.0",
+            "loopback-datasource-juggler@2.26.1",
+            "loopback-datasource-juggler@2.26.2",
+            "loopback-datasource-juggler@2.26.3",
+            "loopback-datasource-juggler@2.26.4",
+            "loopback-datasource-juggler@2.27.0",
+            "loopback-datasource-juggler@2.27.1",
+            "loopback-datasource-juggler@2.28.0",
+            "loopback-datasource-juggler@2.28.1",
+            "loopback-datasource-juggler@2.29.0",
+            "loopback-datasource-juggler@2.29.1",
+            "loopback-datasource-juggler@2.29.2",
+            "loopback-datasource-juggler@2.30.0",
+            "loopback-datasource-juggler@2.30.1",
+            "loopback-datasource-juggler@2.31.0",
+            "loopback-datasource-juggler@2.31.1",
+            "loopback-datasource-juggler@2.32.0",
+            "loopback-datasource-juggler@2.33.0",
+            "loopback-datasource-juggler@2.33.1",
+            "loopback-datasource-juggler@2.33.2",
+            "loopback-datasource-juggler@2.33.3",
+            "loopback-datasource-juggler@2.34.0",
+            "loopback-datasource-juggler@2.35.0",
+            "loopback-datasource-juggler@2.35.1",
+            "loopback-datasource-juggler@2.35.2",
+            "loopback-datasource-juggler@2.35.3",
+            "loopback-datasource-juggler@2.36.0",
+            "loopback-datasource-juggler@2.37.0",
+            "loopback-datasource-juggler@2.38.0",
+            "loopback-datasource-juggler@2.39.0",
+            "loopback-datasource-juggler@2.40.0",
+            "loopback-datasource-juggler@2.40.1",
+            "loopback-datasource-juggler@2.41.0",
+            "loopback-datasource-juggler@2.41.1",
+            "loopback-datasource-juggler@2.41.2",
+            "loopback-datasource-juggler@2.42.0",
+            "loopback-datasource-juggler@2.43.0",
+            "loopback-datasource-juggler@2.44.0",
+            "loopback-datasource-juggler@2.45.0",
+            "loopback-datasource-juggler@2.45.1",
+            "loopback-datasource-juggler@2.45.2",
+            "loopback-datasource-juggler@2.46.0",
+            "loopback-datasource-juggler@2.46.1",
+            "loopback-datasource-juggler@2.47.0",
+            "loopback-datasource-juggler@2.48.0",
+            "loopback-datasource-juggler@2.49.0",
+            "loopback-datasource-juggler@2.50.0",
+            "loopback-datasource-juggler@2.51.0",
+            "loopback-datasource-juggler@2.52.0",
+            "loopback-datasource-juggler@2.53.0",
+            "loopback-datasource-juggler@2.53.1",
+            "loopback-datasource-juggler@2.54.0",
+            "loopback-datasource-juggler@2.54.1",
+            "loopback-datasource-juggler@2.54.2",
+            "loopback-datasource-juggler@2.55.0",
+            "loopback-datasource-juggler@2.55.1",
+            "loopback-datasource-juggler@2.55.2",
+            "loopback-datasource-juggler@2.55.3"
+          ]
+        },
+        {
+          "category": "vendor_fix",
+          "date": "2018-01-19T17:55:21.237Z",
+          "details": "Upgrade to `loopback-datasource-juggler@3.15.0` or later.",
+          "product_ids": [
+            "loopback-datasource-juggler@3.0.0",
+            "loopback-datasource-juggler@3.1.0",
+            "loopback-datasource-juggler@3.1.1",
+            "loopback-datasource-juggler@3.2.0",
+            "loopback-datasource-juggler@3.3.0",
+            "loopback-datasource-juggler@3.4.0",
+            "loopback-datasource-juggler@3.4.1",
+            "loopback-datasource-juggler@3.5.0",
+            "loopback-datasource-juggler@3.6.0",
+            "loopback-datasource-juggler@3.6.1",
+            "loopback-datasource-juggler@3.7.0",
+            "loopback-datasource-juggler@3.8.0",
+            "loopback-datasource-juggler@3.9.0",
+            "loopback-datasource-juggler@3.9.1",
+            "loopback-datasource-juggler@3.9.2",
+            "loopback-datasource-juggler@3.9.3",
+            "loopback-datasource-juggler@3.10.0",
+            "loopback-datasource-juggler@3.11.0",
+            "loopback-datasource-juggler@3.12.0",
+            "loopback-datasource-juggler@3.13.0",
+            "loopback-datasource-juggler@3.14.0"
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "attackComplexity": "LOW",
+            "attackVector": "NETWORK",
+            "availabilityImpact": "NONE",
+            "baseScore": 4.3,
+            "baseSeverity": "MEDIUM",
+            "confidentialityImpact": "NONE",
+            "integrityImpact": "LOW",
+            "privilegesRequired": "LOW",
+            "scope": "UNCHANGED",
+            "userInteraction": "NONE",
+            "vectorString": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+            "version": "3.0"
+          },
+          "products": [
+            "loopback-datasource-juggler@2.0.0",
+            "loopback-datasource-juggler@2.1.1",
+            "loopback-datasource-juggler@2.2.1",
+            "loopback-datasource-juggler@2.2.2",
+            "loopback-datasource-juggler@2.3.0",
+            "loopback-datasource-juggler@2.3.1",
+            "loopback-datasource-juggler@2.4.0",
+            "loopback-datasource-juggler@2.4.1",
+            "loopback-datasource-juggler@2.4.2",
+            "loopback-datasource-juggler@2.5.0",
+            "loopback-datasource-juggler@2.5.1",
+            "loopback-datasource-juggler@2.5.2",
+            "loopback-datasource-juggler@2.6.1",
+            "loopback-datasource-juggler@2.7.0",
+            "loopback-datasource-juggler@2.8.0",
+            "loopback-datasource-juggler@2.9.0",
+            "loopback-datasource-juggler@2.10.0",
+            "loopback-datasource-juggler@2.10.1",
+            "loopback-datasource-juggler@2.10.2",
+            "loopback-datasource-juggler@2.10.3",
+            "loopback-datasource-juggler@2.11.0",
+            "loopback-datasource-juggler@2.12.0",
+            "loopback-datasource-juggler@2.13.0",
+            "loopback-datasource-juggler@2.14.0",
+            "loopback-datasource-juggler@2.14.1",
+            "loopback-datasource-juggler@2.15.0",
+            "loopback-datasource-juggler@2.16.0",
+            "loopback-datasource-juggler@2.17.0",
+            "loopback-datasource-juggler@2.18.0",
+            "loopback-datasource-juggler@2.18.1",
+            "loopback-datasource-juggler@2.19.0",
+            "loopback-datasource-juggler@2.19.1",
+            "loopback-datasource-juggler@2.19.2",
+            "loopback-datasource-juggler@2.20.0",
+            "loopback-datasource-juggler@2.21.0",
+            "loopback-datasource-juggler@2.22.0",
+            "loopback-datasource-juggler@2.23.0",
+            "loopback-datasource-juggler@2.24.0",
+            "loopback-datasource-juggler@2.25.0",
+            "loopback-datasource-juggler@2.25.1",
+            "loopback-datasource-juggler@2.26.0",
+            "loopback-datasource-juggler@2.26.1",
+            "loopback-datasource-juggler@2.26.2",
+            "loopback-datasource-juggler@2.26.3",
+            "loopback-datasource-juggler@2.26.4",
+            "loopback-datasource-juggler@2.27.0",
+            "loopback-datasource-juggler@2.27.1",
+            "loopback-datasource-juggler@2.28.0",
+            "loopback-datasource-juggler@2.28.1",
+            "loopback-datasource-juggler@2.29.0",
+            "loopback-datasource-juggler@2.29.1",
+            "loopback-datasource-juggler@2.29.2",
+            "loopback-datasource-juggler@2.30.0",
+            "loopback-datasource-juggler@2.30.1",
+            "loopback-datasource-juggler@2.31.0",
+            "loopback-datasource-juggler@2.31.1",
+            "loopback-datasource-juggler@2.32.0",
+            "loopback-datasource-juggler@2.33.0",
+            "loopback-datasource-juggler@2.33.1",
+            "loopback-datasource-juggler@2.33.2",
+            "loopback-datasource-juggler@2.33.3",
+            "loopback-datasource-juggler@2.34.0",
+            "loopback-datasource-juggler@2.35.0",
+            "loopback-datasource-juggler@2.35.1",
+            "loopback-datasource-juggler@2.35.2",
+            "loopback-datasource-juggler@2.35.3",
+            "loopback-datasource-juggler@2.36.0",
+            "loopback-datasource-juggler@2.37.0",
+            "loopback-datasource-juggler@2.38.0",
+            "loopback-datasource-juggler@2.39.0",
+            "loopback-datasource-juggler@2.40.0",
+            "loopback-datasource-juggler@2.40.1",
+            "loopback-datasource-juggler@2.41.0",
+            "loopback-datasource-juggler@2.41.1",
+            "loopback-datasource-juggler@2.41.2",
+            "loopback-datasource-juggler@2.42.0",
+            "loopback-datasource-juggler@2.43.0",
+            "loopback-datasource-juggler@2.44.0",
+            "loopback-datasource-juggler@2.45.0",
+            "loopback-datasource-juggler@2.45.1",
+            "loopback-datasource-juggler@2.45.2",
+            "loopback-datasource-juggler@2.46.0",
+            "loopback-datasource-juggler@2.46.1",
+            "loopback-datasource-juggler@2.47.0",
+            "loopback-datasource-juggler@2.48.0",
+            "loopback-datasource-juggler@2.49.0",
+            "loopback-datasource-juggler@2.50.0",
+            "loopback-datasource-juggler@2.51.0",
+            "loopback-datasource-juggler@2.52.0",
+            "loopback-datasource-juggler@2.53.0",
+            "loopback-datasource-juggler@2.53.1",
+            "loopback-datasource-juggler@2.54.0",
+            "loopback-datasource-juggler@2.54.1",
+            "loopback-datasource-juggler@2.54.2",
+            "loopback-datasource-juggler@2.55.0",
+            "loopback-datasource-juggler@2.55.1",
+            "loopback-datasource-juggler@2.55.2",
+            "loopback-datasource-juggler@2.55.3",
+            "loopback-datasource-juggler@3.0.0",
+            "loopback-datasource-juggler@3.1.0",
+            "loopback-datasource-juggler@3.1.1",
+            "loopback-datasource-juggler@3.2.0",
+            "loopback-datasource-juggler@3.3.0",
+            "loopback-datasource-juggler@3.4.0",
+            "loopback-datasource-juggler@3.4.1",
+            "loopback-datasource-juggler@3.5.0",
+            "loopback-datasource-juggler@3.6.0",
+            "loopback-datasource-juggler@3.6.1",
+            "loopback-datasource-juggler@3.7.0",
+            "loopback-datasource-juggler@3.8.0",
+            "loopback-datasource-juggler@3.9.0",
+            "loopback-datasource-juggler@3.9.1",
+            "loopback-datasource-juggler@3.9.2",
+            "loopback-datasource-juggler@3.9.3",
+            "loopback-datasource-juggler@3.10.0",
+            "loopback-datasource-juggler@3.11.0",
+            "loopback-datasource-juggler@3.12.0",
+            "loopback-datasource-juggler@3.13.0",
+            "loopback-datasource-juggler@3.14.0"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# SPDX-FileCopyrightText: LoopBack Contributors
+# SPDX-License-Identifier: MIT
+# yaml-language-server: $schema=../../scripts/advisories/advisory.schema.json
+
+id: LBSEC-20171024-1
+title: LoopBack Security Advisory 10-24-2017
+status: final
+revisions:
+  - number: 1
+    date: 2017-10-24
+    summary: Initial release.
+  - number: 2
+    date: 2026-12-20
+    summary: Published as CSAF and OSV, generated from one source.
+
+cwe: CWE-640
+severity: medium
+
+summary: >-
+  With several User models, a password reset token for one user can reset the
+  password of a user of another model.
+description: |
+  When multiple User models were deployed, it was possible for a `resetToken` for `UserA` to be used to reset the password for `UserB`, or vice versa.
+fix: |
+  `POST /reset-password` now checks that the access token belongs to the model whose password is being reset.
+
+credits:
+  - github: sebastianfelipe
+    type: reporter
+reported_via:
+  channel: github-issue
+  url: https://github.com/strongloop/loopback/issues/3577
+
+affected:
+  - package: loopback
+    family: LoopBack 3
+    repo: https://github.com/strongloop/loopback
+    introduced: 3.3.0
+    fixed: 3.16.0
+    fix_commits:
+      - 0a2a45512cce883ef4f0a91b560195c151743e63

@@ -1,0 +1,119 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "loopback-component-storage",
+        "purl": "pkg:npm/loopback-component-storage"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "1.0.5"
+            },
+            {
+              "fixed": "1.10.1"
+            },
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.0.1"
+            }
+          ],
+          "type": "SEMVER"
+        },
+        {
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3bf8757721996d1295a060c07fed8622fc052605"
+            },
+            {
+              "fixed": "c6978261c751add0f02d75206c089eeda9ea8ccb"
+            }
+          ],
+          "repo": "https://github.com/strongloop/loopback-component-storage.git",
+          "type": "GIT"
+        }
+      ],
+      "versions": [
+        "1.0.5",
+        "1.0.6",
+        "1.1.0",
+        "1.2.0",
+        "1.3.0",
+        "1.3.1",
+        "1.4.0",
+        "1.5.0",
+        "1.5.1",
+        "1.6.0",
+        "1.6.1",
+        "1.7.0",
+        "1.8.0",
+        "1.8.1",
+        "1.9.0",
+        "1.9.1",
+        "1.9.2",
+        "1.10.0",
+        "3.0.0"
+      ]
+    }
+  ],
+  "aliases": [],
+  "credits": [
+    {
+      "name": "Juho Nurminen (2NS - Second Nature Security Oy)",
+      "type": "FINDER"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "HIGH"
+  },
+  "details": "A security leak exposed `loopback-component-storage` to a directory traversal attack.\nAn attacker could use a request to retrieve the content of the `server.js` file of a LoopBack application and crash the server.\n\n### The fix\n\nFile paths are now joined and expanded safely, so they can't leave the storage root.",
+  "id": "LBSEC-20170310-1",
+  "modified": "2026-12-20T00:00:00.000Z",
+  "published": "2017-03-10T00:00:00.000Z",
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://security.loopback.io/en/advisories/csaf/lbsec-20170310-1.json"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://loopback.io/doc/en/sec/Security-advisory-03-10-2017.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://security.loopback.io/en/advisories/osv/lbsec-20170310-1.osv.json"
+    },
+    {
+      "type": "FIX",
+      "url": "https://github.com/strongloop/loopback-component-storage/commit/3bf8757721996d1295a060c07fed8622fc052605"
+    },
+    {
+      "type": "FIX",
+      "url": "https://github.com/strongloop/loopback-component-storage/commit/c6978261c751add0f02d75206c089eeda9ea8ccb"
+    },
+    {
+      "type": "FIX",
+      "url": "https://github.com/strongloop/loopback-component-storage/pull/189"
+    },
+    {
+      "type": "FIX",
+      "url": "https://github.com/strongloop/loopback-component-storage/pull/191"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://www.npmjs.com/package/loopback-component-storage"
+    }
+  ],
+  "schema_version": "1.9.3",
+  "summary": "`loopback-component-storage` is open to a directory traversal attack."
+}

@@ -1,0 +1,233 @@
+{
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "loopback-datasource-juggler",
+        "purl": "pkg:npm/loopback-datasource-juggler"
+      },
+      "ranges": [
+        {
+          "events": [
+            {
+              "introduced": "2.0.0"
+            },
+            {
+              "fixed": "2.56.0"
+            },
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.15.0"
+            }
+          ],
+          "type": "SEMVER"
+        },
+        {
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2167e802a9f20f3b8d894b8d96e7609fcfbef124"
+            },
+            {
+              "fixed": "cc60ef8202092ae4ed564fc7bd5aac0dd4119e57"
+            }
+          ],
+          "repo": "https://github.com/strongloop/loopback-datasource-juggler.git",
+          "type": "GIT"
+        }
+      ],
+      "versions": [
+        "2.0.0",
+        "2.1.1",
+        "2.2.1",
+        "2.2.2",
+        "2.3.0",
+        "2.3.1",
+        "2.4.0",
+        "2.4.1",
+        "2.4.2",
+        "2.5.0",
+        "2.5.1",
+        "2.5.2",
+        "2.6.1",
+        "2.7.0",
+        "2.8.0",
+        "2.9.0",
+        "2.10.0",
+        "2.10.1",
+        "2.10.2",
+        "2.10.3",
+        "2.11.0",
+        "2.12.0",
+        "2.13.0",
+        "2.14.0",
+        "2.14.1",
+        "2.15.0",
+        "2.16.0",
+        "2.17.0",
+        "2.18.0",
+        "2.18.1",
+        "2.19.0",
+        "2.19.1",
+        "2.19.2",
+        "2.20.0",
+        "2.21.0",
+        "2.22.0",
+        "2.23.0",
+        "2.24.0",
+        "2.25.0",
+        "2.25.1",
+        "2.26.0",
+        "2.26.1",
+        "2.26.2",
+        "2.26.3",
+        "2.26.4",
+        "2.27.0",
+        "2.27.1",
+        "2.28.0",
+        "2.28.1",
+        "2.29.0",
+        "2.29.1",
+        "2.29.2",
+        "2.30.0",
+        "2.30.1",
+        "2.31.0",
+        "2.31.1",
+        "2.32.0",
+        "2.33.0",
+        "2.33.1",
+        "2.33.2",
+        "2.33.3",
+        "2.34.0",
+        "2.35.0",
+        "2.35.1",
+        "2.35.2",
+        "2.35.3",
+        "2.36.0",
+        "2.37.0",
+        "2.38.0",
+        "2.39.0",
+        "2.40.0",
+        "2.40.1",
+        "2.41.0",
+        "2.41.1",
+        "2.41.2",
+        "2.42.0",
+        "2.43.0",
+        "2.44.0",
+        "2.45.0",
+        "2.45.1",
+        "2.45.2",
+        "2.46.0",
+        "2.46.1",
+        "2.47.0",
+        "2.48.0",
+        "2.49.0",
+        "2.50.0",
+        "2.51.0",
+        "2.52.0",
+        "2.53.0",
+        "2.53.1",
+        "2.54.0",
+        "2.54.1",
+        "2.54.2",
+        "2.55.0",
+        "2.55.1",
+        "2.55.2",
+        "2.55.3",
+        "3.0.0",
+        "3.1.0",
+        "3.1.1",
+        "3.2.0",
+        "3.3.0",
+        "3.4.0",
+        "3.4.1",
+        "3.5.0",
+        "3.6.0",
+        "3.6.1",
+        "3.7.0",
+        "3.8.0",
+        "3.9.0",
+        "3.9.1",
+        "3.9.2",
+        "3.9.3",
+        "3.10.0",
+        "3.11.0",
+        "3.12.0",
+        "3.13.0",
+        "3.14.0"
+      ]
+    }
+  ],
+  "aliases": [],
+  "credits": [
+    {
+      "name": "Josh West (Super Humane)",
+      "type": "FINDER"
+    },
+    {
+      "name": "Zach Metcalf (Super Humane)",
+      "type": "FINDER"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MEDIUM"
+  },
+  "details": "In a Many-to-Many relationship, it was possible for an authenticated user to edit the foreign keys of records to transfer ownership.\n\nFor example, a Physician has many appointments with many patients.\nPhysician 1 can create an appointment with Patient 1 via a POST, as expected.\nPhysician 1 can then update the intermediate record and change the foreign key `physicianId` to that of a different physician via a PUT request.\n\nPhysician 1 will no longer be able to access the record, but Physician 2 now has an appointment that wasn't created by that physician.\n\n### The fix\n\nThe juggler now rejects updates that change a foreign key the user isn't allowed to change.\n`loopback-datasource-juggler` is a default dependency of `loopback`, and `loopback` 3.18.1 requires the fixed version.",
+  "id": "LBSEC-20180131-1",
+  "modified": "2026-12-20T00:00:00.000Z",
+  "published": "2018-01-31T00:00:00.000Z",
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://security.loopback.io/en/advisories/csaf/lbsec-20180131-1.json"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://loopback.io/doc/en/sec/Security-advisory-01-31-2018.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://security.loopback.io/en/advisories/osv/lbsec-20180131-1.osv.json"
+    },
+    {
+      "type": "FIX",
+      "url": "https://github.com/strongloop/loopback-datasource-juggler/commit/2167e802a9f20f3b8d894b8d96e7609fcfbef124"
+    },
+    {
+      "type": "FIX",
+      "url": "https://github.com/strongloop/loopback-datasource-juggler/commit/cc60ef8202092ae4ed564fc7bd5aac0dd4119e57"
+    },
+    {
+      "type": "FIX",
+      "url": "https://github.com/strongloop/loopback-datasource-juggler/pull/1538"
+    },
+    {
+      "type": "FIX",
+      "url": "https://github.com/strongloop/loopback-datasource-juggler/pull/1540"
+    },
+    {
+      "type": "ARTICLE",
+      "url": "https://www.ibm.com/support/pages/node/304429"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://www.npmjs.com/package/loopback-datasource-juggler"
+    }
+  ],
+  "schema_version": "1.9.3",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ],
+  "summary": "An authenticated user can change the foreign keys of records they own and transfer them to someone else."
+}

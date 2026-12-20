@@ -17,6 +17,8 @@
 
 export type Status = 'draft' | 'interim' | 'final';
 
+export type SeverityLevel = 'low' | 'medium' | 'high' | 'critical';
+
 export interface Source {
   id: string;
   title: string;
@@ -25,7 +27,10 @@ export interface Source {
   aliases?: string[];
   cwe: string;
   cwe_primary?: string;
-  cvss: string;
+  /** Required unless `severity` is given. */
+  cvss?: string;
+  /** For old advisories that were only ever rated in words. */
+  severity?: SeverityLevel;
   summary: string;
   description: string;
   fix?: string;
@@ -104,7 +109,9 @@ export interface Advisory {
   cve?: string;
   otherAliases: Alias[];
   cwe: CweChain;
-  cvss: Cvss3;
+  cvss?: Cvss3;
+  /** From the CVSS base score, or the hand-written `severity`. */
+  severity: SeverityLevel;
   summary: string;
   description: string;
   fix?: string;

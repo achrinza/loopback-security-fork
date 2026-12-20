@@ -1,0 +1,36 @@
+# SPDX-FileCopyrightText: LoopBack Contributors
+# SPDX-License-Identifier: MIT
+# Generated from the advisory YAML by `npm run advisories:generate`. Do not edit.
+identifier: "LBSEC-20180808-1"
+identifiers:
+  - "GHSA-8wgc-jjvv-cv6v"
+  - "LBSEC-20180808-1"
+package_slug: "npm/loopback"
+title: "LoopBack Security Advisory 08-08-2018"
+description: "LoopBack provides a built-in `User` management, authentication and authorization solution. As part of it, a User must have an `AccessToken` to authenticate themselves against APIs that require authentication or authorization for data access.
+
+
+  By default the `AccessToken` model is not exposed over a REST API, but this can be changed in `model-config.json` by setting its `public` property to `true` or removing it (it defaults to `true` when missing). Unless this API is exposed, an application is not vulnerable.
+
+
+  If the `AccessToken` model is exposed over a REST API, anyone can create an `AccessToken` for any `User` whose `userId` they know, and so get access to that user's data and privileges, for example an admin's."
+date: "2026-12-20"
+pubdate: "2018-08-08"
+affected_range: ">=2.0.0 <2.40.0||>=3.0.0 <3.22.0"
+fixed_versions:
+  - "2.40.0"
+  - "3.22.0"
+affected_versions: "All versions starting from 2.0.0 before 2.40.0, All versions starting from 3.0.0 before 3.22.0"
+solution: "Upgrade to `loopback@2.40.0` or `loopback@3.22.0` or later."
+credit: "@zbarbuto"
+urls:
+  - "https://security.loopback.io/en/advisories/csaf/lbsec-20180808-1.json"
+  - "https://loopback.io/doc/en/sec/Security-advisory-08-08-2018.html"
+  - "https://security.loopback.io/en/advisories/osv/lbsec-20180808-1.osv.json"
+  - "https://github.com/advisories/GHSA-8wgc-jjvv-cv6v"
+  - "https://github.com/strongloop/loopback/commit/c36f9e88a372dbde10a6fe51a9394dde3bba6ab3"
+  - "https://github.com/strongloop/loopback/commit/aaa1381964b15f5716f8a7d911a144303e274cc4"
+  - "https://www.npmjs.com/package/loopback"
+cwe_ids:
+  - "CWE-276"
+uuid: "1bd0b41b-777e-51bf-8715-6b1a27773eda"

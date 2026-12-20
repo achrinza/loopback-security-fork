@@ -1,0 +1,32 @@
+# SPDX-FileCopyrightText: LoopBack Contributors
+# SPDX-License-Identifier: MIT
+# Generated from the advisory YAML by `npm run advisories:generate`. Do not edit.
+identifier: "LBSEC-20170310-1"
+identifiers:
+  - "LBSEC-20170310-1"
+package_slug: "npm/loopback-component-storage"
+title: "LoopBack Security Advisory 03-10-2017"
+description: "A security leak exposed `loopback-component-storage` to a directory traversal attack.
+
+  An attacker could use a request to retrieve the content of the `server.js` file of a LoopBack application and crash the server."
+date: "2026-12-20"
+pubdate: "2017-03-10"
+affected_range: ">=1.0.5 <1.10.1||>=3.0.0 <3.0.1"
+fixed_versions:
+  - "1.10.1"
+  - "3.0.1"
+affected_versions: "All versions starting from 1.0.5 before 1.10.1, All versions starting from 3.0.0 before 3.0.1"
+solution: "Upgrade to `loopback-component-storage@1.10.1` or `loopback-component-storage@3.0.1` or later."
+credit: "Juho Nurminen (2NS - Second Nature Security Oy)"
+urls:
+  - "https://security.loopback.io/en/advisories/csaf/lbsec-20170310-1.json"
+  - "https://loopback.io/doc/en/sec/Security-advisory-03-10-2017.html"
+  - "https://security.loopback.io/en/advisories/osv/lbsec-20170310-1.osv.json"
+  - "https://github.com/strongloop/loopback-component-storage/commit/3bf8757721996d1295a060c07fed8622fc052605"
+  - "https://github.com/strongloop/loopback-component-storage/commit/c6978261c751add0f02d75206c089eeda9ea8ccb"
+  - "https://github.com/strongloop/loopback-component-storage/pull/189"
+  - "https://github.com/strongloop/loopback-component-storage/pull/191"
+  - "https://www.npmjs.com/package/loopback-component-storage"
+cwe_ids:
+  - "CWE-22"
+uuid: "28f564d4-3696-5f2b-975e-5324f3890ac5"

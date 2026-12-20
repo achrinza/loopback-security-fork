@@ -20,6 +20,12 @@ export function publisher() {
   return {...config.publisher};
 }
 
+/** The severity in words: `High`. Old advisories have nothing else. */
+export function aggregateSeverity(advisory: Advisory) {
+  const level = advisory.severity;
+  return {text: level.charAt(0).toUpperCase() + level.slice(1)};
+}
+
 export function tracking(advisory: Advisory) {
   const {revisions} = advisory;
   return {
@@ -316,9 +322,15 @@ function describeChain({cwe}: Advisory): string {
   return `${cwe.text}: ${words}`;
 }
 
+/**
+ * Our own id first, then GHSA, Snyk and the like. CSAF 2.1 needs `cve` or
+ * `ids` on every vulnerability, and most old advisories have no CVE.
+ */
 export function vulnerabilityIds(advisory: Advisory) {
-  if (advisory.otherAliases.length === 0) return undefined;
-  return advisory.otherAliases.map(a => ({system_name: a.system, text: a.id}));
+  return [
+    {system_name: 'LoopBack Security Advisory', text: advisory.id},
+    ...advisory.otherAliases.map(a => ({system_name: a.system, text: a.id})),
+  ];
 }
 
 /** The CVSS 3.x JSON object FIRST defines, as CSAF embeds it. */

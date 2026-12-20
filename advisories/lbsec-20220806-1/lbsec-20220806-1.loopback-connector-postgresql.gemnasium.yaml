@@ -1,0 +1,43 @@
+# SPDX-FileCopyrightText: LoopBack Contributors
+# SPDX-License-Identifier: MIT
+# Generated from the advisory YAML by `npm run advisories:generate`. Do not edit.
+identifier: "CVE-2022-35942"
+identifiers:
+  - "CVE-2022-35942"
+  - "GHSA-j259-6c58-9m58"
+  - "LBSEC-20220806-1"
+package_slug: "npm/loopback-connector-postgresql"
+title: "LoopBack Security Advisory 08-06-2022"
+description: "When the extended filter property `contains` is permitted to be interpreted by the PostgreSQL connector, it is possible to inject arbitrary SQL, which may affect the confidentiality and integrity of data stored in the connected database.
+
+
+  This affects users who do any of the following:
+
+
+  - Connect to the database via a DataSource with the `allowExtendedProperties: true` setting.
+
+  - Use the connector's CRUD methods directly.
+
+  - Use the connector's other methods to interpret the LoopBack filter."
+date: "2026-12-20"
+pubdate: "2022-08-06"
+affected_range: ">=1.0.0 <5.5.1"
+fixed_versions:
+  - "5.5.1"
+affected_versions: "All versions starting from 1.0.0 before 5.5.1"
+solution: "Upgrade to `loopback-connector-postgresql@5.5.1` or later."
+credit: "Matthew Gabeler-Lee (6 River Systems)"
+urls:
+  - "https://security.loopback.io/en/advisories/csaf/lbsec-20220806-1.json"
+  - "https://loopback.io/doc/en/sec/Security-advisory-08-06-2022.html"
+  - "https://security.loopback.io/en/advisories/osv/lbsec-20220806-1.osv.json"
+  - "https://www.cve.org/CVERecord?id=CVE-2022-35942"
+  - "https://nvd.nist.gov/vuln/detail/CVE-2022-35942"
+  - "https://github.com/advisories/GHSA-j259-6c58-9m58"
+  - "https://github.com/loopbackio/loopback-connector-postgresql/security/advisories/GHSA-j259-6c58-9m58"
+  - "https://github.com/loopbackio/loopback-connector-postgresql/commit/d57406c6737692a3a106b58a35406290cddb23e5"
+  - "https://www.npmjs.com/package/loopback-connector-postgresql"
+cvss_v3: "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+cwe_ids:
+  - "CWE-89"
+uuid: "04014cf1-9972-5ca9-b690-1ab00b6739b1"

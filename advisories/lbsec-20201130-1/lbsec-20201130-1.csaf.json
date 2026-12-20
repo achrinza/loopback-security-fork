@@ -14,6 +14,9 @@
         "summary": "Reported via email"
       }
     ],
+    "aggregate_severity": {
+      "text": "High"
+    },
     "category": "csaf_security_advisory",
     "csaf_version": "2.0",
     "distribution": {
@@ -1825,6 +1828,12 @@
         "id": "CWE-1321",
         "name": "Improperly Controlled Modification of Object Prototype Attributes"
       },
+      "ids": [
+        {
+          "system_name": "LoopBack Security Advisory",
+          "text": "LBSEC-20201130-1"
+        }
+      ],
       "notes": [
         {
           "audience": "all",

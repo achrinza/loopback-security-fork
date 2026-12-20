@@ -13,6 +13,7 @@ export function renderCsaf20(advisory: Advisory) {
       category: 'csaf_security_advisory',
       csaf_version: '2.0',
       title: advisory.title,
+      aggregate_severity: common.aggregateSeverity(advisory),
       publisher: common.publisher(),
       tracking: common.tracking(advisory),
       distribution: {text: config.distributionText, tlp: {label: 'WHITE'}},
@@ -30,7 +31,7 @@ export function renderCsaf20(advisory: Advisory) {
         notes: common.vulnerabilityNotes(advisory),
         product_status: common.productStatus(advisory),
         remediations: common.remediations(advisory),
-        scores: [
+        scores: advisory.cvss && [
           {
             products: common.allAffectedProductIds(advisory),
             cvss_v3: common.cvssV3Object(advisory.cvss),
