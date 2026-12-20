@@ -32,8 +32,11 @@ export const config = {
   /** Root of the CSAF product tree; every package sits under it. */
   productTreeRoot: {vendor: 'LoopBack', family: 'LoopBack'},
 
-  /** CPE vendor part, as in `cpe:2.3:a:<vendor>:<product>:<version>:...`. */
-  cpeVendor: 'loopback',
+  /**
+   * CPE vendor part, as in `cpe:2.3:a:<vendor>:<product>:<version>:...`.
+   * NVD files OpenJS Foundation projects (express, eslint) under `openjsf`.
+   */
+  cpeVendor: 'openjsf',
 
   /**
    * Where the published CSAF and OSV copies live. CSAF requires the file name
