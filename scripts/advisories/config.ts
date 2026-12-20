@@ -44,11 +44,7 @@ export const config = {
    * (https://github.com/UlisesGascon/openjs-cna-tools).
    */
   cnas: {
-    openjsf: {
-      orgId: 'ce714d77-add3-4f53-aff5-83d477b104bb',
-      /** Every OpenJS CVE record links the CNA's list of advisories. */
-      advisoriesPage: 'https://cna.openjsf.org/security-advisories.html',
-    },
+    openjsf: {orgId: 'ce714d77-add3-4f53-aff5-83d477b104bb'},
   },
 
   /**

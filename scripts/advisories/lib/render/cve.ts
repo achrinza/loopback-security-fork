@@ -49,7 +49,7 @@ function cnaContainer(advisory: Advisory, cna: Cna) {
       ? [description(advisory.workaround)]
       : undefined,
     credits: advisory.credits.length ? advisory.credits.map(credit) : undefined,
-    references: references(advisory, cna),
+    references: references(advisory),
     x_generator: {engine: 'loopbackio/security advisory generator'},
   };
 }
@@ -209,10 +209,10 @@ function credit(c: Credit) {
 // ---------------------------------------------------------------------------
 
 /**
- * Our published copies, the CNA's advisory list, then the rest. Links to
- * this CVE's own record on cve.org and NVD would point at the record itself.
+ * Our published copies, then the rest. Links to this CVE's own record on
+ * cve.org and NVD would point at the record itself.
  */
-function references(advisory: Advisory, cna: Cna) {
+function references(advisory: Advisory) {
   const own = [
     advisory.selfLinks.html,
     advisory.selfLinks.csaf,
@@ -221,7 +221,7 @@ function references(advisory: Advisory, cna: Cna) {
   const others = advisory.references
     .filter(ref => !(advisory.cve && isCveRecordOf(ref.url, advisory.cve)))
     .map(reference);
-  return [...own, {url: config.cnas[cna].advisoriesPage}, ...others];
+  return [...own, ...others];
 }
 
 function isCveRecordOf(url: string, cve: string): boolean {
