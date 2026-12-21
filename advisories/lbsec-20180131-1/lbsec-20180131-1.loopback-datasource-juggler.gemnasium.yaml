@@ -27,9 +27,9 @@ affected_versions: "All versions starting from 2.0.0 before 2.56.0, All versions
 solution: "Upgrade to `loopback-datasource-juggler@2.56.0` or `loopback-datasource-juggler@3.15.0` or later."
 credit: "Josh West (Super Humane); Zach Metcalf (Super Humane)"
 urls:
-  - "https://security.loopback.io/en/advisories/csaf/lbsec-20180131-1.json"
+  - "https://security.loopback.io/en/advisories/csaf/2018/lbsec-20180131-1.json"
   - "https://loopback.io/doc/en/sec/Security-advisory-01-31-2018.html"
-  - "https://security.loopback.io/en/advisories/osv/lbsec-20180131-1.osv.json"
+  - "https://security.loopback.io/en/advisories/osv/2018/lbsec-20180131-1.osv.json"
   - "https://github.com/strongloop/loopback-datasource-juggler/commit/2167e802a9f20f3b8d894b8d96e7609fcfbef124"
   - "https://github.com/strongloop/loopback-datasource-juggler/commit/cc60ef8202092ae4ed564fc7bd5aac0dd4119e57"
   - "https://github.com/strongloop/loopback-datasource-juggler/pull/1538"

@@ -215,7 +215,7 @@
   "references": [
     {
       "type": "ADVISORY",
-      "url": "https://security.loopback.io/en/advisories/csaf/lbsec-20201130-1.json"
+      "url": "https://security.loopback.io/en/advisories/csaf/2020/lbsec-20201130-1.json"
     },
     {
       "type": "ADVISORY",
@@ -223,7 +223,7 @@
     },
     {
       "type": "ADVISORY",
-      "url": "https://security.loopback.io/en/advisories/osv/lbsec-20201130-1.osv.json"
+      "url": "https://security.loopback.io/en/advisories/osv/2020/lbsec-20201130-1.osv.json"
     },
     {
       "type": "ADVISORY",

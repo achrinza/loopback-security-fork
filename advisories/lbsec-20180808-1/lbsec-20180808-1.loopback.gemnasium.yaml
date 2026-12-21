@@ -24,9 +24,9 @@ affected_versions: "All versions starting from 2.0.0 before 2.40.0, All versions
 solution: "Upgrade to `loopback@2.40.0` or `loopback@3.22.0` or later."
 credit: "@zbarbuto"
 urls:
-  - "https://security.loopback.io/en/advisories/csaf/lbsec-20180808-1.json"
+  - "https://security.loopback.io/en/advisories/csaf/2018/lbsec-20180808-1.json"
   - "https://loopback.io/doc/en/sec/Security-advisory-08-08-2018.html"
-  - "https://security.loopback.io/en/advisories/osv/lbsec-20180808-1.osv.json"
+  - "https://security.loopback.io/en/advisories/osv/2018/lbsec-20180808-1.osv.json"
   - "https://github.com/advisories/GHSA-8wgc-jjvv-cv6v"
   - "https://github.com/strongloop/loopback/commit/c36f9e88a372dbde10a6fe51a9394dde3bba6ab3"
   - "https://github.com/strongloop/loopback/commit/aaa1381964b15f5716f8a7d911a144303e274cc4"

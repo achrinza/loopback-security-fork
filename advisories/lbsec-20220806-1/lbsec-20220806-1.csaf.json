@@ -41,7 +41,7 @@
       {
         "category": "self",
         "summary": "LoopBack Security Advisory 08-06-2022 - CSAF Version",
-        "url": "https://security.loopback.io/en/advisories/csaf/lbsec-20220806-1.json"
+        "url": "https://security.loopback.io/en/advisories/csaf/2022/lbsec-20220806-1.json"
       },
       {
         "category": "self",
@@ -51,7 +51,7 @@
       {
         "category": "self",
         "summary": "LoopBack Security Advisory 08-06-2022 - OSV Version",
-        "url": "https://security.loopback.io/en/advisories/osv/lbsec-20220806-1.osv.json"
+        "url": "https://security.loopback.io/en/advisories/osv/2022/lbsec-20220806-1.osv.json"
       },
       {
         "category": "external",

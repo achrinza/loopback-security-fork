@@ -48,12 +48,16 @@ export const config = {
   },
 
   /**
-   * Where the published CSAF and OSV copies live. CSAF requires the file name
-   * to be the lower-case tracking ID plus `.json` (CSAF 2.0 section 5.1).
+   * Where the published CSAF and OSV copies live: one folder per year of
+   * first publication, as a CSAF provider's directory must be (CSAF 2.0
+   * requirement 11), and OSV follows suit. CSAF also requires the file name
+   * to be the lower-case tracking ID plus `.json` (section 5.1).
+   * lbsec-20220806-1 → …/csaf/2022/lbsec-20220806-1.json.
    */
   dataLink(format: 'csaf' | 'osv', slug: string): string {
     const extension = {csaf: 'json', osv: 'osv.json'}[format];
-    return `https://security.loopback.io/en/advisories/${format}/${slug}.${extension}`;
+    const year = /^lbsec-(\d{4})/.exec(slug)![1];
+    return `https://security.loopback.io/en/advisories/${format}/${year}/${slug}.${extension}`;
   },
 
   /**

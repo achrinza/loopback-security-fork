@@ -45,7 +45,7 @@
       {
         "category": "self",
         "summary": "LoopBack Security Advisory 09-21-2017 - CSAF Version",
-        "url": "https://security.loopback.io/en/advisories/csaf/lbsec-20170921-1.json"
+        "url": "https://security.loopback.io/en/advisories/csaf/2017/lbsec-20170921-1.json"
       },
       {
         "category": "self",
@@ -55,7 +55,7 @@
       {
         "category": "self",
         "summary": "LoopBack Security Advisory 09-21-2017 - OSV Version",
-        "url": "https://security.loopback.io/en/advisories/osv/lbsec-20170921-1.osv.json"
+        "url": "https://security.loopback.io/en/advisories/osv/2017/lbsec-20170921-1.osv.json"
       }
     ],
     "title": "LoopBack Security Advisory 09-21-2017",
