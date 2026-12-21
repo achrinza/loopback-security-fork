@@ -40,7 +40,6 @@ export interface Source {
   fix?: string;
   workaround?: string;
   credits?: SourceCredit[];
-  reported_via?: ReportChannel;
   affected: SourceAffected[];
   references?: SourceReference[];
 }
@@ -58,6 +57,8 @@ export interface SourceCredit {
   github?: string;
   url?: string;
   type?: CreditType;
+  /** Only for finders and reporters. */
+  reported_via?: ReportChannel;
 }
 
 /** OSV's credit types, in lower case. */
@@ -122,7 +123,6 @@ export interface Advisory {
   fix?: string;
   workaround?: string;
   credits: Credit[];
-  reportedVia?: ReportChannel;
   packages: AffectedPackage[];
   references: Reference[];
   selfLinks: SelfLinks;
@@ -137,6 +137,8 @@ export interface Credit {
   /** The person's own URL first, then their GitHub profile. */
   urls: string[];
   type?: CreditType;
+  /** How they reported it, for finders and reporters. */
+  reportedVia?: ReportChannel;
 }
 
 export interface Revision {

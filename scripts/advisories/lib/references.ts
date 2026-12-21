@@ -18,9 +18,7 @@ export function buildReferences(source: Source): Reference[] {
     ...(source.aliases?.flatMap(aliasReferences) ?? []),
     ...fixCommitReferences(source),
     ...source.affected.map(range => packageReference(range.package)),
-    ...(source.reported_via?.url
-      ? [inferred(source.reported_via.url, 'report')]
-      : []),
+    ...reportReferences(source),
     ...(source.references ?? []).map(handWrittenReference),
   ];
   return sortByRole(mergeByUrl(all));
@@ -54,6 +52,13 @@ function aliasSystem(id: string): string {
 // ---------------------------------------------------------------------------
 // Where references come from
 // ---------------------------------------------------------------------------
+
+/** Each public report links to it. */
+function reportReferences(source: Source): Reference[] {
+  return (source.credits ?? [])
+    .flatMap(credit => credit.reported_via?.url ?? [])
+    .map(url => inferred(url, 'report'));
+}
 
 /** Each alias that has a well-known page links to it. GitLab's don't. */
 function aliasReferences(alias: string): Reference[] {

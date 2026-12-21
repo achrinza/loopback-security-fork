@@ -11,6 +11,7 @@ import type {
   AffectedPackage,
   AffectedRange,
   Credit,
+  ReportChannel,
 } from '../types.ts';
 import {channelName} from '../references.ts';
 
@@ -76,11 +77,14 @@ function keyFacts(advisory: Advisory): string {
 
 /** `[@gabjauf](https://github.com/gabjauf) via [GitHub issue](…)`, or a list. */
 function reportedBy(advisory: Advisory): string {
-  const people = reporters(advisory.credits).map(creditLink);
-  const via = advisory.reportedVia ? ` via ${reportChannel(advisory)}` : '';
+  const people = reporters(advisory.credits).map(
+    credit =>
+      creditLink(credit) +
+      (credit.reportedVia ? ` via ${reportChannel(credit.reportedVia)}` : ''),
+  );
   return people.length === 1
-    ? `${people[0]}${via}.`
-    : `${people.map(p => `- ${p}`).join('\n')}\n\nReported${via}.`;
+    ? `${people[0]}.`
+    : people.map(p => `- ${p}`).join('\n');
 }
 
 /** The people who wrote the fix, one per line when there are several. */
@@ -98,8 +102,7 @@ function creditLink(credit: Credit): string {
   return credit.affiliation ? `${name} (${credit.affiliation})` : name;
 }
 
-function reportChannel(advisory: Advisory): string {
-  const report = advisory.reportedVia!;
+function reportChannel(report: ReportChannel): string {
   return report.url
     ? `[${channelName(report)}](${report.url})`
     : channelName(report);

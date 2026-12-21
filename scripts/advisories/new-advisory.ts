@@ -105,10 +105,11 @@ credits:
   - name: TODO
     github: TODO
     type: finder
+    reported_via:
+      channel: email # or github-issue, github-advisory, chat, other
+      # url: link to the report, if public
   - github: TODO
     type: remediation_developer
-# reported_via:
-#   channel: email
 
 affected:
   - package: TODO

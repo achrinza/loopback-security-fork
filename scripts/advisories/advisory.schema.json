@@ -154,23 +154,44 @@
               "sponsor",
               "other"
             ]
+          },
+          "reported_via": {
+            "description": "How this person reported the vulnerability to the LoopBack team. Only for finders and reporters; each independent report has its own.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["channel"],
+            "properties": {
+              "channel": {
+                "enum": [
+                  "email",
+                  "github-issue",
+                  "github-advisory",
+                  "chat",
+                  "other"
+                ]
+              },
+              "url": {
+                "description": "Public link to the report, if any. Added to the references as a report.",
+                "type": "string",
+                "format": "uri"
+              }
+            }
           }
-        }
-      }
-    },
-    "reported_via": {
-      "description": "How the vulnerability was reported to the LoopBack team.",
-      "type": "object",
-      "additionalProperties": false,
-      "required": ["channel"],
-      "properties": {
-        "channel": {
-          "enum": ["email", "github-issue", "github-advisory", "chat", "other"]
         },
-        "url": {
-          "description": "Public link to the report, if any. Added to the references as a report.",
-          "type": "string",
-          "format": "uri"
+        "if": {
+          "required": ["type"],
+          "properties": {
+            "type": {
+              "not": {
+                "enum": ["finder", "reporter"]
+              }
+            }
+          }
+        },
+        "then": {
+          "not": {
+            "required": ["reported_via"]
+          }
         }
       }
     },

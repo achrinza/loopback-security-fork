@@ -47,7 +47,6 @@ export async function resolveAdvisory(
     fix: source.fix?.trim(),
     workaround: source.workaround?.trim(),
     credits: (source.credits ?? []).map(toCredit),
-    reportedVia: source.reported_via,
     packages: groupByPackage(source.affected, cache),
     references: buildReferences(source),
     selfLinks: {
@@ -79,6 +78,7 @@ function toCredit(credit: SourceCredit): Credit {
       : displayName,
     urls: [credit.url, githubUrl].filter((u): u is string => u !== undefined),
     type: credit.type,
+    reportedVia: credit.reported_via,
   };
 }
 

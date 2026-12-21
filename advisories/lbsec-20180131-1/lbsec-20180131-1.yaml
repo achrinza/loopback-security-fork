@@ -37,14 +37,16 @@ credits:
   - name: Josh West
     affiliation: Super Humane
     type: finder
+    reported_via:
+      channel: email
   - name: Zach Metcalf
     affiliation: Super Humane
     type: finder
+    reported_via:
+      channel: email
   - name: Taranveer Virk
     github: virkt25
     type: remediation_developer
-reported_via:
-  channel: email
 
 affected:
   - package: loopback-datasource-juggler

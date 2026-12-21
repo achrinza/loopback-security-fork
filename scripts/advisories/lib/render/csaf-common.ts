@@ -6,7 +6,7 @@
 
 import {config} from '../../config.ts';
 import {cpeName} from '../cpe.ts';
-import {reporters, roleSummaries} from '../credits.ts';
+import {roleSummaries} from '../credits.ts';
 import {channelName} from '../references.ts';
 import {npmPurl} from '../resolve.ts';
 import type {
@@ -45,19 +45,17 @@ export function tracking(advisory: Advisory) {
 }
 
 /**
- * One acknowledgment per credit. The report channel goes in the summary of
- * whoever found or reported the issue (credits without a type count too).
+ * One acknowledgment per credit. A finder or reporter's summary says how they
+ * reported it; anyone else's says what they did.
  */
 export function acknowledgments(advisory: Advisory) {
   if (advisory.credits.length === 0) return undefined;
-  const reportedBy = new Set(reporters(advisory.credits));
   return advisory.credits.map(credit => ({
     names: [credit.displayName],
     organization: credit.affiliation,
-    summary:
-      reportedBy.has(credit) && advisory.reportedVia
-        ? `Reported via ${channelName(advisory.reportedVia)}`
-        : credit.type && roleSummaries[credit.type],
+    summary: credit.reportedVia
+      ? `Reported via ${channelName(credit.reportedVia)}`
+      : credit.type && roleSummaries[credit.type],
     urls: credit.urls.length ? credit.urls : undefined,
   }));
 }

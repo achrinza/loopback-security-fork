@@ -36,13 +36,15 @@ fix: |
 credits:
   - name: Samuel Erb
     type: reporter
+    reported_via:
+      channel: email
   - name: Olivier Beg
     type: reporter
+    reported_via:
+      channel: email
   - name: Raymond Feng
     github: raymondfeng
     type: remediation_developer
-reported_via:
-  channel: email
 
 affected:
   - package: '@loopback/rest'

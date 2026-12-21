@@ -86,7 +86,8 @@ Two fields accept more than their simplest form:
   says what the link is (`advisory`, `report`, `fix`, `introduced`,
   `discussion`, `article`, `evidence`, `detection`, `package` or `web`) and is
   mapped to each format's own vocabulary. Links to fix commits, the npm page,
-  aliases with a known page and `reported_via.url` are added automatically.
+  aliases with a known page and each credit's `reported_via.url` are added
+  automatically.
 
 ## Drafting in another repository
 
