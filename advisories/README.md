@@ -34,9 +34,10 @@ the same day.
 
 ## Adding or changing an advisory
 
-1. Copy an existing `<id>.yaml` into a new folder and edit it. VS Code and other
-   editors with the YAML language server show the fields and their meaning as
-   you type, from
+1. Run `npm run advisories:new` (add `-- --date YYYY-MM-DD` for another day than
+   today) to start a YAML with the next free ID, and fill it in. VS Code and
+   other editors with the YAML language server show the fields and their meaning
+   as you type, from
    [`advisory.schema.json`](../scripts/advisories/advisory.schema.json).
 2. If the affected packages changed, run `npm run advisories:resolve` to fetch
    their versions from npm.
@@ -44,9 +45,15 @@ the same day.
 4. Commit the YAML and every generated file.
 
 `npm run validate` (also run on every commit and in CI) checks the YAML, checks
-each generated file with its format's official validator, and fails if a
-committed file differs from what the generator makes. To fix a generated file,
-change the YAML and generate again.
+each generated file with its format's official validator and each CVE record
+with the [OpenJS CNA tools][cna-tools]' review, and fails if a committed file
+differs from what the generator makes. To fix a generated file, change the YAML
+and generate again. It ends with a table of which checks passed:
+
+```
+                  Source  CSAF 2.0  CSAF 2.1  OSV  Gemnasium  CVE 5.2  OpenJS CNA  GHSA  Files
+lbsec-20180131-1  ✔       ✔         ⚠         ✔    ✔          ✔        ✔           –     ✔
+```
 
 When changing a published advisory, add a revision to `revisions` instead of
 editing the existing ones.
@@ -80,6 +87,37 @@ Two fields accept more than their simplest form:
   `discussion`, `article`, `evidence`, `detection`, `package` or `web`) and is
   mapped to each format's own vocabulary. Links to fix commits, the npm page,
   aliases with a known page and `reported_via.url` are added automatically.
+
+## Drafting in another repository
+
+Advisories under embargo are drafted in a private repository that has this one
+as a Git submodule, so the drafts use the same schema, checks and IDs. Put an
+`advisories.config.json` at the private repository's root:
+
+```json
+{
+  "$schema": "./security/scripts/advisories/workspace.schema.json",
+  "advisoriesDir": "drafts",
+  "writeOutputs": false
+}
+```
+
+and run the scripts from there, e.g.
+`node security/scripts/advisories/validate.ts` or npm scripts that do the same.
+Then:
+
+- `advisoriesDir` is where the advisory folders are, relative to the config.
+- With `writeOutputs: false`, `advisories:generate` writes nothing and
+  `npm run validate` checks every format without expecting committed copies, so
+  a draft folder holds only its YAML and version cache.
+- `advisories:new` treats IDs in both the drafts and this repository as taken,
+  and warns when the submodule is behind GitHub.
+- When the publication date is known,
+  `npm run advisories:redate -- <id> [--date YYYY-MM-DD]` moves the draft to the
+  first free ID on that date.
+
+To publish, copy the draft folder into this repository's `advisories/`, set
+`status: final`, generate, and delete the draft.
 
 ## CSAF 2.1
 

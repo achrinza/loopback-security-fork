@@ -1,15 +1,16 @@
 // SPDX-FileCopyrightText: LoopBack Contributors
 // SPDX-License-Identifier: MIT
 
-// JSON Schema checks for the source YAML, OSV, Gemnasium and CVE files. CSAF
-// has its own validator library (see `checks/output.ts`).
+// JSON Schema checks for the source YAML, the workspace config, OSV,
+// Gemnasium and CVE files. CSAF has its own validator library (see
+// `checks/output.ts`).
 
 import {readFileSync} from 'node:fs';
 import path from 'node:path';
 import {Ajv, type ValidateFunction} from 'ajv';
 import {Ajv2020} from 'ajv/dist/2020.js';
 import addFormatsModule from 'ajv-formats';
-import {repoRoot} from './files.ts';
+import {toolRoot} from './tool-root.ts';
 import {error, type Problem} from './problems.ts';
 
 // ajv-formats is CommonJS; its default export arrives wrapped.
@@ -18,6 +19,7 @@ const addFormats =
 
 const schemaFiles = {
   source: 'scripts/advisories/advisory.schema.json',
+  workspace: 'scripts/advisories/workspace.schema.json',
   osv: 'vendors/osv-schema/validation/schema.json',
   gemnasium: 'vendors/local-gemnasium/schema.json',
   cve: 'vendors/cve-schema/schema/CVE_Record_Format.json',
@@ -98,5 +100,5 @@ function addCveImports(ajv: Ajv) {
 }
 
 function readJson(file: string) {
-  return JSON.parse(readFileSync(path.join(repoRoot, file), 'utf8'));
+  return JSON.parse(readFileSync(path.join(toolRoot, file), 'utf8'));
 }

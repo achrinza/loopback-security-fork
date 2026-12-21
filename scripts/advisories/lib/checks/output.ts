@@ -66,7 +66,7 @@ export async function checkUpToDate(output: OutputFile): Promise<Problem[]> {
  * A record for a CVE that isn't reserved yet has no `cveMetadata`, which the
  * schema requires; the CNA tools add it on publish. Check it as if it had one.
  */
-function withPlaceholderCveId(record: unknown): unknown {
+export function withPlaceholderCveId(record: unknown): unknown {
   const r = record as {cveMetadata?: unknown};
   if (r.cveMetadata) return record;
   const placeholder = {

@@ -20,13 +20,15 @@ export interface OutputFile {
   /** The rendered object, before formatting. */
   data: unknown;
   text: string;
+  /** Written and committed, rather than only checked. */
+  published: boolean;
 }
 
 /** The files that are committed to the repository. */
 export function renderPublished(advisory: Advisory): OutputFile[] {
   const files = advisoryFiles(advisory.slug);
   const csaf = config.publishedCsafVersion === '2.0' ? csaf20File : csaf21File;
-  return [
+  const outputs = [
     csaf(advisory, files.csaf),
     jsonFile(files.osv, 'osv', renderOsv(advisory)),
     markdownFile(files.markdown, renderMarkdown(advisory)),
@@ -41,6 +43,7 @@ export function renderPublished(advisory: Advisory): OutputFile[] {
       ? [jsonFile(files.cve, 'cve', renderCve(advisory, advisory.cna))]
       : []),
   ];
+  return outputs.map(output => ({...output, published: true}));
 }
 
 /**
@@ -53,7 +56,7 @@ export function renderUnpublished(advisory: Advisory): OutputFile[] {
   const unpublished = (file: string) =>
     file.replace(/\.(\w+)\.json$/, '.unpublished.$1.json');
   const csaf = unpublished(files.csaf);
-  return [
+  const outputs = [
     config.publishedCsafVersion === '2.0'
       ? csaf21File(advisory, csaf)
       : csaf20File(advisory, csaf),
@@ -67,13 +70,17 @@ export function renderUnpublished(advisory: Advisory): OutputFile[] {
           ),
         ]),
   ];
+  return outputs.map(output => ({...output, published: false}));
 }
 
-function csaf20File(advisory: Advisory, path: string): OutputFile {
+/** An output before it is marked published or not. */
+type Rendered = Omit<OutputFile, 'published'>;
+
+function csaf20File(advisory: Advisory, path: string): Rendered {
   return jsonFile(path, 'csaf-2.0', renderCsaf20(advisory));
 }
 
-function csaf21File(advisory: Advisory, path: string): OutputFile {
+function csaf21File(advisory: Advisory, path: string): Rendered {
   return jsonFile(path, 'csaf-2.1', renderCsaf21(advisory));
 }
 
@@ -81,13 +88,13 @@ function jsonFile(
   path: string,
   format: OutputFile['format'],
   data: object,
-): OutputFile {
+): Rendered {
   // Validators see exactly what is written, key order included.
   const clean = sortKeys(withoutUndefined(data));
   return {path, format, data: clean, text: formatJson(clean)};
 }
 
-function markdownFile(path: string, text: string): OutputFile {
+function markdownFile(path: string, text: string): Rendered {
   return {path, format: 'markdown', data: text, text};
 }
 
@@ -95,7 +102,7 @@ function yamlFile(
   path: string,
   format: OutputFile['format'],
   data: object,
-): OutputFile {
+): Rendered {
   const clean = withoutUndefined(data);
   return {path, format, data: clean, text: formatYaml(clean, yamlHeader)};
 }

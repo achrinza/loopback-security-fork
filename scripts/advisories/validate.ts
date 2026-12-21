@@ -6,80 +6,122 @@
 // For every advisory:
 //   1. the YAML passes its schema and the input checks,
 //   2. every generated file passes its format's official checks, including
-//      the CSAF version we don't publish yet,
+//      the CSAF version we don't publish yet, and CVE records pass the
+//      OpenJS CNA's review,
 //   3. the committed files are exactly what the generator makes now,
 //   4. the folder holds nothing else.
+// Then prints a table of which checks passed for which advisory.
+//
+// With `writeOutputs: false` in `advisories.config.json` (drafts), step 3 is
+// skipped and the folder should hold only the YAML and the version cache.
 
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import {reviewCveRecord} from './lib/checks/cna-review.ts';
 import {checkOutput, checkUpToDate} from './lib/checks/output.ts';
 import {advisoryFiles, listAdvisories, relative} from './lib/files.ts';
 import {prepareAdvisory} from './lib/pipeline.ts';
-import {error, hasErrors, printProblems, type Problem} from './lib/problems.ts';
+import {error, printProblems, type Problem} from './lib/problems.ts';
 import {
   renderPublished,
   renderUnpublished,
   type OutputFile,
 } from './lib/render/index.ts';
+import {
+  printSummary,
+  type Column,
+  type Results,
+  type Row,
+} from './lib/summary.ts';
 import type {Advisory} from './lib/types.ts';
+import {configFileName, workspace} from './lib/workspace.ts';
 
 async function main(): Promise<void> {
-  const slugs = await listAdvisories();
-  const problems: Problem[] = [];
-  for (const slug of slugs) problems.push(...(await validate(slug)));
+  if (!workspace.writeOutputs) {
+    console.log(
+      `Drafts (writeOutputs: false in ${configFileName}): generated files are checked, not compared with committed ones.\n`,
+    );
+  }
+  const rows: Row[] = [];
+  for (const slug of await listAdvisories()) rows.push(await validate(slug));
+
+  printSummary(rows);
+  const problems = rows.flatMap(row => Object.values(row.results).flat());
   const errors = problems.filter(p => p.level === 'error').length;
   console.log(
-    `\n${slugs.length} advisories, ${errors} errors, ${problems.length - errors} warnings.`,
+    `\n${rows.length} advisories, ${errors} errors, ${problems.length - errors} warnings.`,
   );
-  if (hasErrors(problems)) process.exitCode = 1;
+  if (errors) process.exitCode = 1;
 }
 
-async function validate(slug: string): Promise<Problem[]> {
+async function validate(slug: string): Promise<Row> {
   const {advisory, problems: inputProblems} = await prepareAdvisory(slug);
-  const problems = advisory
-    ? [...inputProblems, ...(await checkOutputs(slug, advisory))]
-    : inputProblems;
+  const results: Results = {
+    Source: inputProblems,
+    ...(advisory ? await checkOutputs(slug, advisory) : {}),
+  };
 
-  console.log(`${slug}: ${hasErrors(problems) ? 'failed' : 'ok'}`);
+  const problems = Object.values(results).flat();
+  const failed = problems.some(p => p.level === 'error');
+  console.log(`${slug}: ${failed ? 'failed' : 'ok'}`);
   printProblems(problems);
-  return problems;
+  return {slug, results};
 }
 
 async function checkOutputs(
   slug: string,
   advisory: Advisory,
-): Promise<Problem[]> {
+): Promise<Results> {
   const published = renderPublished(advisory);
-  const unpublished = renderUnpublished(advisory);
-  const checks = await Promise.all([
-    ...[...published, ...unpublished].map(checkOutput),
-    ...published.map(checkUpToDate),
-    checkNoStrayFiles(slug, published),
-  ]);
-  return checks.flat();
+  const outputs = [...published, ...renderUnpublished(advisory)];
+  const results: Results = {};
+  const add = (column: Column, problems: Problem[]) => {
+    results[column] = [...(results[column] ?? []), ...problems];
+  };
+
+  for (const output of outputs) {
+    const column = formatColumns[output.format];
+    if (column) add(column, await checkOutput(output));
+    if (output.format === 'cve') add('OpenJS CNA', reviewCveRecord(output));
+  }
+
+  if (workspace.writeOutputs) {
+    for (const output of published) add('Files', await checkUpToDate(output));
+    add('Files', await checkNoStrayFiles(slug, published));
+  } else {
+    add('Files', await checkNoStrayFiles(slug, []));
+  }
+  return results;
 }
+
+/** The summary column for each format. Markdown has no validator. */
+const formatColumns: Record<OutputFile['format'], Column | undefined> = {
+  'csaf-2.0': 'CSAF 2.0',
+  'csaf-2.1': 'CSAF 2.1',
+  osv: 'OSV',
+  gemnasium: 'Gemnasium',
+  cve: 'CVE 5.2',
+  markdown: undefined,
+};
 
 /** Only the YAML, the version cache and generated files belong in the folder. */
 async function checkNoStrayFiles(
   slug: string,
-  published: OutputFile[],
+  generated: OutputFile[],
 ): Promise<Problem[]> {
   const files = advisoryFiles(slug);
   const expected = new Set(
-    [files.source, files.versions, ...published.map(o => o.path)].map(f =>
+    [files.source, files.versions, ...generated.map(o => o.path)].map(f =>
       path.basename(f),
     ),
   );
   const present = await fs.readdir(files.dir);
+  const hint = workspace.writeOutputs
+    ? 'not generated from the YAML; remove it or add it to the YAML'
+    : `drafts keep only the YAML and the version cache (writeOutputs: false in ${configFileName})`;
   return present
     .filter(name => !expected.has(name))
-    .map(name =>
-      error(
-        relative(path.join(files.dir, name)),
-        '',
-        'not generated from the YAML; remove it or add it to the YAML',
-      ),
-    );
+    .map(name => error(relative(path.join(files.dir, name)), '', hint));
 }
 
 await main();

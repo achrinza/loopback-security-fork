@@ -6,9 +6,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import YAML from 'yaml';
-
-export const repoRoot = path.resolve(import.meta.dirname, '../../..');
-export const advisoriesDir = path.join(repoRoot, 'advisories');
+import {workspace} from './workspace.ts';
 
 /** Every file that belongs to one advisory, by role. */
 export interface AdvisoryFiles {
@@ -25,7 +23,7 @@ export interface AdvisoryFiles {
 }
 
 export function advisoryFiles(slug: string): AdvisoryFiles {
-  const dir = path.join(advisoriesDir, slug);
+  const dir = path.join(workspace.advisoriesDir, slug);
   const file = (suffix: string) => path.join(dir, `${slug}.${suffix}`);
   return {
     dir,
@@ -47,7 +45,9 @@ function packageFileName(packageName: string): string {
 
 /** Slugs of every advisory that has a source YAML, oldest first. */
 export async function listAdvisories(): Promise<string[]> {
-  const entries = await fs.readdir(advisoriesDir, {withFileTypes: true});
+  const entries = await fs.readdir(workspace.advisoriesDir, {
+    withFileTypes: true,
+  });
   const slugs = entries.filter(e => e.isDirectory()).map(e => e.name);
   const withSource = await Promise.all(
     slugs.map(async slug =>
@@ -94,6 +94,7 @@ export async function writeText(file: string, text: string): Promise<void> {
   await fs.writeFile(file, text, 'utf8');
 }
 
+/** A path as people see it: relative to the repository the scripts run in. */
 export function relative(file: string): string {
-  return path.relative(repoRoot, file);
+  return path.relative(workspace.root, file);
 }

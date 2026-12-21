@@ -11,6 +11,6 @@ SPDX-License-Identifier = "MIT"
 
 # JSON Schema has no comment syntax either.
 [[annotations]]
-path = "scripts/advisories/advisory.schema.json"
+path = ["scripts/advisories/advisory.schema.json", "scripts/advisories/workspace.schema.json"]
 SPDX-FileCopyrightText = "LoopBack Contributors"
 SPDX-License-Identifier = "MIT"
