@@ -11,7 +11,9 @@ revisions:
     summary: Initial release.
   - number: 2
     date: 2026-12-20
-    summary: Published as CSAF and OSV, generated from one source.
+    summary: >-
+      Published as CSAF and OSV, generated from one source. LoopBack 1, which
+      is no longer maintained, is affected too.
 
 aliases:
   - GHSA-8wgc-jjvv-cv6v
@@ -41,6 +43,11 @@ credits:
     type: remediation_developer
 
 affected:
+  - package: loopback
+    family: LoopBack 1
+    repo: https://github.com/strongloop/loopback
+    introduced: 1.0.0
+    last_affected: 1.10.0
   - package: loopback
     family: LoopBack 2
     repo: https://github.com/strongloop/loopback

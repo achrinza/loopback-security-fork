@@ -76,6 +76,10 @@ Affected versions follow node-semver's range rules: a prerelease such as
 prerelease of the same version. The OSV range is split around any such stream,
 because OSV compares versions in plain semver order.
 
+A release line that is affected but will never be fixed, such as a major that is
+no longer maintained, ends with `last_affected` instead of `fixed`. Users are
+told no fix is planned and pointed at the package's lowest fixed version.
+
 Two fields accept more than their simplest form:
 
 - **`cwe`** takes one CWE or a chain in [Red Hat's notation][cwe-chains]:

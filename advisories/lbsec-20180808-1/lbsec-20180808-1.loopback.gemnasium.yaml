@@ -16,11 +16,11 @@ description: "LoopBack provides a built-in `User` management, authentication and
   If the `AccessToken` model is exposed over a REST API, anyone can create an `AccessToken` for any `User` whose `userId` they know, and so get access to that user's data and privileges, for example an admin's."
 date: "2026-12-20"
 pubdate: "2018-08-08"
-affected_range: ">=2.0.0 <2.40.0||>=3.0.0 <3.22.0"
+affected_range: ">=1.0.0 <=1.10.0||>=2.0.0 <2.40.0||>=3.0.0 <3.22.0"
 fixed_versions:
   - "2.40.0"
   - "3.22.0"
-affected_versions: "All versions starting from 2.0.0 before 2.40.0, All versions starting from 3.0.0 before 3.22.0"
+affected_versions: "All versions starting from 1.0.0 up to 1.10.0, All versions starting from 2.0.0 before 2.40.0, All versions starting from 3.0.0 before 3.22.0"
 solution: "Upgrade to `loopback@2.40.0` or `loopback@3.22.0` or later."
 credit: "@zbarbuto"
 urls:

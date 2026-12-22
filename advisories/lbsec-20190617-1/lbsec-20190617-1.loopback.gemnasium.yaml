@@ -26,11 +26,11 @@ description: "The built-in `User` model's `login` method allows search criteria 
   will set the username to the first user whose username starts with `ap`, against whose account the password-guessing attack can be performed."
 date: "2026-12-20"
 pubdate: "2019-06-17"
-affected_range: ">=2.0.0 <2.42.0||>=3.0.0 <3.26.0"
+affected_range: ">=1.0.0 <=1.10.0||>=2.0.0 <2.42.0||>=3.0.0 <3.26.0"
 fixed_versions:
   - "2.42.0"
   - "3.26.0"
-affected_versions: "All versions starting from 2.0.0 before 2.42.0, All versions starting from 3.0.0 before 3.26.0"
+affected_versions: "All versions starting from 1.0.0 up to 1.10.0, All versions starting from 2.0.0 before 2.42.0, All versions starting from 3.0.0 before 3.26.0"
 solution: "Upgrade to `loopback@2.42.0` or `loopback@3.26.0` or later."
 credit: "@gabjauf"
 urls:

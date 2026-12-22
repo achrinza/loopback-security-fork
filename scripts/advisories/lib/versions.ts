@@ -49,14 +49,14 @@ export function versionsInRange(
 
 export function isInRange(
   version: string,
-  range: Pick<SourceAffected, 'introduced' | 'fixed'>,
+  range: Pick<SourceAffected, 'introduced' | 'fixed' | 'last_affected'>,
 ): boolean {
   return semver.satisfies(version, semverRange(range));
 }
 
 export function rangesOverlap(
-  a: Pick<SourceAffected, 'introduced' | 'fixed'>,
-  b: Pick<SourceAffected, 'introduced' | 'fixed'>,
+  a: Pick<SourceAffected, 'introduced' | 'fixed' | 'last_affected'>,
+  b: Pick<SourceAffected, 'introduced' | 'fixed' | 'last_affected'>,
 ): boolean {
   return semver.intersects(semverRange(a), semverRange(b));
 }
@@ -86,10 +86,15 @@ export function affectedRuns(
 
 /** `>=2.0.0 <2.42.0`, the node-semver form of a range. */
 export function semverRange(
-  range: Pick<SourceAffected, 'introduced' | 'fixed'>,
+  range: Pick<SourceAffected, 'introduced' | 'fixed' | 'last_affected'>,
 ): string {
   const lower = range.introduced === '0' ? '' : `>=${range.introduced}`;
-  const upper = range.fixed === undefined ? '' : `<${range.fixed}`;
+  const upper =
+    range.fixed !== undefined
+      ? `<${range.fixed}`
+      : range.last_affected !== undefined
+        ? `<=${range.last_affected}`
+        : '';
   return [lower, upper].filter(Boolean).join(' ') || '*';
 }
 

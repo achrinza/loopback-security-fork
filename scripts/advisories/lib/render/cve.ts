@@ -20,6 +20,7 @@ import type {
   Role,
 } from '../types.ts';
 import {cvssV3Object} from './csaf-common.ts';
+import {upgradeAdvice} from '../upgrades.ts';
 
 export function renderCve(advisory: Advisory, cna: Cna) {
   const {orgId} = config.cnas[cna];
@@ -89,11 +90,7 @@ function plainText(markdown: string): string {
 /** The fix in words, then the upgrade for each fixed range. */
 function solution(advisory: Advisory): string {
   const upgrades = advisory.packages.flatMap(pkg =>
-    pkg.ranges.map(range =>
-      range.fixed
-        ? `Upgrade to \`${pkg.name}@${range.fixed}\` or later.`
-        : `No fix is available yet for \`${pkg.name}\` ${range.introduced} and later.`,
-    ),
+    pkg.ranges.map(range => upgradeAdvice(pkg, range)),
   );
   return [advisory.fix, ...upgrades].filter(Boolean).join('\n\n');
 }
@@ -129,6 +126,15 @@ function versionsByMajor(range: AffectedRange) {
     const first = versions[0];
     const major = semver.major(first);
     const isLast = i === majors.length - 1;
+    // An unmaintained line ends exactly at its last affected version.
+    if (isLast && range.lastAffected) {
+      return {
+        version: first,
+        status: 'affected',
+        versionType: 'semver',
+        lessThanOrEqual: range.lastAffected,
+      };
+    }
     const lessThan =
       major === fixedMajor
         ? range.fixed
@@ -166,6 +172,7 @@ function cpeNode(pkg: AffectedPackage) {
       versionStartIncluding:
         range.introduced === '0' ? undefined : range.introduced,
       versionEndExcluding: range.fixed,
+      versionEndIncluding: range.lastAffected,
     })),
   };
 }

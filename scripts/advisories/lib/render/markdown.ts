@@ -14,6 +14,7 @@ import type {
   ReportChannel,
 } from '../types.ts';
 import {channelName} from '../references.ts';
+import {upgradeAdvice} from '../upgrades.ts';
 
 export function renderMarkdown(advisory: Advisory): string {
   const sections = [
@@ -123,6 +124,8 @@ function versionsAffected(advisory: Advisory): string {
 function affectedPhrase(pkg: AffectedPackage, range: AffectedRange): string {
   const first = range.affectedVersions[0];
   const last = range.affectedVersions.at(-1)!;
+  if (range.lastAffected)
+    return `\`${pkg.name}\` ${first} to ${last} (no fix planned)`;
   if (range.fixed === undefined)
     return `\`${pkg.name}\` ${first} and later (no fix yet)`;
   if (range.introduced === '0') return `\`${pkg.name}\` ${last} and below`;
@@ -148,6 +151,13 @@ function solution(advisory: Advisory): string {
         '  ...\n},\n```',
     ].join('\n\n');
   });
+  const unmaintained = ranges
+    .filter(({range}) => range.lastAffected)
+    .map(
+      ({pkg, range}) =>
+        `For ${range.family} users: ${upgradeAdvice(pkg, range)}`,
+    );
+  blocks.unshift(...unmaintained);
   const update =
     'Then update your project dependencies:\n\n```sh\ncd <app-root>\nnpm update\n```';
   return [...blocks, update].join('\n\n');

@@ -86,6 +86,8 @@ export interface SourceAffected {
   repo?: string;
   introduced: string;
   fixed?: string;
+  /** Instead of `fixed`, for a release line that will never be fixed. */
+  last_affected?: string;
   fix_commits?: string[];
 }
 
@@ -203,6 +205,8 @@ export interface AffectedRange {
   /** `0` means "every version before `fixed`". */
   introduced: string;
   fixed?: string;
+  /** Instead of `fixed`: the line is no longer maintained and won't be fixed. */
+  lastAffected?: string;
   /** Publish time of `fixed` on npm. */
   fixedAt?: string;
   fixCommits: string[];

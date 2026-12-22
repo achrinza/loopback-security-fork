@@ -26,7 +26,15 @@ export function renderGemnasium(advisory: Advisory, pkg: AffectedPackage) {
     description: advisory.description,
     date: dateOnly(advisory.revisions.at(-1)!.date),
     pubdate: dateOnly(advisory.revisions[0].date),
-    affected_range: pkg.ranges.map(semverRange).join('||'),
+    affected_range: pkg.ranges
+      .map(r =>
+        semverRange({
+          introduced: r.introduced,
+          fixed: r.fixed,
+          last_affected: r.lastAffected,
+        }),
+      )
+      .join('||'),
     fixed_versions: fixed,
     affected_versions: pkg.ranges.map(describeRange).join(', '),
     solution: solution(pkg.name, fixed),
@@ -49,7 +57,8 @@ function describeRange(range: AffectedRange): string {
     range.introduced === '0'
       ? 'All versions'
       : `All versions starting from ${range.introduced}`;
-  return range.fixed ? `${from} before ${range.fixed}` : from;
+  if (range.fixed) return `${from} before ${range.fixed}`;
+  return range.lastAffected ? `${from} up to ${range.lastAffected}` : from;
 }
 
 function solution(packageName: string, fixed: string[]): string {

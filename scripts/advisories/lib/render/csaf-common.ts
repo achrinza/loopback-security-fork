@@ -16,6 +16,7 @@ import type {
   Cvss3,
   Reference,
 } from '../types.ts';
+import {upgradeAdvice} from '../upgrades.ts';
 
 export function publisher() {
   return {...config.publisher};
@@ -248,11 +249,18 @@ function upgrades(advisory: Advisory) {
       const productIds = range.affectedVersions.map(v =>
         productId(pkg.name, v),
       );
-      return range.fixed
+      if (range.fixed) {
+        return {
+          category: 'vendor_fix',
+          date: range.fixedAt,
+          details: upgradeAdvice(pkg, range),
+          product_ids: productIds,
+        };
+      }
+      return range.lastAffected
         ? {
-            category: 'vendor_fix',
-            date: range.fixedAt,
-            details: `Upgrade to \`${pkg.name}@${range.fixed}\` or later.`,
+            category: 'no_fix_planned',
+            details: upgradeAdvice(pkg, range),
             product_ids: productIds,
           }
         : {

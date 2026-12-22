@@ -108,6 +108,7 @@ function toRange(range: SourceAffected, cache: VersionCache): AffectedRange {
     repo: range.repo,
     introduced: range.introduced,
     fixed: range.fixed,
+    lastAffected: range.last_affected,
     fixedAt: range.fixed ? cache[range.package]?.[range.fixed] : undefined,
     fixCommits: range.fix_commits ?? [],
     affectedVersions: versionsInRange(range, cache),

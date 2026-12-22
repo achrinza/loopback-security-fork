@@ -11,7 +11,9 @@ revisions:
     summary: Initial release.
   - number: 2
     date: 2026-12-20
-    summary: Published as CSAF and OSV, generated from one source.
+    summary: >-
+      Published as CSAF and OSV, generated from one source. LoopBack 1, which
+      is no longer maintained, is affected too.
 
 aliases:
   - GHSA-724c-6vrf-99rq
@@ -20,7 +22,7 @@ cwe: CWE-89
 cvss: CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N
 
 summary: >-
-  `loopback@2.x` or `loopback@3.x` allows logging into a user account by trying
+  `loopback@1.x`, `loopback@2.x` or `loopback@3.x` allows logging into a user account by trying
   weak passwords without knowing the exact username/email.
 description: |
   The built-in `User` model's `login` method allows search criteria objects to be passed as values for its `email`, `username`, and `realm` parameters.
@@ -48,6 +50,11 @@ credits:
     type: remediation_developer
 
 affected:
+  - package: loopback
+    family: LoopBack 1
+    repo: https://github.com/strongloop/loopback
+    introduced: 1.0.0
+    last_affected: 1.10.0
   - package: loopback
     family: LoopBack 2
     repo: https://github.com/strongloop/loopback

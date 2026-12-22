@@ -227,6 +227,11 @@
             "description": "First fixed version. Leave out when there is no fix yet.",
             "type": "string"
           },
+          "last_affected": {
+            "description": "Last affected version of a release line that will never be fixed, such as a major that is no longer maintained. Use instead of `fixed`; users are told to move to a fixed range of the same package.",
+            "type": "string",
+            "minLength": 1
+          },
           "fix_commits": {
             "description": "Full commit SHAs in `repo` that fix this range.",
             "type": "array",
@@ -235,6 +240,9 @@
               "pattern": "^[0-9a-f]{40}$"
             }
           }
+        },
+        "not": {
+          "required": ["fixed", "last_affected"]
         }
       }
     },

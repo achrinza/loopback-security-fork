@@ -162,6 +162,24 @@ function checkRange(
       error(file, `${path}/fixed`, 'must be later than `introduced`'),
     );
   }
+  if (range.last_affected !== undefined && !isPublished(range.last_affected)) {
+    problems.push(
+      error(
+        file,
+        `${path}/last_affected`,
+        `${range.package}@${range.last_affected} was never published`,
+      ),
+    );
+  }
+  if (
+    range.last_affected !== undefined &&
+    range.introduced !== '0' &&
+    semver.lt(range.last_affected, range.introduced)
+  ) {
+    problems.push(
+      error(file, `${path}/last_affected`, 'must not be before `introduced`'),
+    );
+  }
   if (range.fix_commits?.length && !range.repo) {
     problems.push(
       error(file, `${path}/repo`, 'is required when `fix_commits` is given'),
