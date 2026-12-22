@@ -240,7 +240,12 @@ export function remediations(advisory: Advisory) {
         },
       ]
     : [];
-  return [...upgrades(advisory), ...workaround];
+  // CSAF treats "none available" and a workaround as contradicting each
+  // other (test 6.1.35), so with a workaround an unfixed range only gets that.
+  const upgradeRemediations = upgrades(advisory).filter(
+    r => !(workaround.length && r.category === 'none_available'),
+  );
+  return [...upgradeRemediations, ...workaround];
 }
 
 function upgrades(advisory: Advisory) {

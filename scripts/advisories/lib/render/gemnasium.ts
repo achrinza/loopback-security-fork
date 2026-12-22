@@ -34,6 +34,8 @@ export function renderGemnasium(advisory: Advisory, pkg: AffectedPackage) {
           last_affected: r.lastAffected,
         }),
       )
+      // GitLab's schema has no `*`: every version is `>=0`.
+      .map(range => (range === '*' ? '>=0' : range))
       .join('||'),
     fixed_versions: fixed,
     affected_versions: pkg.ranges.map(describeRange).join(', '),
