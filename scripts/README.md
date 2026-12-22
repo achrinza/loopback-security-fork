@@ -17,6 +17,7 @@ or later strips the types), so there is no build step.
 | `npm run advisories:redate`   | [`advisories/redate.ts`](advisories/redate.ts)                     |
 | `npm run advisories:resolve`  | [`advisories/resolve-versions.ts`](advisories/resolve-versions.ts) |
 | `npm run advisories:generate` | [`advisories/generate.ts`](advisories/generate.ts)                 |
+| `npm run advisories:ghsa`     | [`advisories/ghsa.ts`](advisories/ghsa.ts)                         |
 | `npm run validate`            | [`advisories/validate.ts`](advisories/validate.ts)                 |
 
 Each entry script is short and reads top to bottom: `main()` lists the steps,
@@ -47,6 +48,7 @@ versions ───┘   (source.ts, checks/input.ts, resolve.ts)          │
 | `lib/render/*.ts`          | One renderer per output format; pure functions of an `Advisory`      |
 | `lib/checks/output.ts`     | Official validators for each format, and the drift check             |
 | `lib/checks/cna-review.ts` | The OpenJS CNA tools' review of CVE records                          |
+| `lib/ghsa/*.ts`            | Fetching a GHSA and comparing it with our advisory                   |
 | `lib/summary.ts`           | The pass/fail table printed by `npm run validate`                    |
 | `lib/schemas.ts`           | JSON Schema validation with Ajv                                      |
 | `lib/files.ts`             | File names and formatting                                            |

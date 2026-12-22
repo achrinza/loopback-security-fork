@@ -44,7 +44,8 @@ export function printSummary(rows: Row[]): void {
     '\n✔ pass  ⚠ pass with warnings  ✖ fail  – not checked\n' +
       'Without `cna:` in the YAML, the CVE 5.2 and OpenJS CNA columns check the\n' +
       'record the OpenJS CNA would publish, and the review only warns.\n' +
-      'GHSA is not checked yet.',
+      'GHSA needs the network, so it is checked separately:\n' +
+      '`npm run advisories:ghsa -- --check-only`.',
   );
 }
 

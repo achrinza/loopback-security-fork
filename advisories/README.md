@@ -89,6 +89,24 @@ Two fields accept more than their simplest form:
   aliases with a known page and each credit's `reported_via.url` are added
   automatically.
 
+## Checking GitHub Security Advisories
+
+`npm run advisories:ghsa -- --check-only [<id>...]` compares each GHSA among an
+advisory's aliases with the advisory: CVE, CWEs, CVSS vector, packages, the
+versions each side calls affected, credits with a GitHub account, and whether it
+is published. It prints every difference as "ours" and "GHSA" and leaves the
+choice of which to fix to you; some, like a CWE we chose on purpose, are
+deliberate. Differences fail the run.
+
+Published GHSAs are read from GitHub's public database. A GHSA that isn't
+published is read from the affected repository with `gh`, which needs to be
+signed in as an admin or security manager of that repository; without that the
+command warns that it can't check, and doesn't fail. It needs the network, so
+`npm run validate` and CI don't run it. Signing in with `gh auth login` also
+raises GitHub's rate limit.
+
+Pushing an advisory to GitHub will be added later.
+
 ## Drafting in another repository
 
 Advisories under embargo are drafted in a private repository that has this one

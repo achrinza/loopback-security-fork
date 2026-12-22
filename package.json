@@ -10,6 +10,7 @@
     "advisories:redate": "node scripts/advisories/redate.ts",
     "advisories:resolve": "node scripts/advisories/resolve-versions.ts",
     "advisories:generate": "node scripts/advisories/generate.ts",
+    "advisories:ghsa": "node scripts/advisories/ghsa.ts",
     "validate": "node scripts/advisories/validate.ts",
     "lint": "npm run typecheck && npm run eslint && npm run prettier:check",
     "lint:fix": "npm run eslint -- --fix && npm run prettier:fix",
