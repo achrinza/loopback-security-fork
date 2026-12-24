@@ -7,11 +7,14 @@
 import semver from 'semver';
 import type {Advisory, AffectedPackage} from '../types.ts';
 import type {GhsaFacts} from './lookup.ts';
+import {lineDiff, normalizeText, renderGhsaText} from './text.ts';
 
 export interface Difference {
   field: string;
   ours: string;
   ghsa: string;
+  /** For long text: the lines that differ, shown instead of both sides. */
+  diff?: string;
 }
 
 export function compareWithGhsa(
@@ -42,7 +45,33 @@ export function compareWithGhsa(
       sortedList(ghsa.credits),
     ),
     differ('state', expectedState(advisory), ghsa.state),
+    ...compareText(advisory, ghsa),
   ].filter((d): d is Difference => d !== undefined);
+}
+
+/**
+ * The title and description we'd give the GHSA, from `renderGhsaText()`.
+ * Whitespace GitHub adds or drops doesn't count.
+ */
+function compareText(advisory: Advisory, ghsa: GhsaFacts): Difference[] {
+  const text = renderGhsaText(advisory);
+  const summary = differ(
+    'summary',
+    normalizeText(text.summary),
+    normalizeText(ghsa.summary),
+  );
+  const ours = normalizeText(text.description);
+  const theirs = normalizeText(ghsa.description);
+  const description: Difference | undefined =
+    ours === theirs
+      ? undefined
+      : {
+          field: 'description',
+          ours: `${ours.split('\n').length} lines`,
+          ghsa: `${theirs ? theirs.split('\n').length : 0} lines`,
+          diff: lineDiff(ours, theirs),
+        };
+  return [summary, description].filter((d): d is Difference => Boolean(d));
 }
 
 /**

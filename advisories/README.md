@@ -102,6 +102,13 @@ is published. It prints every difference as "ours" and "GHSA" and leaves the
 choice of which to fix to you; some, like a CWE we chose on purpose, are
 deliberate. Differences fail the run.
 
+It also checks the GHSA's title and description against the ones we'd write: the
+`summary` as the title, and `description`, `fix` and `workaround` under their
+own headings, followed by a link to our advisory's page. GitHub shows the
+packages, versions, CVSS, CWEs and credits itself, so the description leaves
+them out. Whitespace doesn't count, and a description that differs is printed as
+a line diff, `-` for ours and `+` for GitHub's.
+
 Published GHSAs are read from GitHub's public database. A GHSA that isn't
 published is read from the affected repository with `gh`, which needs to be
 signed in as an admin or security manager of that repository; without that the

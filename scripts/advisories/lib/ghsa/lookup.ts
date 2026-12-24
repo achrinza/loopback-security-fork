@@ -8,9 +8,13 @@
 
 import {spawnSync} from 'node:child_process';
 
-/** What we compare. Text such as the summary is always worded differently. */
+/** What we compare. */
 export interface GhsaFacts {
   id: string;
+  /** The title. */
+  summary: string;
+  /** Markdown. */
+  description: string;
   /** Where it was found. */
   source: 'public database' | `repository ${string}`;
   state: 'published' | 'withdrawn' | 'draft' | 'triage' | 'closed';
@@ -143,6 +147,8 @@ const githubHeaders = {
 
 interface ApiCommon {
   ghsa_id: string;
+  summary?: string | null;
+  description?: string | null;
   cve_id?: string | null;
   cvss?: {vector_string?: string | null} | null;
   cvss_severities?: {cvss_v3?: {vector_string?: string | null} | null} | null;
@@ -190,6 +196,8 @@ function fromRepository(
 function commonFacts(data: ApiCommon) {
   return {
     id: data.ghsa_id,
+    summary: data.summary ?? '',
+    description: data.description ?? '',
     cve: data.cve_id ?? undefined,
     cvssVector:
       data.cvss_severities?.cvss_v3?.vector_string ??

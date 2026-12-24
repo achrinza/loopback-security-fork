@@ -5,7 +5,9 @@
 //
 // For every GHSA ID among an advisory's aliases, checks that GitHub's
 // advisory states the same facts as ours: CVE, CWEs, CVSS vector, packages,
-// affected versions, credits and whether it is published. Published GHSAs
+// affected versions, credits and whether it is published. It also checks
+// that its title and description are the ones we'd write from our advisory
+// (lib/ghsa/text.ts), printing a line diff when they aren't. Published GHSAs
 // are read from GitHub's public database; drafts through `gh`, which must be
 // signed in with access to the affected repository.
 //
@@ -70,6 +72,10 @@ async function checkOne(advisory: Advisory, id: string): Promise<Outcome> {
   console.log(`✖ ${where} (${lookup.facts.source}):`);
   for (const d of differences) {
     console.log(`    ${d.field}\n      ours: ${d.ours}\n      GHSA: ${d.ghsa}`);
+    if (d.diff) {
+      console.log('      (- ours, + GHSA)');
+      console.log(d.diff.replace(/^/gm, '      '));
+    }
   }
   return 'differs';
 }
