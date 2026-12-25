@@ -2,21 +2,14 @@
 // SPDX-License-Identifier: MIT
 
 {
-    "json.schemas": [
-        {
-            "fileMatch": [
-                "advisories/*/lbsec-*.csaf.json"
-            ],
-            "url": "https://docs.oasis-open.org/csaf/csaf/v2.0/csaf_json_schema.json"
-        },
-        {
-            "fileMatch": [
-                "advisories/*/lbsec-*.osv.json"
-            ],
-            "url": "./vendors/osv-schema/validation/schema.json"
-        }
-    ],
+    // The advisory YAML also names its schema in a comment on its first
+    // lines, so editors other than VS Code pick it up too.
     "yaml.schemas": {
-        "./vendors/local-gemnasium/schema.json": "advisories/*/lbsec-*.gemnasium.yaml"
+        "./scripts/advisories/advisory.schema.json": "advisories/*/lbsec-*-[0-9].yaml"
+    },
+    "files.readonlyInclude": {
+        "advisories/*/*.json": true,
+        "advisories/*/*.gemnasium.yaml": true,
+        "advisories/*/*.md": true
     }
 }

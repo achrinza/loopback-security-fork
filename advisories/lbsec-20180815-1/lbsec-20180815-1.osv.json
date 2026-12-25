@@ -10,18 +10,6 @@
         {
           "events": [
             {
-              "introduced": ""
-            },
-            {
-              "fixed": "ee24cd08b8ccc32711264831c71b1da628df357b"
-            }
-          ],
-          "repo": "https://github.com/strongloop/loopback-connector-mongodb.git",
-          "type": "GIT"
-        },
-        {
-          "events": [
-            {
               "introduced": "0"
             },
             {
@@ -29,6 +17,18 @@
             }
           ],
           "type": "SEMVER"
+        },
+        {
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "ee24cd08b8ccc32711264831c71b1da628df357b"
+            }
+          ],
+          "repo": "https://github.com/loopbackio/loopback-connector-mongodb.git",
+          "type": "GIT"
         }
       ],
       "versions": [
@@ -104,64 +104,78 @@
   ],
   "credits": [
     {
+      "contact": [
+        "https://github.com/NelsonBrandao"
+      ],
       "name": "Nelson Brandão",
-      "urls": ["https://github.com/NelsonBrandao"]
+      "type": "REPORTER"
+    },
+    {
+      "contact": [
+        "https://github.com/virkt25"
+      ],
+      "name": "Taranveer Virk",
+      "type": "REMEDIATION_DEVELOPER"
     }
   ],
   "database_specific": {
-    "CWE": "CWE-89"
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "severity": "HIGH"
   },
-  "details": "MongoDB Connector for LoopBack fails to properly sanitize a filter passed to query the database by allowing the dangerous `$where` property to be passed to the MongoDB Driver. The Driver allows the special `$where` property in a filter to execute JavaScript (client can pass in a malicious script) on the database Driver. This is an [intended feature of MongoDB](https://docs.mongodb.com/manual/core/server-side-javascript/) unless [disabled (instructions here)](https://docs.mongodb.com/manual/core/server-side-javascript/#disable-server-side-js).\n\nAn example malicious query:\n\n```\nGET /POST filter={\"where\": {\"$where\": \"function(){sleep(5000); return this.title.contains('Hello');}\"}}\n```\n\nThe above makes the database sleep for 5 seconds and then returns all \"Posts\" with the title containing the word `Hello`.\n\nThe connector now sanitizes all queries passed to the MongoDB Driver by default and deletes the `$where` and `mapReduce` properties. If you need to use these properties from within LoopBack programatically, you can disable the sanitization by passing in an `options` object with `disableSanitization` property set to `true`:\n\n```js\nPost.find(\n  { where: { $where: \"function() { /*dangerous function here*/}\" } },\n  { disableSanitization: true },\n  (err, p) => {\n    // code to handle results / error.\n  }\n);\n```",
+  "details": "`loopback-connector-mongodb` version 3.5.0 and below allows NoSQL Injections.\n\nMongoDB Connector for LoopBack fails to properly sanitize a filter passed to query the database by allowing the dangerous `$where` property to be passed to the MongoDB Driver. The Driver allows the special `$where` property in a filter to execute JavaScript (client can pass in a malicious script) on the database Driver. This is an [intended feature of MongoDB](https://docs.mongodb.com/manual/core/server-side-javascript/) unless [disabled (instructions here)](https://docs.mongodb.com/manual/core/server-side-javascript/#disable-server-side-js).\n\nAn example malicious query:\n\n```\nGET /POST filter={\"where\": {\"$where\": \"function(){sleep(5000); return this.title.contains('Hello');}\"}}\n```\n\nThe above makes the database sleep for 5 seconds and then returns all \"Posts\" with the title containing the word `Hello`.\n\n### The fix\n\nThe connector now sanitizes all queries passed to the MongoDB Driver by default and deletes the `$where` and `mapReduce` properties. If you need to use these properties from within LoopBack programatically, you can disable the sanitization by passing in an `options` object with `disableSanitization` property set to `true`:\n\n```js\nPost.find(\n  { where: { $where: \"function() { /*dangerous function here*/}\" } },\n  { disableSanitization: true },\n  (err, p) => {\n    // code to handle results / error.\n  }\n);\n```",
   "id": "LBSEC-20180815-1",
-  "modified": "1970-01-01T00:00:00.000Z",
+  "modified": "2026-12-20T00:00:00.000Z",
+  "published": "2018-08-15T00:00:00.000Z",
   "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://security.loopback.io/en/advisories/csaf/2018/lbsec-20180815-1.json"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://loopback.io/doc/en/sec/Security-advisory-08-15-2018.html"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://security.loopback.io/en/advisories/osv/2018/lbsec-20180815-1.osv.json"
+    },
     {
       "type": "ADVISORY",
       "url": "https://github.com/advisories/GHSA-hxwc-5vw9-2w4w"
     },
     {
       "type": "ADVISORY",
-      "url": "https://security.loopback.io/en/advisories/csaf/lbsa-20180815-1.csaf.json"
-    },
-    {
-      "type": "ADVISORY",
-      "url": "https://security.loopback.io/en/advisories/html/lbsa-20180815-1.html"
-    },
-    {
-      "type": "ADVISORY",
-      "url": "https://security.loopback.io/en/advisories/osv/lbsa-20180815-1.osv.json"
+      "url": "https://github.com/advisories/GHSA-m734-r4g6-34f9"
     },
     {
       "type": "ADVISORY",
       "url": "https://security.snyk.io/vuln/SNYK-JS-LOOPBACKCONNECTORMONGODB-73555"
     },
     {
-      "type": "PACKAGE",
-      "url": "https://loopback.io"
-    },
-    {
-      "type": "PACKAGE",
-      "url": "https://www.npmjs.com/package/loopback-connector-mongodb"
-    },
-    {
       "type": "REPORT",
       "url": "https://github.com/loopbackio/loopback-connector-mongodb/issues/403"
     },
     {
-      "type": "WEB",
+      "type": "FIX",
       "url": "https://github.com/loopbackio/loopback-connector-mongodb/commit/ee24cd08b8ccc32711264831c71b1da628df357b"
     },
     {
-      "type": "WEB",
+      "type": "FIX",
       "url": "https://github.com/loopbackio/loopback-connector-mongodb/pull/452"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://www.npmjs.com/package/loopback-connector-mongodb"
     }
   ],
-  "schema_version": "1.2.0",
+  "schema_version": "1.9.3",
   "severity": [
     {
       "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
       "type": "CVSS_V3"
     }
   ],
-  "summary": "`loopback-connector-mongodb` version 3.5.0 and below allows NoSQL Injections."
+  "summary": "NoSQL injection through $where in loopback-connector-mongodb"
 }

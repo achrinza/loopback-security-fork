@@ -1,0 +1,71 @@
+# SPDX-FileCopyrightText: LoopBack Contributors
+# SPDX-License-Identifier: MIT
+# yaml-language-server: $schema=../../scripts/advisories/advisory.schema.json
+
+id: LBSEC-20180815-1
+title: 'NoSQL injection through $where in loopback-connector-mongodb'
+status: final
+revisions:
+  - number: 1
+    date: 2018-08-15
+    summary: Initial release.
+  - number: 2
+    date: 2026-12-20
+    summary: Published as CSAF and OSV, generated from one source.
+
+aliases:
+  - GHSA-hxwc-5vw9-2w4w
+  - GHSA-m734-r4g6-34f9
+  - GMS-2019-37
+  - GMS-2020-360
+  - SNYK-JS-LOOPBACKCONNECTORMONGODB-73555
+cwe: CWE-89
+cvss: CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N
+
+summary: >-
+  `loopback-connector-mongodb` version 3.5.0 and below allows NoSQL Injections.
+description: |
+  MongoDB Connector for LoopBack fails to properly sanitize a filter passed to query the database by allowing the dangerous `$where` property to be passed to the MongoDB Driver. The Driver allows the special `$where` property in a filter to execute JavaScript (client can pass in a malicious script) on the database Driver. This is an [intended feature of MongoDB](https://docs.mongodb.com/manual/core/server-side-javascript/) unless [disabled (instructions here)](https://docs.mongodb.com/manual/core/server-side-javascript/#disable-server-side-js).
+
+  An example malicious query:
+
+  ```
+  GET /POST filter={"where": {"$where": "function(){sleep(5000); return this.title.contains('Hello');}"}}
+  ```
+
+  The above makes the database sleep for 5 seconds and then returns all "Posts" with the title containing the word `Hello`.
+fix: |
+  The connector now sanitizes all queries passed to the MongoDB Driver by default and deletes the `$where` and `mapReduce` properties. If you need to use these properties from within LoopBack programatically, you can disable the sanitization by passing in an `options` object with `disableSanitization` property set to `true`:
+
+  ```js
+  Post.find(
+    { where: { $where: "function() { /*dangerous function here*/}" } },
+    { disableSanitization: true },
+    (err, p) => {
+      // code to handle results / error.
+    }
+  );
+  ```
+
+credits:
+  - name: Nelson Brandão
+    github: NelsonBrandao
+    type: reporter
+    reported_via:
+      channel: github-issue
+      url: https://github.com/loopbackio/loopback-connector-mongodb/issues/403
+  - name: Taranveer Virk
+    github: virkt25
+    type: remediation_developer
+
+affected:
+  - package: loopback-connector-mongodb
+    family: LoopBack Juggler
+    repo: https://github.com/loopbackio/loopback-connector-mongodb
+    introduced: '0'
+    fixed: 3.6.0
+    fix_commits:
+      - ee24cd08b8ccc32711264831c71b1da628df357b
+
+references:
+  - https://github.com/loopbackio/loopback-connector-mongodb/pull/452

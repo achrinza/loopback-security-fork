@@ -20,9 +20,12 @@ about the LoopBack project. It includes the following:
 To clone this Git repository:
 
 ```
-git clone git@github.com:loopbackio/security.git
-git submodule update --recursive
+git clone --recurse-submodules https://github.com/loopbackio/security.git
+cd security
+npm ci
 ```
+
+Node.js 22.18 or later is required.
 
 ## License
 

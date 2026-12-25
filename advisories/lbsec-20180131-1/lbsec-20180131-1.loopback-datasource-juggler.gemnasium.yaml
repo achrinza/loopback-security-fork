@@ -1,0 +1,42 @@
+# SPDX-FileCopyrightText: LoopBack Contributors
+# SPDX-License-Identifier: MIT
+# Generated from the advisory YAML by `npm run advisories:generate`. Do not edit.
+identifier: "LBSEC-20180131-1"
+identifiers:
+  - "LBSEC-20180131-1"
+package_slug: "npm/loopback-datasource-juggler"
+title: "Record owners can change foreign keys to transfer records in loopback-datasource-juggler"
+description: "In a Many-to-Many relationship, it was possible for an authenticated user to edit the foreign keys of records to transfer ownership.
+
+
+  For example, a Physician has many appointments with many patients.
+
+  Physician 1 can create an appointment with Patient 1 via a POST, as expected.
+
+  Physician 1 can then update the intermediate record and change the foreign key `physicianId` to that of a different physician via a PUT request.
+
+
+  Physician 1 will no longer be able to access the record, but Physician 2 now has an appointment that wasn't created by that physician."
+date: "2026-12-20"
+pubdate: "2018-01-31"
+affected_range: ">=2.0.0 <2.56.0||>=3.0.0 <3.15.0"
+fixed_versions:
+  - "2.56.0"
+  - "3.15.0"
+affected_versions: "All versions starting from 2.0.0 before 2.56.0, All versions starting from 3.0.0 before 3.15.0"
+solution: "Upgrade to `loopback-datasource-juggler@2.56.0` or `loopback-datasource-juggler@3.15.0` or later."
+credit: "Josh West (Super Humane); Zach Metcalf (Super Humane)"
+urls:
+  - "https://security.loopback.io/en/advisories/csaf/2018/lbsec-20180131-1.json"
+  - "https://loopback.io/doc/en/sec/Security-advisory-01-31-2018.html"
+  - "https://security.loopback.io/en/advisories/osv/2018/lbsec-20180131-1.osv.json"
+  - "https://github.com/strongloop/loopback-datasource-juggler/commit/2167e802a9f20f3b8d894b8d96e7609fcfbef124"
+  - "https://github.com/strongloop/loopback-datasource-juggler/commit/cc60ef8202092ae4ed564fc7bd5aac0dd4119e57"
+  - "https://github.com/strongloop/loopback-datasource-juggler/pull/1538"
+  - "https://github.com/strongloop/loopback-datasource-juggler/pull/1540"
+  - "https://www.ibm.com/support/pages/node/304429"
+  - "https://www.npmjs.com/package/loopback-datasource-juggler"
+cvss_v3: "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+cwe_ids:
+  - "CWE-639"
+uuid: "01a3ebe6-ef0b-5216-a1e2-f8520278ca0e"

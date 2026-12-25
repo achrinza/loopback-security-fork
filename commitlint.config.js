@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: LoopBack Contributors
 // SPDX-License-Identifier: MIT
 
-module.exports = {
+export default {
   extends: ['@commitlint/config-conventional'],
   rules: {
     'header-max-length': [2, 'always', 100],

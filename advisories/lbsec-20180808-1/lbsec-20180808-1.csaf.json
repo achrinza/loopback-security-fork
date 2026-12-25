@@ -1,0 +1,2377 @@
+{
+  "document": {
+    "acknowledgments": [
+      {
+        "names": [
+          "@zbarbuto"
+        ],
+        "summary": "Reported via chat",
+        "urls": [
+          "https://github.com/zbarbuto"
+        ]
+      },
+      {
+        "names": [
+          "Taranveer Virk"
+        ],
+        "summary": "Developed the fix",
+        "urls": [
+          "https://github.com/virkt25"
+        ]
+      }
+    ],
+    "aggregate_severity": {
+      "text": "High"
+    },
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Disclosure is not limited.\nSPDX-FileCopyrightText: LoopBack Contributors\nSPDX-License-Identifier: MIT",
+      "tlp": {
+        "label": "WHITE"
+      }
+    },
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "LoopBack",
+      "namespace": "https://loopback.io"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "LBSEC-20180808-1 - CSAF Version",
+        "url": "https://security.loopback.io/en/advisories/csaf/2018/lbsec-20180808-1.json"
+      },
+      {
+        "category": "self",
+        "summary": "LBSEC-20180808-1 - HTML Version",
+        "url": "https://loopback.io/doc/en/sec/Security-advisory-08-08-2018.html"
+      },
+      {
+        "category": "self",
+        "summary": "LBSEC-20180808-1 - OSV Version",
+        "url": "https://security.loopback.io/en/advisories/osv/2018/lbsec-20180808-1.osv.json"
+      },
+      {
+        "category": "external",
+        "summary": "GitHub Security Advisory",
+        "url": "https://github.com/advisories/GHSA-8wgc-jjvv-cv6v"
+      }
+    ],
+    "title": "Anyone can create an access token for any user in loopback",
+    "tracking": {
+      "current_release_date": "2026-12-20T00:00:00.000Z",
+      "generator": {
+        "engine": {
+          "name": "loopbackio/security advisory generator"
+        }
+      },
+      "id": "LBSEC-20180808-1",
+      "initial_release_date": "2018-08-08T00:00:00.000Z",
+      "revision_history": [
+        {
+          "date": "2018-08-08T00:00:00.000Z",
+          "number": "1",
+          "summary": "Initial release."
+        },
+        {
+          "date": "2026-12-20T00:00:00.000Z",
+          "number": "2",
+          "summary": "Published as CSAF and OSV, generated from one source. LoopBack 1, which is no longer maintained, is affected too."
+        }
+      ],
+      "status": "final",
+      "version": "2"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "branches": [
+                  {
+                    "branches": [
+                      {
+                        "category": "product_version",
+                        "name": "1.0.0",
+                        "product": {
+                          "name": "loopback@1.0.0",
+                          "product_id": "loopback@1.0.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.0.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.0.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.1.0",
+                        "product": {
+                          "name": "loopback@1.1.0",
+                          "product_id": "loopback@1.1.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.1.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.1.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.2.0",
+                        "product": {
+                          "name": "loopback@1.2.0",
+                          "product_id": "loopback@1.2.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.2.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.2.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.2.1",
+                        "product": {
+                          "name": "loopback@1.2.1",
+                          "product_id": "loopback@1.2.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.2.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.2.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.3.0",
+                        "product": {
+                          "name": "loopback@1.3.0",
+                          "product_id": "loopback@1.3.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.3.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.3.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.3.1",
+                        "product": {
+                          "name": "loopback@1.3.1",
+                          "product_id": "loopback@1.3.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.3.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.3.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.3.2",
+                        "product": {
+                          "name": "loopback@1.3.2",
+                          "product_id": "loopback@1.3.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.3.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.3.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.3.3",
+                        "product": {
+                          "name": "loopback@1.3.3",
+                          "product_id": "loopback@1.3.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.3.3:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.3.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.3.4",
+                        "product": {
+                          "name": "loopback@1.3.4",
+                          "product_id": "loopback@1.3.4",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.3.4:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.3.4"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.4.0",
+                        "product": {
+                          "name": "loopback@1.4.0",
+                          "product_id": "loopback@1.4.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.4.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.4.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.4.1",
+                        "product": {
+                          "name": "loopback@1.4.1",
+                          "product_id": "loopback@1.4.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.4.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.4.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.4.2",
+                        "product": {
+                          "name": "loopback@1.4.2",
+                          "product_id": "loopback@1.4.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.4.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.4.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.4.3",
+                        "product": {
+                          "name": "loopback@1.4.3",
+                          "product_id": "loopback@1.4.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.4.3:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.4.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.5.0",
+                        "product": {
+                          "name": "loopback@1.5.0",
+                          "product_id": "loopback@1.5.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.5.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.5.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.5.1",
+                        "product": {
+                          "name": "loopback@1.5.1",
+                          "product_id": "loopback@1.5.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.5.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.5.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.5.2",
+                        "product": {
+                          "name": "loopback@1.5.2",
+                          "product_id": "loopback@1.5.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.5.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.5.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.5.3",
+                        "product": {
+                          "name": "loopback@1.5.3",
+                          "product_id": "loopback@1.5.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.5.3:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.5.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.6.0",
+                        "product": {
+                          "name": "loopback@1.6.0",
+                          "product_id": "loopback@1.6.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.6.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.6.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.6.1",
+                        "product": {
+                          "name": "loopback@1.6.1",
+                          "product_id": "loopback@1.6.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.6.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.6.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.6.2",
+                        "product": {
+                          "name": "loopback@1.6.2",
+                          "product_id": "loopback@1.6.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.6.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.6.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.7.0",
+                        "product": {
+                          "name": "loopback@1.7.0",
+                          "product_id": "loopback@1.7.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.7.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.7.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.7.1",
+                        "product": {
+                          "name": "loopback@1.7.1",
+                          "product_id": "loopback@1.7.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.7.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.7.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.7.2",
+                        "product": {
+                          "name": "loopback@1.7.2",
+                          "product_id": "loopback@1.7.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.7.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.7.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.7.3",
+                        "product": {
+                          "name": "loopback@1.7.3",
+                          "product_id": "loopback@1.7.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.7.3:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.7.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.7.4",
+                        "product": {
+                          "name": "loopback@1.7.4",
+                          "product_id": "loopback@1.7.4",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.7.4:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.7.4"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.7.5",
+                        "product": {
+                          "name": "loopback@1.7.5",
+                          "product_id": "loopback@1.7.5",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.7.5:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.7.5"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.7.6",
+                        "product": {
+                          "name": "loopback@1.7.6",
+                          "product_id": "loopback@1.7.6",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.7.6:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.7.6"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.7.7",
+                        "product": {
+                          "name": "loopback@1.7.7",
+                          "product_id": "loopback@1.7.7",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.7.7:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.7.7"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.8.0",
+                        "product": {
+                          "name": "loopback@1.8.0",
+                          "product_id": "loopback@1.8.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.8.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.8.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.8.1",
+                        "product": {
+                          "name": "loopback@1.8.1",
+                          "product_id": "loopback@1.8.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.8.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.8.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.8.2",
+                        "product": {
+                          "name": "loopback@1.8.2",
+                          "product_id": "loopback@1.8.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.8.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.8.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.8.3",
+                        "product": {
+                          "name": "loopback@1.8.3",
+                          "product_id": "loopback@1.8.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.8.3:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.8.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.8.4",
+                        "product": {
+                          "name": "loopback@1.8.4",
+                          "product_id": "loopback@1.8.4",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.8.4:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.8.4"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.8.5",
+                        "product": {
+                          "name": "loopback@1.8.5",
+                          "product_id": "loopback@1.8.5",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.8.5:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.8.5"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.8.6",
+                        "product": {
+                          "name": "loopback@1.8.6",
+                          "product_id": "loopback@1.8.6",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.8.6:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.8.6"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.8.8",
+                        "product": {
+                          "name": "loopback@1.8.8",
+                          "product_id": "loopback@1.8.8",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.8.8:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.8.8"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.9.0",
+                        "product": {
+                          "name": "loopback@1.9.0",
+                          "product_id": "loopback@1.9.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.9.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.9.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.9.1",
+                        "product": {
+                          "name": "loopback@1.9.1",
+                          "product_id": "loopback@1.9.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.9.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.9.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "1.10.0",
+                        "product": {
+                          "name": "loopback@1.10.0",
+                          "product_id": "loopback@1.10.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:1.10.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@1.10.0"
+                          }
+                        }
+                      }
+                    ],
+                    "category": "product_name",
+                    "name": "loopback"
+                  }
+                ],
+                "category": "product_family",
+                "name": "LoopBack 1"
+              },
+              {
+                "branches": [
+                  {
+                    "branches": [
+                      {
+                        "category": "product_version",
+                        "name": "2.0.0",
+                        "product": {
+                          "name": "loopback@2.0.0",
+                          "product_id": "loopback@2.0.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.0.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.0.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.0.1",
+                        "product": {
+                          "name": "loopback@2.0.1",
+                          "product_id": "loopback@2.0.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.0.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.0.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.0.2",
+                        "product": {
+                          "name": "loopback@2.0.2",
+                          "product_id": "loopback@2.0.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.0.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.0.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.1.0",
+                        "product": {
+                          "name": "loopback@2.1.0",
+                          "product_id": "loopback@2.1.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.1.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.1.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.1.1",
+                        "product": {
+                          "name": "loopback@2.1.1",
+                          "product_id": "loopback@2.1.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.1.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.1.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.1.2",
+                        "product": {
+                          "name": "loopback@2.1.2",
+                          "product_id": "loopback@2.1.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.1.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.1.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.1.3",
+                        "product": {
+                          "name": "loopback@2.1.3",
+                          "product_id": "loopback@2.1.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.1.3:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.1.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.1.4",
+                        "product": {
+                          "name": "loopback@2.1.4",
+                          "product_id": "loopback@2.1.4",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.1.4:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.1.4"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.2.0",
+                        "product": {
+                          "name": "loopback@2.2.0",
+                          "product_id": "loopback@2.2.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.2.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.2.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.3.0",
+                        "product": {
+                          "name": "loopback@2.3.0",
+                          "product_id": "loopback@2.3.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.3.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.3.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.3.1",
+                        "product": {
+                          "name": "loopback@2.3.1",
+                          "product_id": "loopback@2.3.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.3.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.3.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.4.0",
+                        "product": {
+                          "name": "loopback@2.4.0",
+                          "product_id": "loopback@2.4.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.4.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.4.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.4.1",
+                        "product": {
+                          "name": "loopback@2.4.1",
+                          "product_id": "loopback@2.4.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.4.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.4.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.5.0",
+                        "product": {
+                          "name": "loopback@2.5.0",
+                          "product_id": "loopback@2.5.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.5.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.5.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.6.0",
+                        "product": {
+                          "name": "loopback@2.6.0",
+                          "product_id": "loopback@2.6.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.6.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.6.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.7.0",
+                        "product": {
+                          "name": "loopback@2.7.0",
+                          "product_id": "loopback@2.7.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.7.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.7.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.8.0",
+                        "product": {
+                          "name": "loopback@2.8.0",
+                          "product_id": "loopback@2.8.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.8.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.8.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.8.1",
+                        "product": {
+                          "name": "loopback@2.8.1",
+                          "product_id": "loopback@2.8.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.8.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.8.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.8.2",
+                        "product": {
+                          "name": "loopback@2.8.2",
+                          "product_id": "loopback@2.8.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.8.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.8.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.8.3",
+                        "product": {
+                          "name": "loopback@2.8.3",
+                          "product_id": "loopback@2.8.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.8.3:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.8.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.8.4",
+                        "product": {
+                          "name": "loopback@2.8.4",
+                          "product_id": "loopback@2.8.4",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.8.4:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.8.4"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.8.5",
+                        "product": {
+                          "name": "loopback@2.8.5",
+                          "product_id": "loopback@2.8.5",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.8.5:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.8.5"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.8.6",
+                        "product": {
+                          "name": "loopback@2.8.6",
+                          "product_id": "loopback@2.8.6",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.8.6:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.8.6"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.8.7",
+                        "product": {
+                          "name": "loopback@2.8.7",
+                          "product_id": "loopback@2.8.7",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.8.7:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.8.7"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.8.8",
+                        "product": {
+                          "name": "loopback@2.8.8",
+                          "product_id": "loopback@2.8.8",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.8.8:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.8.8"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.9.0",
+                        "product": {
+                          "name": "loopback@2.9.0",
+                          "product_id": "loopback@2.9.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.9.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.9.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.10.0",
+                        "product": {
+                          "name": "loopback@2.10.0",
+                          "product_id": "loopback@2.10.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.10.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.10.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.10.1",
+                        "product": {
+                          "name": "loopback@2.10.1",
+                          "product_id": "loopback@2.10.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.10.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.10.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.10.2",
+                        "product": {
+                          "name": "loopback@2.10.2",
+                          "product_id": "loopback@2.10.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.10.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.10.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.11.0",
+                        "product": {
+                          "name": "loopback@2.11.0",
+                          "product_id": "loopback@2.11.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.11.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.11.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.12.0",
+                        "product": {
+                          "name": "loopback@2.12.0",
+                          "product_id": "loopback@2.12.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.12.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.12.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.12.1",
+                        "product": {
+                          "name": "loopback@2.12.1",
+                          "product_id": "loopback@2.12.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.12.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.12.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.13.0",
+                        "product": {
+                          "name": "loopback@2.13.0",
+                          "product_id": "loopback@2.13.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.13.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.13.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.14.0",
+                        "product": {
+                          "name": "loopback@2.14.0",
+                          "product_id": "loopback@2.14.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.14.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.14.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.15.0",
+                        "product": {
+                          "name": "loopback@2.15.0",
+                          "product_id": "loopback@2.15.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.15.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.15.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.16.0",
+                        "product": {
+                          "name": "loopback@2.16.0",
+                          "product_id": "loopback@2.16.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.16.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.16.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.16.1",
+                        "product": {
+                          "name": "loopback@2.16.1",
+                          "product_id": "loopback@2.16.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.16.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.16.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.16.3",
+                        "product": {
+                          "name": "loopback@2.16.3",
+                          "product_id": "loopback@2.16.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.16.3:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.16.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.17.0",
+                        "product": {
+                          "name": "loopback@2.17.0",
+                          "product_id": "loopback@2.17.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.17.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.17.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.17.1",
+                        "product": {
+                          "name": "loopback@2.17.1",
+                          "product_id": "loopback@2.17.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.17.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.17.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.17.2",
+                        "product": {
+                          "name": "loopback@2.17.2",
+                          "product_id": "loopback@2.17.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.17.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.17.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.17.3",
+                        "product": {
+                          "name": "loopback@2.17.3",
+                          "product_id": "loopback@2.17.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.17.3:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.17.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.18.0",
+                        "product": {
+                          "name": "loopback@2.18.0",
+                          "product_id": "loopback@2.18.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.18.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.18.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.19.0",
+                        "product": {
+                          "name": "loopback@2.19.0",
+                          "product_id": "loopback@2.19.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.19.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.19.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.19.1",
+                        "product": {
+                          "name": "loopback@2.19.1",
+                          "product_id": "loopback@2.19.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.19.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.19.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.20.0",
+                        "product": {
+                          "name": "loopback@2.20.0",
+                          "product_id": "loopback@2.20.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.20.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.20.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.21.0",
+                        "product": {
+                          "name": "loopback@2.21.0",
+                          "product_id": "loopback@2.21.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.21.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.21.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.22.0",
+                        "product": {
+                          "name": "loopback@2.22.0",
+                          "product_id": "loopback@2.22.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.22.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.22.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.22.1",
+                        "product": {
+                          "name": "loopback@2.22.1",
+                          "product_id": "loopback@2.22.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.22.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.22.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.22.2",
+                        "product": {
+                          "name": "loopback@2.22.2",
+                          "product_id": "loopback@2.22.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.22.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.22.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.23.0",
+                        "product": {
+                          "name": "loopback@2.23.0",
+                          "product_id": "loopback@2.23.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.23.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.23.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.25.0",
+                        "product": {
+                          "name": "loopback@2.25.0",
+                          "product_id": "loopback@2.25.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.25.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.25.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.26.0",
+                        "product": {
+                          "name": "loopback@2.26.0",
+                          "product_id": "loopback@2.26.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.26.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.26.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.26.1",
+                        "product": {
+                          "name": "loopback@2.26.1",
+                          "product_id": "loopback@2.26.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.26.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.26.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.26.2",
+                        "product": {
+                          "name": "loopback@2.26.2",
+                          "product_id": "loopback@2.26.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.26.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.26.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.27.0",
+                        "product": {
+                          "name": "loopback@2.27.0",
+                          "product_id": "loopback@2.27.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.27.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.27.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.28.0",
+                        "product": {
+                          "name": "loopback@2.28.0",
+                          "product_id": "loopback@2.28.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.28.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.28.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.29.0",
+                        "product": {
+                          "name": "loopback@2.29.0",
+                          "product_id": "loopback@2.29.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.29.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.29.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.29.1",
+                        "product": {
+                          "name": "loopback@2.29.1",
+                          "product_id": "loopback@2.29.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.29.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.29.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.30.0",
+                        "product": {
+                          "name": "loopback@2.30.0",
+                          "product_id": "loopback@2.30.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.30.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.30.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.31.0",
+                        "product": {
+                          "name": "loopback@2.31.0",
+                          "product_id": "loopback@2.31.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.31.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.31.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.32.0",
+                        "product": {
+                          "name": "loopback@2.32.0",
+                          "product_id": "loopback@2.32.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.32.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.32.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.33.0",
+                        "product": {
+                          "name": "loopback@2.33.0",
+                          "product_id": "loopback@2.33.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.33.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.33.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.34.0",
+                        "product": {
+                          "name": "loopback@2.34.0",
+                          "product_id": "loopback@2.34.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.34.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.34.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.34.1",
+                        "product": {
+                          "name": "loopback@2.34.1",
+                          "product_id": "loopback@2.34.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.34.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.34.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.35.0",
+                        "product": {
+                          "name": "loopback@2.35.0",
+                          "product_id": "loopback@2.35.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.35.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.35.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.36.0",
+                        "product": {
+                          "name": "loopback@2.36.0",
+                          "product_id": "loopback@2.36.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.36.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.36.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.36.2",
+                        "product": {
+                          "name": "loopback@2.36.2",
+                          "product_id": "loopback@2.36.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.36.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.36.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.37.0",
+                        "product": {
+                          "name": "loopback@2.37.0",
+                          "product_id": "loopback@2.37.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.37.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.37.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.37.1",
+                        "product": {
+                          "name": "loopback@2.37.1",
+                          "product_id": "loopback@2.37.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.37.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.37.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.38.0",
+                        "product": {
+                          "name": "loopback@2.38.0",
+                          "product_id": "loopback@2.38.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.38.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.38.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.38.1",
+                        "product": {
+                          "name": "loopback@2.38.1",
+                          "product_id": "loopback@2.38.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.38.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.38.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.38.2",
+                        "product": {
+                          "name": "loopback@2.38.2",
+                          "product_id": "loopback@2.38.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.38.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.38.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.38.3",
+                        "product": {
+                          "name": "loopback@2.38.3",
+                          "product_id": "loopback@2.38.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.38.3:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.38.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.39.0",
+                        "product": {
+                          "name": "loopback@2.39.0",
+                          "product_id": "loopback@2.39.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.39.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.39.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.39.1",
+                        "product": {
+                          "name": "loopback@2.39.1",
+                          "product_id": "loopback@2.39.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.39.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.39.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.39.2",
+                        "product": {
+                          "name": "loopback@2.39.2",
+                          "product_id": "loopback@2.39.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.39.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.39.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "2.40.0",
+                        "product": {
+                          "name": "loopback@2.40.0",
+                          "product_id": "loopback@2.40.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:2.40.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@2.40.0"
+                          }
+                        }
+                      }
+                    ],
+                    "category": "product_name",
+                    "name": "loopback"
+                  }
+                ],
+                "category": "product_family",
+                "name": "LoopBack 2"
+              },
+              {
+                "branches": [
+                  {
+                    "branches": [
+                      {
+                        "category": "product_version",
+                        "name": "3.0.0",
+                        "product": {
+                          "name": "loopback@3.0.0",
+                          "product_id": "loopback@3.0.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.0.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.0.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.1.0",
+                        "product": {
+                          "name": "loopback@3.1.0",
+                          "product_id": "loopback@3.1.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.1.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.1.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.1.1",
+                        "product": {
+                          "name": "loopback@3.1.1",
+                          "product_id": "loopback@3.1.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.1.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.1.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.2.0",
+                        "product": {
+                          "name": "loopback@3.2.0",
+                          "product_id": "loopback@3.2.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.2.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.2.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.2.1",
+                        "product": {
+                          "name": "loopback@3.2.1",
+                          "product_id": "loopback@3.2.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.2.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.2.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.3.0",
+                        "product": {
+                          "name": "loopback@3.3.0",
+                          "product_id": "loopback@3.3.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.3.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.3.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.4.0",
+                        "product": {
+                          "name": "loopback@3.4.0",
+                          "product_id": "loopback@3.4.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.4.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.4.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.5.0",
+                        "product": {
+                          "name": "loopback@3.5.0",
+                          "product_id": "loopback@3.5.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.5.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.5.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.6.0",
+                        "product": {
+                          "name": "loopback@3.6.0",
+                          "product_id": "loopback@3.6.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.6.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.6.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.7.0",
+                        "product": {
+                          "name": "loopback@3.7.0",
+                          "product_id": "loopback@3.7.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.7.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.7.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.8.0",
+                        "product": {
+                          "name": "loopback@3.8.0",
+                          "product_id": "loopback@3.8.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.8.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.8.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.9.0",
+                        "product": {
+                          "name": "loopback@3.9.0",
+                          "product_id": "loopback@3.9.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.9.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.9.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.10.0",
+                        "product": {
+                          "name": "loopback@3.10.0",
+                          "product_id": "loopback@3.10.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.10.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.10.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.10.1",
+                        "product": {
+                          "name": "loopback@3.10.1",
+                          "product_id": "loopback@3.10.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.10.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.10.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.11.0",
+                        "product": {
+                          "name": "loopback@3.11.0",
+                          "product_id": "loopback@3.11.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.11.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.11.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.11.1",
+                        "product": {
+                          "name": "loopback@3.11.1",
+                          "product_id": "loopback@3.11.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.11.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.11.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.12.0",
+                        "product": {
+                          "name": "loopback@3.12.0",
+                          "product_id": "loopback@3.12.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.12.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.12.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.13.0",
+                        "product": {
+                          "name": "loopback@3.13.0",
+                          "product_id": "loopback@3.13.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.13.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.13.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.14.0",
+                        "product": {
+                          "name": "loopback@3.14.0",
+                          "product_id": "loopback@3.14.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.14.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.14.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.15.0",
+                        "product": {
+                          "name": "loopback@3.15.0",
+                          "product_id": "loopback@3.15.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.15.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.15.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.16.0",
+                        "product": {
+                          "name": "loopback@3.16.0",
+                          "product_id": "loopback@3.16.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.16.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.16.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.16.1",
+                        "product": {
+                          "name": "loopback@3.16.1",
+                          "product_id": "loopback@3.16.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.16.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.16.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.16.2",
+                        "product": {
+                          "name": "loopback@3.16.2",
+                          "product_id": "loopback@3.16.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.16.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.16.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.17.0",
+                        "product": {
+                          "name": "loopback@3.17.0",
+                          "product_id": "loopback@3.17.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.17.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.17.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.17.1",
+                        "product": {
+                          "name": "loopback@3.17.1",
+                          "product_id": "loopback@3.17.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.17.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.17.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.18.0",
+                        "product": {
+                          "name": "loopback@3.18.0",
+                          "product_id": "loopback@3.18.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.18.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.18.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.18.1",
+                        "product": {
+                          "name": "loopback@3.18.1",
+                          "product_id": "loopback@3.18.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.18.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.18.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.18.2",
+                        "product": {
+                          "name": "loopback@3.18.2",
+                          "product_id": "loopback@3.18.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.18.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.18.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.18.3",
+                        "product": {
+                          "name": "loopback@3.18.3",
+                          "product_id": "loopback@3.18.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.18.3:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.18.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.19.0",
+                        "product": {
+                          "name": "loopback@3.19.0",
+                          "product_id": "loopback@3.19.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.19.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.19.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.19.1",
+                        "product": {
+                          "name": "loopback@3.19.1",
+                          "product_id": "loopback@3.19.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.19.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.19.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.19.2",
+                        "product": {
+                          "name": "loopback@3.19.2",
+                          "product_id": "loopback@3.19.2",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.19.2:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.19.2"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.19.3",
+                        "product": {
+                          "name": "loopback@3.19.3",
+                          "product_id": "loopback@3.19.3",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.19.3:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.19.3"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.20.0",
+                        "product": {
+                          "name": "loopback@3.20.0",
+                          "product_id": "loopback@3.20.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.20.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.20.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.21.0",
+                        "product": {
+                          "name": "loopback@3.21.0",
+                          "product_id": "loopback@3.21.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.21.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.21.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.22.0",
+                        "product": {
+                          "name": "loopback@3.22.0",
+                          "product_id": "loopback@3.22.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.22.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.22.0"
+                          }
+                        }
+                      }
+                    ],
+                    "category": "product_name",
+                    "name": "loopback"
+                  }
+                ],
+                "category": "product_family",
+                "name": "LoopBack 3"
+              }
+            ],
+            "category": "product_family",
+            "name": "LoopBack"
+          }
+        ],
+        "category": "vendor",
+        "name": "LoopBack"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cwe": {
+        "id": "CWE-276",
+        "name": "Incorrect Default Permissions"
+      },
+      "ids": [
+        {
+          "system_name": "LoopBack Security Advisory",
+          "text": "LBSEC-20180808-1"
+        },
+        {
+          "system_name": "GitHub",
+          "text": "GHSA-8wgc-jjvv-cv6v"
+        }
+      ],
+      "notes": [
+        {
+          "audience": "all",
+          "category": "description",
+          "text": "LoopBack provides a built-in `User` management, authentication and authorization solution. As part of it, a User must have an `AccessToken` to authenticate themselves against APIs that require authentication or authorization for data access.\n\nBy default the `AccessToken` model is not exposed over a REST API, but this can be changed in `model-config.json` by setting its `public` property to `true` or removing it (it defaults to `true` when missing). Unless this API is exposed, an application is not vulnerable.\n\nIf the `AccessToken` model is exposed over a REST API, anyone can create an `AccessToken` for any `User` whose `userId` they know, and so get access to that user's data and privileges, for example an admin's.",
+          "title": "Description"
+        },
+        {
+          "audience": "all",
+          "category": "summary",
+          "text": "The AccessToken API, if exposed, allows anyone to create a token for any user.",
+          "title": "Summary"
+        },
+        {
+          "audience": "all",
+          "category": "details",
+          "text": "The default ACL of `AccessToken` now denies `create` to everyone.",
+          "title": "The fix"
+        }
+      ],
+      "product_status": {
+        "first_affected": [
+          "loopback@1.0.0",
+          "loopback@2.0.0",
+          "loopback@3.0.0"
+        ],
+        "fixed": [
+          "loopback@2.40.0",
+          "loopback@3.22.0"
+        ],
+        "known_affected": [
+          "loopback@1.0.0",
+          "loopback@1.1.0",
+          "loopback@1.2.0",
+          "loopback@1.2.1",
+          "loopback@1.3.0",
+          "loopback@1.3.1",
+          "loopback@1.3.2",
+          "loopback@1.3.3",
+          "loopback@1.3.4",
+          "loopback@1.4.0",
+          "loopback@1.4.1",
+          "loopback@1.4.2",
+          "loopback@1.4.3",
+          "loopback@1.5.0",
+          "loopback@1.5.1",
+          "loopback@1.5.2",
+          "loopback@1.5.3",
+          "loopback@1.6.0",
+          "loopback@1.6.1",
+          "loopback@1.6.2",
+          "loopback@1.7.0",
+          "loopback@1.7.1",
+          "loopback@1.7.2",
+          "loopback@1.7.3",
+          "loopback@1.7.4",
+          "loopback@1.7.5",
+          "loopback@1.7.6",
+          "loopback@1.7.7",
+          "loopback@1.8.0",
+          "loopback@1.8.1",
+          "loopback@1.8.2",
+          "loopback@1.8.3",
+          "loopback@1.8.4",
+          "loopback@1.8.5",
+          "loopback@1.8.6",
+          "loopback@1.8.8",
+          "loopback@1.9.0",
+          "loopback@1.9.1",
+          "loopback@1.10.0",
+          "loopback@2.0.0",
+          "loopback@2.0.1",
+          "loopback@2.0.2",
+          "loopback@2.1.0",
+          "loopback@2.1.1",
+          "loopback@2.1.2",
+          "loopback@2.1.3",
+          "loopback@2.1.4",
+          "loopback@2.2.0",
+          "loopback@2.3.0",
+          "loopback@2.3.1",
+          "loopback@2.4.0",
+          "loopback@2.4.1",
+          "loopback@2.5.0",
+          "loopback@2.6.0",
+          "loopback@2.7.0",
+          "loopback@2.8.0",
+          "loopback@2.8.1",
+          "loopback@2.8.2",
+          "loopback@2.8.3",
+          "loopback@2.8.4",
+          "loopback@2.8.5",
+          "loopback@2.8.6",
+          "loopback@2.8.7",
+          "loopback@2.8.8",
+          "loopback@2.9.0",
+          "loopback@2.10.0",
+          "loopback@2.10.1",
+          "loopback@2.10.2",
+          "loopback@2.11.0",
+          "loopback@2.12.0",
+          "loopback@2.12.1",
+          "loopback@2.13.0",
+          "loopback@2.14.0",
+          "loopback@2.15.0",
+          "loopback@2.16.0",
+          "loopback@2.16.1",
+          "loopback@2.16.3",
+          "loopback@2.17.0",
+          "loopback@2.17.1",
+          "loopback@2.17.2",
+          "loopback@2.17.3",
+          "loopback@2.18.0",
+          "loopback@2.19.0",
+          "loopback@2.19.1",
+          "loopback@2.20.0",
+          "loopback@2.21.0",
+          "loopback@2.22.0",
+          "loopback@2.22.1",
+          "loopback@2.22.2",
+          "loopback@2.23.0",
+          "loopback@2.25.0",
+          "loopback@2.26.0",
+          "loopback@2.26.1",
+          "loopback@2.26.2",
+          "loopback@2.27.0",
+          "loopback@2.28.0",
+          "loopback@2.29.0",
+          "loopback@2.29.1",
+          "loopback@2.30.0",
+          "loopback@2.31.0",
+          "loopback@2.32.0",
+          "loopback@2.33.0",
+          "loopback@2.34.0",
+          "loopback@2.34.1",
+          "loopback@2.35.0",
+          "loopback@2.36.0",
+          "loopback@2.36.2",
+          "loopback@2.37.0",
+          "loopback@2.37.1",
+          "loopback@2.38.0",
+          "loopback@2.38.1",
+          "loopback@2.38.2",
+          "loopback@2.38.3",
+          "loopback@2.39.0",
+          "loopback@2.39.1",
+          "loopback@2.39.2",
+          "loopback@3.0.0",
+          "loopback@3.1.0",
+          "loopback@3.1.1",
+          "loopback@3.2.0",
+          "loopback@3.2.1",
+          "loopback@3.3.0",
+          "loopback@3.4.0",
+          "loopback@3.5.0",
+          "loopback@3.6.0",
+          "loopback@3.7.0",
+          "loopback@3.8.0",
+          "loopback@3.9.0",
+          "loopback@3.10.0",
+          "loopback@3.10.1",
+          "loopback@3.11.0",
+          "loopback@3.11.1",
+          "loopback@3.12.0",
+          "loopback@3.13.0",
+          "loopback@3.14.0",
+          "loopback@3.15.0",
+          "loopback@3.16.0",
+          "loopback@3.16.1",
+          "loopback@3.16.2",
+          "loopback@3.17.0",
+          "loopback@3.17.1",
+          "loopback@3.18.0",
+          "loopback@3.18.1",
+          "loopback@3.18.2",
+          "loopback@3.18.3",
+          "loopback@3.19.0",
+          "loopback@3.19.1",
+          "loopback@3.19.2",
+          "loopback@3.19.3",
+          "loopback@3.20.0",
+          "loopback@3.21.0"
+        ],
+        "last_affected": [
+          "loopback@1.10.0",
+          "loopback@2.39.2",
+          "loopback@3.21.0"
+        ],
+        "recommended": [
+          "loopback@2.40.0",
+          "loopback@3.22.0"
+        ]
+      },
+      "references": [
+        {
+          "category": "external",
+          "summary": "GitHub Commit: strongloop/loopback (LoopBack 2)",
+          "url": "https://github.com/strongloop/loopback/commit/c36f9e88a372dbde10a6fe51a9394dde3bba6ab3"
+        },
+        {
+          "category": "external",
+          "summary": "GitHub Commit: strongloop/loopback (LoopBack 3)",
+          "url": "https://github.com/strongloop/loopback/commit/aaa1381964b15f5716f8a7d911a144303e274cc4"
+        },
+        {
+          "category": "external",
+          "summary": "NPM",
+          "url": "https://www.npmjs.com/package/loopback"
+        }
+      ],
+      "remediations": [
+        {
+          "category": "no_fix_planned",
+          "details": "No fix is planned for LoopBack 1, which is no longer maintained. Upgrade to `loopback@2.40.0` or later.",
+          "product_ids": [
+            "loopback@1.0.0",
+            "loopback@1.1.0",
+            "loopback@1.2.0",
+            "loopback@1.2.1",
+            "loopback@1.3.0",
+            "loopback@1.3.1",
+            "loopback@1.3.2",
+            "loopback@1.3.3",
+            "loopback@1.3.4",
+            "loopback@1.4.0",
+            "loopback@1.4.1",
+            "loopback@1.4.2",
+            "loopback@1.4.3",
+            "loopback@1.5.0",
+            "loopback@1.5.1",
+            "loopback@1.5.2",
+            "loopback@1.5.3",
+            "loopback@1.6.0",
+            "loopback@1.6.1",
+            "loopback@1.6.2",
+            "loopback@1.7.0",
+            "loopback@1.7.1",
+            "loopback@1.7.2",
+            "loopback@1.7.3",
+            "loopback@1.7.4",
+            "loopback@1.7.5",
+            "loopback@1.7.6",
+            "loopback@1.7.7",
+            "loopback@1.8.0",
+            "loopback@1.8.1",
+            "loopback@1.8.2",
+            "loopback@1.8.3",
+            "loopback@1.8.4",
+            "loopback@1.8.5",
+            "loopback@1.8.6",
+            "loopback@1.8.8",
+            "loopback@1.9.0",
+            "loopback@1.9.1",
+            "loopback@1.10.0"
+          ]
+        },
+        {
+          "category": "vendor_fix",
+          "date": "2018-08-08T22:18:12.920Z",
+          "details": "Upgrade to `loopback@2.40.0` or later.",
+          "product_ids": [
+            "loopback@2.0.0",
+            "loopback@2.0.1",
+            "loopback@2.0.2",
+            "loopback@2.1.0",
+            "loopback@2.1.1",
+            "loopback@2.1.2",
+            "loopback@2.1.3",
+            "loopback@2.1.4",
+            "loopback@2.2.0",
+            "loopback@2.3.0",
+            "loopback@2.3.1",
+            "loopback@2.4.0",
+            "loopback@2.4.1",
+            "loopback@2.5.0",
+            "loopback@2.6.0",
+            "loopback@2.7.0",
+            "loopback@2.8.0",
+            "loopback@2.8.1",
+            "loopback@2.8.2",
+            "loopback@2.8.3",
+            "loopback@2.8.4",
+            "loopback@2.8.5",
+            "loopback@2.8.6",
+            "loopback@2.8.7",
+            "loopback@2.8.8",
+            "loopback@2.9.0",
+            "loopback@2.10.0",
+            "loopback@2.10.1",
+            "loopback@2.10.2",
+            "loopback@2.11.0",
+            "loopback@2.12.0",
+            "loopback@2.12.1",
+            "loopback@2.13.0",
+            "loopback@2.14.0",
+            "loopback@2.15.0",
+            "loopback@2.16.0",
+            "loopback@2.16.1",
+            "loopback@2.16.3",
+            "loopback@2.17.0",
+            "loopback@2.17.1",
+            "loopback@2.17.2",
+            "loopback@2.17.3",
+            "loopback@2.18.0",
+            "loopback@2.19.0",
+            "loopback@2.19.1",
+            "loopback@2.20.0",
+            "loopback@2.21.0",
+            "loopback@2.22.0",
+            "loopback@2.22.1",
+            "loopback@2.22.2",
+            "loopback@2.23.0",
+            "loopback@2.25.0",
+            "loopback@2.26.0",
+            "loopback@2.26.1",
+            "loopback@2.26.2",
+            "loopback@2.27.0",
+            "loopback@2.28.0",
+            "loopback@2.29.0",
+            "loopback@2.29.1",
+            "loopback@2.30.0",
+            "loopback@2.31.0",
+            "loopback@2.32.0",
+            "loopback@2.33.0",
+            "loopback@2.34.0",
+            "loopback@2.34.1",
+            "loopback@2.35.0",
+            "loopback@2.36.0",
+            "loopback@2.36.2",
+            "loopback@2.37.0",
+            "loopback@2.37.1",
+            "loopback@2.38.0",
+            "loopback@2.38.1",
+            "loopback@2.38.2",
+            "loopback@2.38.3",
+            "loopback@2.39.0",
+            "loopback@2.39.1",
+            "loopback@2.39.2"
+          ]
+        },
+        {
+          "category": "vendor_fix",
+          "date": "2018-08-08T20:27:30.220Z",
+          "details": "Upgrade to `loopback@3.22.0` or later.",
+          "product_ids": [
+            "loopback@3.0.0",
+            "loopback@3.1.0",
+            "loopback@3.1.1",
+            "loopback@3.2.0",
+            "loopback@3.2.1",
+            "loopback@3.3.0",
+            "loopback@3.4.0",
+            "loopback@3.5.0",
+            "loopback@3.6.0",
+            "loopback@3.7.0",
+            "loopback@3.8.0",
+            "loopback@3.9.0",
+            "loopback@3.10.0",
+            "loopback@3.10.1",
+            "loopback@3.11.0",
+            "loopback@3.11.1",
+            "loopback@3.12.0",
+            "loopback@3.13.0",
+            "loopback@3.14.0",
+            "loopback@3.15.0",
+            "loopback@3.16.0",
+            "loopback@3.16.1",
+            "loopback@3.16.2",
+            "loopback@3.17.0",
+            "loopback@3.17.1",
+            "loopback@3.18.0",
+            "loopback@3.18.1",
+            "loopback@3.18.2",
+            "loopback@3.18.3",
+            "loopback@3.19.0",
+            "loopback@3.19.1",
+            "loopback@3.19.2",
+            "loopback@3.19.3",
+            "loopback@3.20.0",
+            "loopback@3.21.0"
+          ]
+        }
+      ]
+    }
+  ]
+}

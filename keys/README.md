@@ -48,13 +48,13 @@ following requirements:
    core maintainer has already established the authenticity of their account.
    This can be: e-mail, Slack, and GitHub Teams
 2. The process, artifacts (e.g. screenshots, e-mail source code), and
-   justification for the pre-established trust of the account are documented
-   and stored in an encrypted medium.
+   justification for the pre-established trust of the account are documented and
+   stored in an encrypted medium.
 
 #### Private Key Exposure
 
-- All potential private key exposure MUST be communicated with the Security
-  Team over e-mail or Slack.
+- All potential private key exposure MUST be communicated with the Security Team
+  over e-mail or Slack.
 - A Revocation Certificate MUST be generated and published to all key sharing
   systems that's well known, and where the key has been publised as soon as
   feasible by the party in possession of the compromised Private Key.
@@ -88,7 +88,7 @@ signing of Git commits.
 - This key MUST only be possessed by the
 - This key MUST be used for signing Git commits
 - This key SHOULD NOT be used except for signing Git commits
-  - For avoidance of doubt, this key SHOULD NOT be used for Git
-    authentication. Consider using a dedicated SSH key instead.
+  - For avoidance of doubt, this key SHOULD NOT be used for Git authentication.
+    Consider using a dedicated SSH key instead.
 - This key SHOULD NOT be used except for signing Git commits for the LoopBack
   Project

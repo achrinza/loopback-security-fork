@@ -1,0 +1,64 @@
+# SPDX-FileCopyrightText: LoopBack Contributors
+# SPDX-License-Identifier: MIT
+# yaml-language-server: $schema=../../scripts/advisories/advisory.schema.json
+
+id: LBSEC-20180808-1
+title: 'Anyone can create an access token for any user in loopback'
+status: final
+revisions:
+  - number: 1
+    date: 2018-08-08
+    summary: Initial release.
+  - number: 2
+    date: 2026-12-20
+    summary: >-
+      Published as CSAF and OSV, generated from one source. LoopBack 1, which
+      is no longer maintained, is affected too.
+
+aliases:
+  - GHSA-8wgc-jjvv-cv6v
+cwe: CWE-276
+# The original page gave a CVSS score of 7.7 but no vector.
+severity: high
+
+summary: >-
+  The AccessToken API, if exposed, allows anyone to create a token for any
+  user.
+description: |
+  LoopBack provides a built-in `User` management, authentication and authorization solution. As part of it, a User must have an `AccessToken` to authenticate themselves against APIs that require authentication or authorization for data access.
+
+  By default the `AccessToken` model is not exposed over a REST API, but this can be changed in `model-config.json` by setting its `public` property to `true` or removing it (it defaults to `true` when missing). Unless this API is exposed, an application is not vulnerable.
+
+  If the `AccessToken` model is exposed over a REST API, anyone can create an `AccessToken` for any `User` whose `userId` they know, and so get access to that user's data and privileges, for example an admin's.
+fix: |
+  The default ACL of `AccessToken` now denies `create` to everyone.
+
+credits:
+  - github: zbarbuto
+    type: reporter
+    reported_via:
+      channel: chat
+  - name: Taranveer Virk
+    github: virkt25
+    type: remediation_developer
+
+affected:
+  - package: loopback
+    family: LoopBack 1
+    repo: https://github.com/strongloop/loopback
+    introduced: 1.0.0
+    last_affected: 1.10.0
+  - package: loopback
+    family: LoopBack 2
+    repo: https://github.com/strongloop/loopback
+    introduced: 2.0.0
+    fixed: 2.40.0
+    fix_commits:
+      - c36f9e88a372dbde10a6fe51a9394dde3bba6ab3
+  - package: loopback
+    family: LoopBack 3
+    repo: https://github.com/strongloop/loopback
+    introduced: 3.0.0
+    fixed: 3.22.0
+    fix_commits:
+      - aaa1381964b15f5716f8a7d911a144303e274cc4

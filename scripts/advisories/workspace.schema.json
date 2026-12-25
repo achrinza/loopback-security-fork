@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "advisories.config.json",
+  "description": "Where a repository keeps its advisories, for repositories that use this tool as a submodule (such as a private drafts repository). Settings that change what gets published live in the tool's config.ts instead.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "advisoriesDir": {
+      "description": "Folder of advisory folders, relative to this file. Default: advisories.",
+      "type": "string",
+      "minLength": 1
+    },
+    "writeOutputs": {
+      "description": "Whether `advisories:generate` writes the published files. Turn off for drafts: they are still rendered and checked, but nothing is written. Default: true.",
+      "type": "boolean"
+    }
+  }
+}

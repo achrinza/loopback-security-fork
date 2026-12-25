@@ -1,0 +1,72 @@
+# SPDX-FileCopyrightText: LoopBack Contributors
+# SPDX-License-Identifier: MIT
+# yaml-language-server: $schema=../../scripts/advisories/advisory.schema.json
+
+id: LBSEC-20180131-1
+title: 'Record owners can change foreign keys to transfer records in loopback-datasource-juggler'
+status: final
+revisions:
+  - number: 1
+    date: 2018-01-31
+    summary: Initial release.
+  - number: 2
+    date: 2026-12-20
+    summary: Published as CSAF and OSV, generated from one source.
+
+cwe: CWE-639
+# The vector IBM published for the same flaw (CVE-2018-1389, in API Connect).
+# The original page gave only the score, 4.3, which this vector matches.
+cvss: CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N
+
+summary: >-
+  An authenticated user can change the foreign keys of records they own and
+  transfer them to someone else.
+description: |
+  In a Many-to-Many relationship, it was possible for an authenticated user to edit the foreign keys of records to transfer ownership.
+
+  For example, a Physician has many appointments with many patients.
+  Physician 1 can create an appointment with Patient 1 via a POST, as expected.
+  Physician 1 can then update the intermediate record and change the foreign key `physicianId` to that of a different physician via a PUT request.
+
+  Physician 1 will no longer be able to access the record, but Physician 2 now has an appointment that wasn't created by that physician.
+fix: |
+  The juggler now rejects updates that change a foreign key the user isn't allowed to change.
+  `loopback-datasource-juggler` is a default dependency of `loopback`, and `loopback` 3.18.1 requires the fixed version.
+
+credits:
+  - name: Josh West
+    affiliation: Super Humane
+    type: finder
+    reported_via:
+      channel: email
+  - name: Zach Metcalf
+    affiliation: Super Humane
+    type: finder
+    reported_via:
+      channel: email
+  - name: Taranveer Virk
+    github: virkt25
+    type: remediation_developer
+
+affected:
+  - package: loopback-datasource-juggler
+    family: LoopBack 2
+    repo: https://github.com/strongloop/loopback-datasource-juggler
+    introduced: 2.0.0
+    fixed: 2.56.0
+    fix_commits:
+      - 2167e802a9f20f3b8d894b8d96e7609fcfbef124
+  - package: loopback-datasource-juggler
+    family: LoopBack 3
+    repo: https://github.com/strongloop/loopback-datasource-juggler
+    introduced: 3.0.0
+    fixed: 3.15.0
+    fix_commits:
+      - cc60ef8202092ae4ed564fc7bd5aac0dd4119e57
+
+references:
+  - https://github.com/strongloop/loopback-datasource-juggler/pull/1538
+  - https://github.com/strongloop/loopback-datasource-juggler/pull/1540
+  - url: https://www.ibm.com/support/pages/node/304429
+    role: article
+    label: IBM API Connect, CVE-2018-1389

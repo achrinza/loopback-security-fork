@@ -1,0 +1,38 @@
+# SPDX-FileCopyrightText: LoopBack Contributors
+# SPDX-License-Identifier: MIT
+# Generated from the advisory YAML by `npm run advisories:generate`. Do not edit.
+identifier: "LBSEC-20170921-1"
+identifiers:
+  - "LBSEC-20170921-1"
+package_slug: "npm/loopback-connector-couchdb2"
+title: "Remote memory exposure through nano in loopback-connector-couchdb2 and loopback-connector-cloudant"
+description: "This is a third-party issue. `nano@6.4.0` and earlier use the `follow` package, which depends on two packages with known vulnerabilities:
+
+
+  - `request@2.55.0`: remote memory exposure.
+
+  - `hawk@2.3.1`: regular expression denial of service.
+
+
+  `loopback-connector-couchdb2` allowed these versions of `nano`.
+
+  `loopback-connector-cloudant` depends on `loopback-connector-couchdb2`, so it could be affected as well."
+date: "2026-12-20"
+pubdate: "2017-09-21"
+affected_range: ">=0.9.0 <1.0.3"
+fixed_versions:
+  - "1.0.3"
+affected_versions: "All versions starting from 0.9.0 before 1.0.3"
+solution: "Upgrade to `loopback-connector-couchdb2@1.0.3` or later."
+credit: "@konrad-2013; Aidan Harbison"
+urls:
+  - "https://security.loopback.io/en/advisories/csaf/2017/lbsec-20170921-1.json"
+  - "https://loopback.io/doc/en/sec/Security-advisory-09-21-2017.html"
+  - "https://security.loopback.io/en/advisories/osv/2017/lbsec-20170921-1.osv.json"
+  - "https://github.com/strongloop/loopback-connector-couchdb2/commit/2ddb027979098747f2f1116b06b9b00a04cae2c1"
+  - "https://github.com/strongloop/loopback-connector-couchdb2/pull/36"
+  - "https://www.npmjs.com/package/loopback-connector-couchdb2"
+  - "https://www.npmjs.com/package/loopback-connector-cloudant"
+cwe_ids:
+  - "CWE-1395"
+uuid: "ec8be391-76f2-5e4a-a7f8-9f44b124e6ec"

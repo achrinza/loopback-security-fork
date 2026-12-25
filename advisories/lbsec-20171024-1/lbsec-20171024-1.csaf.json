@@ -1,0 +1,409 @@
+{
+  "document": {
+    "acknowledgments": [
+      {
+        "names": [
+          "@sebastianfelipe"
+        ],
+        "summary": "Reported via GitHub issue",
+        "urls": [
+          "https://github.com/sebastianfelipe"
+        ]
+      },
+      {
+        "names": [
+          "Miroslav Bajtoš"
+        ],
+        "summary": "Developed the fix",
+        "urls": [
+          "https://github.com/bajtos"
+        ]
+      }
+    ],
+    "aggregate_severity": {
+      "text": "Medium"
+    },
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Disclosure is not limited.\nSPDX-FileCopyrightText: LoopBack Contributors\nSPDX-License-Identifier: MIT",
+      "tlp": {
+        "label": "WHITE"
+      }
+    },
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "LoopBack",
+      "namespace": "https://loopback.io"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "LBSEC-20171024-1 - CSAF Version",
+        "url": "https://security.loopback.io/en/advisories/csaf/2017/lbsec-20171024-1.json"
+      },
+      {
+        "category": "self",
+        "summary": "LBSEC-20171024-1 - HTML Version",
+        "url": "https://loopback.io/doc/en/sec/Security-advisory-10-24-2017.html"
+      },
+      {
+        "category": "self",
+        "summary": "LBSEC-20171024-1 - OSV Version",
+        "url": "https://security.loopback.io/en/advisories/osv/2017/lbsec-20171024-1.osv.json"
+      }
+    ],
+    "title": "Password reset tokens work across User models in loopback",
+    "tracking": {
+      "current_release_date": "2026-12-20T00:00:00.000Z",
+      "generator": {
+        "engine": {
+          "name": "loopbackio/security advisory generator"
+        }
+      },
+      "id": "LBSEC-20171024-1",
+      "initial_release_date": "2017-10-24T00:00:00.000Z",
+      "revision_history": [
+        {
+          "date": "2017-10-24T00:00:00.000Z",
+          "number": "1",
+          "summary": "Initial release."
+        },
+        {
+          "date": "2026-12-20T00:00:00.000Z",
+          "number": "2",
+          "summary": "Published as CSAF and OSV, generated from one source."
+        }
+      ],
+      "status": "final",
+      "version": "2"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "branches": [
+                  {
+                    "branches": [
+                      {
+                        "category": "product_version",
+                        "name": "3.3.0",
+                        "product": {
+                          "name": "loopback@3.3.0",
+                          "product_id": "loopback@3.3.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.3.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.3.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.4.0",
+                        "product": {
+                          "name": "loopback@3.4.0",
+                          "product_id": "loopback@3.4.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.4.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.4.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.5.0",
+                        "product": {
+                          "name": "loopback@3.5.0",
+                          "product_id": "loopback@3.5.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.5.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.5.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.6.0",
+                        "product": {
+                          "name": "loopback@3.6.0",
+                          "product_id": "loopback@3.6.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.6.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.6.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.7.0",
+                        "product": {
+                          "name": "loopback@3.7.0",
+                          "product_id": "loopback@3.7.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.7.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.7.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.8.0",
+                        "product": {
+                          "name": "loopback@3.8.0",
+                          "product_id": "loopback@3.8.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.8.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.8.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.9.0",
+                        "product": {
+                          "name": "loopback@3.9.0",
+                          "product_id": "loopback@3.9.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.9.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.9.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.10.0",
+                        "product": {
+                          "name": "loopback@3.10.0",
+                          "product_id": "loopback@3.10.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.10.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.10.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.10.1",
+                        "product": {
+                          "name": "loopback@3.10.1",
+                          "product_id": "loopback@3.10.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.10.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.10.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.11.0",
+                        "product": {
+                          "name": "loopback@3.11.0",
+                          "product_id": "loopback@3.11.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.11.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.11.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.11.1",
+                        "product": {
+                          "name": "loopback@3.11.1",
+                          "product_id": "loopback@3.11.1",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.11.1:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.11.1"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.12.0",
+                        "product": {
+                          "name": "loopback@3.12.0",
+                          "product_id": "loopback@3.12.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.12.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.12.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.13.0",
+                        "product": {
+                          "name": "loopback@3.13.0",
+                          "product_id": "loopback@3.13.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.13.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.13.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.14.0",
+                        "product": {
+                          "name": "loopback@3.14.0",
+                          "product_id": "loopback@3.14.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.14.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.14.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.15.0",
+                        "product": {
+                          "name": "loopback@3.15.0",
+                          "product_id": "loopback@3.15.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.15.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.15.0"
+                          }
+                        }
+                      },
+                      {
+                        "category": "product_version",
+                        "name": "3.16.0",
+                        "product": {
+                          "name": "loopback@3.16.0",
+                          "product_id": "loopback@3.16.0",
+                          "product_identification_helper": {
+                            "cpe": "cpe:2.3:a:openjsf:loopback:3.16.0:*:*:*:*:node.js:*:*",
+                            "purl": "pkg:npm/loopback@3.16.0"
+                          }
+                        }
+                      }
+                    ],
+                    "category": "product_name",
+                    "name": "loopback"
+                  }
+                ],
+                "category": "product_family",
+                "name": "LoopBack 3"
+              }
+            ],
+            "category": "product_family",
+            "name": "LoopBack"
+          }
+        ],
+        "category": "vendor",
+        "name": "LoopBack"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cwe": {
+        "id": "CWE-640",
+        "name": "Weak Password Recovery Mechanism for Forgotten Password"
+      },
+      "ids": [
+        {
+          "system_name": "LoopBack Security Advisory",
+          "text": "LBSEC-20171024-1"
+        }
+      ],
+      "notes": [
+        {
+          "audience": "all",
+          "category": "description",
+          "text": "When multiple User models were deployed, it was possible for a `resetToken` for `UserA` to be used to reset the password for `UserB`, or vice versa.",
+          "title": "Description"
+        },
+        {
+          "audience": "all",
+          "category": "summary",
+          "text": "With several User models, a password reset token for one user can reset the password of a user of another model.",
+          "title": "Summary"
+        },
+        {
+          "audience": "all",
+          "category": "details",
+          "text": "`POST /reset-password` now checks that the access token belongs to the model whose password is being reset.",
+          "title": "The fix"
+        }
+      ],
+      "product_status": {
+        "first_affected": [
+          "loopback@3.3.0"
+        ],
+        "fixed": [
+          "loopback@3.16.0"
+        ],
+        "known_affected": [
+          "loopback@3.3.0",
+          "loopback@3.4.0",
+          "loopback@3.5.0",
+          "loopback@3.6.0",
+          "loopback@3.7.0",
+          "loopback@3.8.0",
+          "loopback@3.9.0",
+          "loopback@3.10.0",
+          "loopback@3.10.1",
+          "loopback@3.11.0",
+          "loopback@3.11.1",
+          "loopback@3.12.0",
+          "loopback@3.13.0",
+          "loopback@3.14.0",
+          "loopback@3.15.0"
+        ],
+        "last_affected": [
+          "loopback@3.15.0"
+        ],
+        "recommended": [
+          "loopback@3.16.0"
+        ]
+      },
+      "references": [
+        {
+          "category": "external",
+          "summary": "GitHub Issue",
+          "url": "https://github.com/strongloop/loopback/issues/3577"
+        },
+        {
+          "category": "external",
+          "summary": "GitHub Commit: strongloop/loopback",
+          "url": "https://github.com/strongloop/loopback/commit/0a2a45512cce883ef4f0a91b560195c151743e63"
+        },
+        {
+          "category": "external",
+          "summary": "NPM",
+          "url": "https://www.npmjs.com/package/loopback"
+        }
+      ],
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "date": "2017-10-24T18:12:37.368Z",
+          "details": "Upgrade to `loopback@3.16.0` or later.",
+          "product_ids": [
+            "loopback@3.3.0",
+            "loopback@3.4.0",
+            "loopback@3.5.0",
+            "loopback@3.6.0",
+            "loopback@3.7.0",
+            "loopback@3.8.0",
+            "loopback@3.9.0",
+            "loopback@3.10.0",
+            "loopback@3.10.1",
+            "loopback@3.11.0",
+            "loopback@3.11.1",
+            "loopback@3.12.0",
+            "loopback@3.13.0",
+            "loopback@3.14.0",
+            "loopback@3.15.0"
+          ]
+        }
+      ]
+    }
+  ]
+}
