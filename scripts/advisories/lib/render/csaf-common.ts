@@ -123,11 +123,17 @@ function productId(packageName: string, version: string): string {
  *   └ product_family LoopBack
  *       └ product_family <range.family>      e.g. "LoopBack 3"
  *           └ product_name <package>
- *               └ product_version <each affected version, plus the fix>
+ *               └ platform Node.js                  CSAF 2.1 only
+ *                   └ product_version <each affected version, plus the fix>
+ *
+ * CSAF 2.1 checks that the CPE's filled-in parts have matching branches
+ * (recommended test 6.2.42), and our CPEs name `node.js` as the target
+ * software. CSAF 2.0 has no `platform` category, so it goes without.
  */
 export function productTree(
   advisory: Advisory,
   identify: IdentificationHelper,
+  {platform}: {platform?: string} = {},
 ) {
   const families = [
     ...new Set(advisory.packages.flatMap(p => p.ranges.map(r => r.family))),
@@ -142,7 +148,7 @@ export function productTree(
             branch(
               'product_family',
               family,
-              packageBranches(advisory.packages, family, identify),
+              packageBranches(advisory.packages, family, identify, platform),
             ),
           ),
         ),
@@ -155,19 +161,21 @@ function packageBranches(
   packages: AffectedPackage[],
   family: string,
   identify: IdentificationHelper,
+  platform: string | undefined,
 ) {
   return packages
     .map(pkg => ({pkg, ranges: pkg.ranges.filter(r => r.family === family)}))
     .filter(({ranges}) => ranges.length > 0)
-    .map(({pkg, ranges}) =>
-      branch(
+    .map(({pkg, ranges}) => {
+      const versions = ranges
+        .flatMap(range => versionsListed(range))
+        .map(version => productVersion(pkg.name, version, identify));
+      return branch(
         'product_name',
         pkg.name,
-        ranges
-          .flatMap(range => versionsListed(range))
-          .map(version => productVersion(pkg.name, version, identify)),
-      ),
-    );
+        platform ? [branch('platform', platform, versions)] : versions,
+      );
+    });
 }
 
 /** The product tree lists every affected version and the first fixed one. */

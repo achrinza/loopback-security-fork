@@ -32,10 +32,11 @@ export function renderCsaf21(advisory: Advisory) {
       acknowledgments: common.acknowledgments(advisory),
       references: common.documentReferences(advisory),
     },
-    product_tree: common.productTree(advisory, (cpe, purl) => ({
-      cpe,
-      purls: [purl],
-    })),
+    product_tree: common.productTree(
+      advisory,
+      (cpe, purl) => ({cpe, purls: [purl]}),
+      {platform: 'Node.js'},
+    ),
     vulnerabilities: [
       {
         cve: advisory.cve,

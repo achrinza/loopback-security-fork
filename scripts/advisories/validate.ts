@@ -28,6 +28,7 @@ import {
   type OutputFile,
 } from './lib/render/index.ts';
 import {
+  columns,
   printSummary,
   type Column,
   type Results,
@@ -46,12 +47,47 @@ async function main(): Promise<void> {
   for (const slug of await listAdvisories()) rows.push(await validate(slug));
 
   printSummary(rows);
+  printTally(rows);
   const problems = rows.flatMap(row => Object.values(row.results).flat());
   const errors = problems.filter(p => p.level === 'error').length;
   console.log(
     `\n${rows.length} advisories, ${errors} errors, ${problems.length - errors} warnings.`,
   );
   if (errors) process.exitCode = 1;
+}
+
+/**
+ * Errors and warnings per checker, and the tests that warn most, so that one
+ * noisy test doesn't hide the rest:
+ *   CSAF 2.1     0 errors  1002 warnings  recommendedTest_6_2_39_1 ×994, …
+ */
+function printTally(rows: Row[]): void {
+  const lines = columns.flatMap(column => {
+    const problems = rows.flatMap(row => row.results[column] ?? []);
+    if (!problems.length) return [];
+    const errors = problems.filter(p => p.level === 'error').length;
+    const tests = new Map<string, number>();
+    for (const p of problems) {
+      const test = /\((\w+Test_[\d_]+)\)$/.exec(p.message)?.[1];
+      if (test) tests.set(test, (tests.get(test) ?? 0) + 1);
+    }
+    const top = [...tests]
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 3)
+      .map(([test, n]) => `${test} ×${n}`);
+    if (tests.size > 3) top.push('…');
+    return [
+      [
+        column.padEnd(11),
+        `${errors} errors`.padStart(10),
+        `${problems.length - errors} warnings`.padStart(15),
+        top.join(', '),
+      ]
+        .join('  ')
+        .trimEnd(),
+    ];
+  });
+  if (lines.length) console.log(`\nBy checker:\n${lines.join('\n')}`);
 }
 
 async function validate(slug: string): Promise<Row> {

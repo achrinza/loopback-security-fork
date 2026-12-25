@@ -55,6 +55,9 @@ and generate again. It ends with a table of which checks passed:
 lbsec-20180131-1  ✔       ✔         ⚠         ✔    ✔          ✔        ✔           –     ✔
 ```
 
+Under the table, a line per checker gives its errors and warnings and the tests
+that warn most, such as `recommendedTest_6_2_42 ×616`.
+
 When changing a published advisory, add a revision to `revisions` instead of
 editing the existing ones.
 
