@@ -5,7 +5,7 @@ identifier: "LBSEC-20180131-1"
 identifiers:
   - "LBSEC-20180131-1"
 package_slug: "npm/loopback-datasource-juggler"
-title: "LoopBack Security Advisory 01-31-2018"
+title: "Record owners can change foreign keys to transfer records in loopback-datasource-juggler"
 description: "In a Many-to-Many relationship, it was possible for an authenticated user to edit the foreign keys of records to transfer ownership.
 
 

@@ -3,7 +3,7 @@
 # yaml-language-server: $schema=../../scripts/advisories/advisory.schema.json
 
 id: LBSEC-20190617-1
-title: LoopBack Security Advisory 06-17-2019
+title: 'Weak password guessing without the exact username or email in loopback'
 status: final
 revisions:
   - number: 1

@@ -40,17 +40,17 @@
     "references": [
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 06-17-2019 - CSAF Version",
+        "summary": "LBSEC-20190617-1 - CSAF Version",
         "url": "https://security.loopback.io/en/advisories/csaf/2019/lbsec-20190617-1.json"
       },
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 06-17-2019 - HTML Version",
+        "summary": "LBSEC-20190617-1 - HTML Version",
         "url": "https://loopback.io/doc/en/sec/Security-advisory-06-17-2019.html"
       },
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 06-17-2019 - OSV Version",
+        "summary": "LBSEC-20190617-1 - OSV Version",
         "url": "https://security.loopback.io/en/advisories/osv/2019/lbsec-20190617-1.osv.json"
       },
       {
@@ -59,7 +59,7 @@
         "url": "https://github.com/advisories/GHSA-724c-6vrf-99rq"
       }
     ],
-    "title": "LoopBack Security Advisory 06-17-2019",
+    "title": "Weak password guessing without the exact username or email in loopback",
     "tracking": {
       "current_release_date": "2026-12-20T00:00:00.000Z",
       "generator": {

@@ -5,7 +5,7 @@ identifier: "LBSEC-20170921-1"
 identifiers:
   - "LBSEC-20170921-1"
 package_slug: "npm/loopback-connector-cloudant"
-title: "LoopBack Security Advisory 09-21-2017"
+title: "Remote memory exposure through nano in loopback-connector-couchdb2 and loopback-connector-cloudant"
 description: "This is a third-party issue. `nano@6.4.0` and earlier use the `follow` package, which depends on two packages with known vulnerabilities:
 
 

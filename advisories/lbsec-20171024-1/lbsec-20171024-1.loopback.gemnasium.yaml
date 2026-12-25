@@ -5,7 +5,7 @@ identifier: "LBSEC-20171024-1"
 identifiers:
   - "LBSEC-20171024-1"
 package_slug: "npm/loopback"
-title: "LoopBack Security Advisory 10-24-2017"
+title: "Password reset tokens work across User models in loopback"
 description: "When multiple User models were deployed, it was possible for a `resetToken` for `UserA` to be used to reset the password for `UserB`, or vice versa."
 date: "2026-12-20"
 pubdate: "2017-10-24"

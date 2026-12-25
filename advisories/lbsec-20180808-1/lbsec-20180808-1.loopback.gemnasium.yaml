@@ -6,7 +6,7 @@ identifiers:
   - "GHSA-8wgc-jjvv-cv6v"
   - "LBSEC-20180808-1"
 package_slug: "npm/loopback"
-title: "LoopBack Security Advisory 08-08-2018"
+title: "Anyone can create an access token for any user in loopback"
 description: "LoopBack provides a built-in `User` management, authentication and authorization solution. As part of it, a User must have an `AccessToken` to authenticate themselves against APIs that require authentication or authorization for data access.
 
 

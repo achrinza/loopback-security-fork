@@ -73,7 +73,7 @@
     ],
     "severity": "MEDIUM"
   },
-  "details": "When multiple User models were deployed, it was possible for a `resetToken` for `UserA` to be used to reset the password for `UserB`, or vice versa.\n\n### The fix\n\n`POST /reset-password` now checks that the access token belongs to the model whose password is being reset.",
+  "details": "With several User models, a password reset token for one user can reset the password of a user of another model.\n\nWhen multiple User models were deployed, it was possible for a `resetToken` for `UserA` to be used to reset the password for `UserB`, or vice versa.\n\n### The fix\n\n`POST /reset-password` now checks that the access token belongs to the model whose password is being reset.",
   "id": "LBSEC-20171024-1",
   "modified": "2026-12-20T00:00:00.000Z",
   "published": "2017-10-24T00:00:00.000Z",
@@ -104,5 +104,5 @@
     }
   ],
   "schema_version": "1.9.3",
-  "summary": "With several User models, a password reset token for one user can reset the password of a user of another model."
+  "summary": "Password reset tokens work across User models in loopback"
 }

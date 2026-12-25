@@ -3,7 +3,7 @@
 # yaml-language-server: $schema=../../scripts/advisories/advisory.schema.json
 
 id: LBSEC-20171024-1
-title: LoopBack Security Advisory 10-24-2017
+title: 'Password reset tokens work across User models in loopback'
 status: final
 revisions:
   - number: 1

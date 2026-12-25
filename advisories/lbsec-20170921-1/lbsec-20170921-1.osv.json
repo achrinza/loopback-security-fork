@@ -91,7 +91,7 @@
     ],
     "severity": "MEDIUM"
   },
-  "details": "This is a third-party issue. `nano@6.4.0` and earlier use the `follow` package, which depends on two packages with known vulnerabilities:\n\n- `request@2.55.0`: remote memory exposure.\n- `hawk@2.3.1`: regular expression denial of service.\n\n`loopback-connector-couchdb2` allowed these versions of `nano`.\n`loopback-connector-cloudant` depends on `loopback-connector-couchdb2`, so it could be affected as well.\n\n### The fix\n\n`loopback-connector-couchdb2` 1.0.3 requires `nano@^6.4.2`, which no longer uses the vulnerable packages.\n`loopback-connector-cloudant` 2.0.5 requires a fixed `loopback-connector-couchdb2`.\n\n### Workaround\n\nMake sure your lockfile resolves `nano` to 6.4.2 or later.",
+  "details": "`loopback-connector-couchdb2` depends on a version of `nano` that exposes remote memory.\n\nThis is a third-party issue. `nano@6.4.0` and earlier use the `follow` package, which depends on two packages with known vulnerabilities:\n\n- `request@2.55.0`: remote memory exposure.\n- `hawk@2.3.1`: regular expression denial of service.\n\n`loopback-connector-couchdb2` allowed these versions of `nano`.\n`loopback-connector-cloudant` depends on `loopback-connector-couchdb2`, so it could be affected as well.\n\n### The fix\n\n`loopback-connector-couchdb2` 1.0.3 requires `nano@^6.4.2`, which no longer uses the vulnerable packages.\n`loopback-connector-cloudant` 2.0.5 requires a fixed `loopback-connector-couchdb2`.\n\n### Workaround\n\nMake sure your lockfile resolves `nano` to 6.4.2 or later.",
   "id": "LBSEC-20170921-1",
   "modified": "2026-12-20T00:00:00.000Z",
   "published": "2017-09-21T00:00:00.000Z",
@@ -126,5 +126,5 @@
     }
   ],
   "schema_version": "1.9.3",
-  "summary": "`loopback-connector-couchdb2` depends on a version of `nano` that exposes remote memory."
+  "summary": "Remote memory exposure through nano in loopback-connector-couchdb2 and loopback-connector-cloudant"
 }

@@ -6,7 +6,7 @@ identifiers:
   - "CVE-2020-4988"
   - "LBSEC-20201130-1"
 package_slug: "npm/@loopback/rest"
-title: "LoopBack Security Advisory 11-30-2020"
+title: "Prototype pollution through constructor in request bodies in @loopback/rest"
 description: "It's a similar issue as https://snyk.io/vuln/SNYK-JS-LODASH-73638, where the following description is quoted from.
 
 

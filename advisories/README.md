@@ -71,6 +71,13 @@ Only facts a person decides. Everything else is derived:
 | Reference types and summaries                                        | The reference's URL, unless `role` is set               |
 | Upgrade instructions ("Solution", CSAF `vendor_fix`, Gemnasium text) | `affected[].fixed`                                      |
 
+`title` is a short, plain-text title that names the problem and the package,
+such as "SQL injection through the contains filter in
+loopback-connector-postgresql". It is the title of the CSAF, Gemnasium, CVE and
+GHSA records and OSV's `summary`. `summary` is one sentence on what an attacker
+can do; it opens the loopback.io page, the OSV details and the GHSA description.
+The page's own title comes from the ID's date.
+
 Affected versions follow node-semver's range rules: a prerelease such as
 `4.0.0-alpha.3` only counts as affected when a range bound is itself a
 prerelease of the same version. The OSV range is split around any such stream,
@@ -103,11 +110,11 @@ choice of which to fix to you; some, like a CWE we chose on purpose, are
 deliberate. Differences fail the run.
 
 It also checks the GHSA's title and description against the ones we'd write: the
-`summary` as the title, and `description`, `fix` and `workaround` under their
-own headings, followed by a link to our advisory's page. GitHub shows the
-packages, versions, CVSS, CWEs and credits itself, so the description leaves
-them out. Whitespace doesn't count, and a description that differs is printed as
-a line diff, `-` for ours and `+` for GitHub's.
+`title` as the title, and `summary` followed by `description`, `fix` and
+`workaround` under their own headings, followed by a link to our advisory's
+page. GitHub shows the packages, versions, CVSS, CWEs and credits itself, so the
+description leaves them out. Whitespace doesn't count, and a description that
+differs is printed as a line diff, `-` for ours and `+` for GitHub's.
 
 Published GHSAs are read from GitHub's public database. A GHSA that isn't
 published is read from the affected repository with `gh`, which needs to be

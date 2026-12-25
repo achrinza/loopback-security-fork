@@ -85,7 +85,7 @@ function isDocumentLevel(ref: Reference): boolean {
 }
 
 function selfReferences(advisory: Advisory) {
-  const {title} = advisory;
+  const title = advisory.id;
   return [
     {
       category: 'self',

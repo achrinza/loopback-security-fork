@@ -44,21 +44,21 @@
     "references": [
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 09-21-2017 - CSAF Version",
+        "summary": "LBSEC-20170921-1 - CSAF Version",
         "url": "https://security.loopback.io/en/advisories/csaf/2017/lbsec-20170921-1.json"
       },
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 09-21-2017 - HTML Version",
+        "summary": "LBSEC-20170921-1 - HTML Version",
         "url": "https://loopback.io/doc/en/sec/Security-advisory-09-21-2017.html"
       },
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 09-21-2017 - OSV Version",
+        "summary": "LBSEC-20170921-1 - OSV Version",
         "url": "https://security.loopback.io/en/advisories/osv/2017/lbsec-20170921-1.osv.json"
       }
     ],
-    "title": "LoopBack Security Advisory 09-21-2017",
+    "title": "Remote memory exposure through nano in loopback-connector-couchdb2 and loopback-connector-cloudant",
     "tracking": {
       "current_release_date": "2026-12-20T00:00:00.000Z",
       "generator": {

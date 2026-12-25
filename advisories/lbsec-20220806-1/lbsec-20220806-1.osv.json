@@ -126,7 +126,7 @@
     ],
     "severity": "CRITICAL"
   },
-  "details": "When the extended filter property `contains` is permitted to be interpreted by the PostgreSQL connector, it is possible to inject arbitrary SQL, which may affect the confidentiality and integrity of data stored in the connected database.\n\nThis affects users who do any of the following:\n\n- Connect to the database via a DataSource with the `allowExtendedProperties: true` setting.\n- Use the connector's CRUD methods directly.\n- Use the connector's other methods to interpret the LoopBack filter.\n\n### The fix\n\nProper input sanitisation of the `contains` filter was added.\n\n### Workaround\n\nUsers who are unable to upgrade should do the following, if applicable:\n\n- Remove the `allowExtendedProperties: true` DataSource setting, or set `allowExtendedProperties: false`.\n- When calling the connector functions directly, sanitise user input for the `contains` LoopBack filter beforehand.",
+  "details": "Improper input validation on the `contains` LoopBack filter may allow arbitrary SQL injection.\n\nWhen the extended filter property `contains` is permitted to be interpreted by the PostgreSQL connector, it is possible to inject arbitrary SQL, which may affect the confidentiality and integrity of data stored in the connected database.\n\nThis affects users who do any of the following:\n\n- Connect to the database via a DataSource with the `allowExtendedProperties: true` setting.\n- Use the connector's CRUD methods directly.\n- Use the connector's other methods to interpret the LoopBack filter.\n\n### The fix\n\nProper input sanitisation of the `contains` filter was added.\n\n### Workaround\n\nUsers who are unable to upgrade should do the following, if applicable:\n\n- Remove the `allowExtendedProperties: true` DataSource setting, or set `allowExtendedProperties: false`.\n- When calling the connector functions directly, sanitise user input for the `contains` LoopBack filter beforehand.",
   "id": "LBSEC-20220806-1",
   "modified": "2026-12-20T00:00:00.000Z",
   "published": "2022-08-06T00:00:00.000Z",
@@ -175,5 +175,5 @@
       "type": "CVSS_V3"
     }
   ],
-  "summary": "Improper input validation on the `contains` LoopBack filter may allow arbitrary SQL injection."
+  "summary": "SQL injection through the contains filter in loopback-connector-postgresql"
 }

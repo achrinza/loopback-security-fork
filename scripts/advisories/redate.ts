@@ -5,19 +5,13 @@
 //
 // Moves a draft advisory to the first free ID on a new date (today by
 // default), usually its actual publication date: renames its folder and
-// files, and updates `id`, `title` and the date of its first revision.
+// files, and updates `id` and the date of its first revision.
 
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import YAML from 'yaml';
 import {advisoryFiles, exists, relative, writeText} from './lib/files.ts';
-import {
-  dateArgument,
-  formatId,
-  nextFreeId,
-  slugOf,
-  titleOf,
-} from './lib/ids.ts';
+import {dateArgument, formatId, nextFreeId, slugOf} from './lib/ids.ts';
 
 async function main(args: string[]): Promise<void> {
   const [oldSlug] = args.filter(a => !a.startsWith('--'));
@@ -41,7 +35,6 @@ async function main(args: string[]): Promise<void> {
 
   const id = nextFreeId(date);
   doc.set('id', formatId(id));
-  doc.set('title', titleOf(id));
   doc.setIn(['revisions', 0, 'date'], date);
   await writeText(oldFiles.source, doc.toString({lineWidth: 0}));
 

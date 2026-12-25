@@ -38,7 +38,7 @@ export function renderCve(advisory: Advisory, cna: Cna) {
 function cnaContainer(advisory: Advisory, cna: Cna) {
   return {
     providerMetadata: {orgId: config.cnas[cna].orgId},
-    title: advisory.summary.slice(0, 256),
+    title: advisory.title.slice(0, 256),
     datePublic: advisory.revisions[0].date,
     descriptions: [description(advisory.description)],
     affected: advisory.packages.map(affected),

@@ -83,7 +83,7 @@
     ],
     "severity": "HIGH"
   },
-  "details": "A security leak exposed `loopback-component-storage` to a directory traversal attack.\nAn attacker could use a request to retrieve the content of the `server.js` file of a LoopBack application and crash the server.\n\n### The fix\n\nFile paths are now joined and expanded safely, so they can't leave the storage root.",
+  "details": "`loopback-component-storage` is open to a directory traversal attack.\n\nA security leak exposed `loopback-component-storage` to a directory traversal attack.\nAn attacker could use a request to retrieve the content of the `server.js` file of a LoopBack application and crash the server.\n\n### The fix\n\nFile paths are now joined and expanded safely, so they can't leave the storage root.",
   "id": "LBSEC-20170310-1",
   "modified": "2026-12-20T00:00:00.000Z",
   "published": "2017-03-10T00:00:00.000Z",
@@ -122,5 +122,5 @@
     }
   ],
   "schema_version": "1.9.3",
-  "summary": "`loopback-component-storage` is open to a directory traversal attack."
+  "summary": "Directory traversal in loopback-component-storage"
 }

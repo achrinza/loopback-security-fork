@@ -37,21 +37,21 @@
     "references": [
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 03-10-2017 - CSAF Version",
+        "summary": "LBSEC-20170310-1 - CSAF Version",
         "url": "https://security.loopback.io/en/advisories/csaf/2017/lbsec-20170310-1.json"
       },
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 03-10-2017 - HTML Version",
+        "summary": "LBSEC-20170310-1 - HTML Version",
         "url": "https://loopback.io/doc/en/sec/Security-advisory-03-10-2017.html"
       },
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 03-10-2017 - OSV Version",
+        "summary": "LBSEC-20170310-1 - OSV Version",
         "url": "https://security.loopback.io/en/advisories/osv/2017/lbsec-20170310-1.osv.json"
       }
     ],
-    "title": "LoopBack Security Advisory 03-10-2017",
+    "title": "Directory traversal in loopback-component-storage",
     "tracking": {
       "current_release_date": "2026-12-20T00:00:00.000Z",
       "generator": {

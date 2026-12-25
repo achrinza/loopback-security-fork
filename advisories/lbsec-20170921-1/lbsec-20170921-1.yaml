@@ -3,7 +3,7 @@
 # yaml-language-server: $schema=../../scripts/advisories/advisory.schema.json
 
 id: LBSEC-20170921-1
-title: LoopBack Security Advisory 09-21-2017
+title: 'Remote memory exposure through nano in loopback-connector-couchdb2 and loopback-connector-cloudant'
 status: final
 revisions:
   - number: 1

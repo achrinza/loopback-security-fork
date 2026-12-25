@@ -11,13 +11,7 @@ import {execFileSync} from 'node:child_process';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {advisoryFiles, relative, writeText} from './lib/files.ts';
-import {
-  dateArgument,
-  formatId,
-  nextFreeId,
-  slugOf,
-  titleOf,
-} from './lib/ids.ts';
+import {dateArgument, formatId, nextFreeId, slugOf} from './lib/ids.ts';
 import type {AdvisoryId} from './lib/ids.ts';
 import {toolRoot} from './lib/tool-root.ts';
 import {workspace} from './lib/workspace.ts';
@@ -77,7 +71,7 @@ function draftYaml(id: AdvisoryId, dir: string): string {
 # yaml-language-server: $schema=${schema}
 
 id: ${formatId(id)}
-title: ${titleOf(id)}
+title: 'TODO: short title, e.g. SQL injection through the contains filter in loopback-connector-postgresql'
 status: draft
 revisions:
   - number: 1

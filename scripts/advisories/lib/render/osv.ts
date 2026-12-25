@@ -22,7 +22,7 @@ export function renderOsv(advisory: Advisory) {
     published: advisory.revisions[0].date,
     modified: advisory.revisions.at(-1)!.date,
     aliases: aliases(advisory),
-    summary: advisory.summary,
+    summary: advisory.title,
     details: details(advisory),
     severity: advisory.cvss
       ? [{type: 'CVSS_V3', score: advisory.cvss.vector}]
@@ -34,9 +34,13 @@ export function renderOsv(advisory: Advisory) {
   };
 }
 
-/** OSV has one free-text field, so the fix and workaround join the description. */
+/**
+ * OSV has one free-text field, so our one-sentence summary, the fix and the
+ * workaround join the description. OSV's `summary` is the short title.
+ */
 function details(advisory: Advisory): string {
   const sections = [
+    advisory.summary,
     advisory.description,
     advisory.fix && `### The fix\n\n${advisory.fix}`,
     advisory.workaround && `### Workaround\n\n${advisory.workaround}`,

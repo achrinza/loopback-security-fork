@@ -23,13 +23,6 @@ export function slugOf(id: AdvisoryId): string {
   return formatId(id).toLowerCase();
 }
 
-/** Same pattern as the page names on loopback.io; see `config.pagePath`. */
-export function titleOf({date, sequence}: AdvisoryId): string {
-  const [year, month, day] = date.split('-');
-  const suffix = sequence === 1 ? '' : `-${sequence}`;
-  return `LoopBack Security Advisory ${month}-${day}-${year}${suffix}`;
-}
-
 /**
  * The first free ID on a date. Both the advisories being worked on and the
  * published ones in this tool's own `advisories/` folder count as taken.

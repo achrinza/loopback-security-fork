@@ -5,7 +5,7 @@ identifier: "LBSEC-20170310-1"
 identifiers:
   - "LBSEC-20170310-1"
 package_slug: "npm/loopback-component-storage"
-title: "LoopBack Security Advisory 03-10-2017"
+title: "Directory traversal in loopback-component-storage"
 description: "A security leak exposed `loopback-component-storage` to a directory traversal attack.
 
   An attacker could use a request to retrieve the content of the `server.js` file of a LoopBack application and crash the server."

@@ -40,21 +40,21 @@
     "references": [
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 10-24-2017 - CSAF Version",
+        "summary": "LBSEC-20171024-1 - CSAF Version",
         "url": "https://security.loopback.io/en/advisories/csaf/2017/lbsec-20171024-1.json"
       },
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 10-24-2017 - HTML Version",
+        "summary": "LBSEC-20171024-1 - HTML Version",
         "url": "https://loopback.io/doc/en/sec/Security-advisory-10-24-2017.html"
       },
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 10-24-2017 - OSV Version",
+        "summary": "LBSEC-20171024-1 - OSV Version",
         "url": "https://security.loopback.io/en/advisories/osv/2017/lbsec-20171024-1.osv.json"
       }
     ],
-    "title": "LoopBack Security Advisory 10-24-2017",
+    "title": "Password reset tokens work across User models in loopback",
     "tracking": {
       "current_release_date": "2026-12-20T00:00:00.000Z",
       "generator": {

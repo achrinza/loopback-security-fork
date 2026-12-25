@@ -3,7 +3,7 @@
 # yaml-language-server: $schema=../../scripts/advisories/advisory.schema.json
 
 id: LBSEC-20201130-1
-title: LoopBack Security Advisory 11-30-2020
+title: 'Prototype pollution through constructor in request bodies in @loopback/rest'
 status: final
 revisions:
   - number: 1

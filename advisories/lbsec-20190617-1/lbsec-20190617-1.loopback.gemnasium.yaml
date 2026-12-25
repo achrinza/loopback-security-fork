@@ -7,7 +7,7 @@ identifiers:
   - "GMS-2020-358"
   - "LBSEC-20190617-1"
 package_slug: "npm/loopback"
-title: "LoopBack Security Advisory 06-17-2019"
+title: "Weak password guessing without the exact username or email in loopback"
 description: "The built-in `User` model's `login` method allows search criteria objects to be passed as values for its `email`, `username`, and `realm` parameters.
 
   Using conditional properties like `neq` and `regexp`, an unspecific but valid username or email can be used for trying the weak password.

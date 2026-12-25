@@ -187,7 +187,7 @@
     ],
     "severity": "MEDIUM"
   },
-  "details": "In a Many-to-Many relationship, it was possible for an authenticated user to edit the foreign keys of records to transfer ownership.\n\nFor example, a Physician has many appointments with many patients.\nPhysician 1 can create an appointment with Patient 1 via a POST, as expected.\nPhysician 1 can then update the intermediate record and change the foreign key `physicianId` to that of a different physician via a PUT request.\n\nPhysician 1 will no longer be able to access the record, but Physician 2 now has an appointment that wasn't created by that physician.\n\n### The fix\n\nThe juggler now rejects updates that change a foreign key the user isn't allowed to change.\n`loopback-datasource-juggler` is a default dependency of `loopback`, and `loopback` 3.18.1 requires the fixed version.",
+  "details": "An authenticated user can change the foreign keys of records they own and transfer them to someone else.\n\nIn a Many-to-Many relationship, it was possible for an authenticated user to edit the foreign keys of records to transfer ownership.\n\nFor example, a Physician has many appointments with many patients.\nPhysician 1 can create an appointment with Patient 1 via a POST, as expected.\nPhysician 1 can then update the intermediate record and change the foreign key `physicianId` to that of a different physician via a PUT request.\n\nPhysician 1 will no longer be able to access the record, but Physician 2 now has an appointment that wasn't created by that physician.\n\n### The fix\n\nThe juggler now rejects updates that change a foreign key the user isn't allowed to change.\n`loopback-datasource-juggler` is a default dependency of `loopback`, and `loopback` 3.18.1 requires the fixed version.",
   "id": "LBSEC-20180131-1",
   "modified": "2026-12-20T00:00:00.000Z",
   "published": "2018-01-31T00:00:00.000Z",
@@ -236,5 +236,5 @@
       "type": "CVSS_V3"
     }
   ],
-  "summary": "An authenticated user can change the foreign keys of records they own and transfer them to someone else."
+  "summary": "Record owners can change foreign keys to transfer records in loopback-datasource-juggler"
 }

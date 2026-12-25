@@ -7,7 +7,7 @@ identifiers:
   - "GHSA-j259-6c58-9m58"
   - "LBSEC-20220806-1"
 package_slug: "npm/loopback-connector-postgresql"
-title: "LoopBack Security Advisory 08-06-2022"
+title: "SQL injection through the contains filter in loopback-connector-postgresql"
 description: "When the extended filter property `contains` is permitted to be interpreted by the PostgreSQL connector, it is possible to inject arbitrary SQL, which may affect the confidentiality and integrity of data stored in the connected database.
 
 

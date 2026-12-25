@@ -1,8 +1,9 @@
 // SPDX-FileCopyrightText: LoopBack Contributors
 // SPDX-License-Identifier: MIT
 
-// The title and description a GHSA should have, written from our advisory,
-// and a line diff for when GitHub's differ. The description holds our prose
+// The title and description a GHSA should have, written from our advisory's
+// `title`, description, fix and workaround, and a line diff for when GitHub's
+// differ. The description holds our prose
 // only: GitHub shows the packages, versions, CVSS, CWEs and credits itself.
 
 import type {Advisory} from '../types.ts';
@@ -14,13 +15,14 @@ export interface GhsaText {
 
 export function renderGhsaText(advisory: Advisory): GhsaText {
   const sections = [
+    advisory.summary.trim(),
     section('Description', advisory.description),
     advisory.fix && section('The Fix', advisory.fix),
     advisory.workaround && section('Workaround', advisory.workaround),
     `See [${advisory.id}](${advisory.selfLinks.html}) for how to upgrade.`,
   ];
   return {
-    summary: advisory.summary,
+    summary: advisory.title,
     description: sections.filter(Boolean).join('\n\n'),
   };
 }

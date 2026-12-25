@@ -10,7 +10,7 @@ identifiers:
   - "SNYK-JS-LOOPBACKCONNECTORMONGODB-73555"
   - "LBSEC-20180815-1"
 package_slug: "npm/loopback-connector-mongodb"
-title: "LoopBack Security Advisory 08-15-2018"
+title: "NoSQL injection through $where in loopback-connector-mongodb"
 description: "MongoDB Connector for LoopBack fails to properly sanitize a filter passed to query the database by allowing the dangerous `$where` property to be passed to the MongoDB Driver. The Driver allows the special `$where` property in a filter to execute JavaScript (client can pass in a malicious script) on the database Driver. This is an [intended feature of MongoDB](https://docs.mongodb.com/manual/core/server-side-javascript/) unless [disabled (instructions here)](https://docs.mongodb.com/manual/core/server-side-javascript/#disable-server-side-js).
 
 

@@ -40,17 +40,17 @@
     "references": [
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 08-08-2018 - CSAF Version",
+        "summary": "LBSEC-20180808-1 - CSAF Version",
         "url": "https://security.loopback.io/en/advisories/csaf/2018/lbsec-20180808-1.json"
       },
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 08-08-2018 - HTML Version",
+        "summary": "LBSEC-20180808-1 - HTML Version",
         "url": "https://loopback.io/doc/en/sec/Security-advisory-08-08-2018.html"
       },
       {
         "category": "self",
-        "summary": "LoopBack Security Advisory 08-08-2018 - OSV Version",
+        "summary": "LBSEC-20180808-1 - OSV Version",
         "url": "https://security.loopback.io/en/advisories/osv/2018/lbsec-20180808-1.osv.json"
       },
       {
@@ -59,7 +59,7 @@
         "url": "https://github.com/advisories/GHSA-8wgc-jjvv-cv6v"
       }
     ],
-    "title": "LoopBack Security Advisory 08-08-2018",
+    "title": "Anyone can create an access token for any user in loopback",
     "tracking": {
       "current_release_date": "2026-12-20T00:00:00.000Z",
       "generator": {

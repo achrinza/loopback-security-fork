@@ -3,7 +3,7 @@
 # yaml-language-server: $schema=../../scripts/advisories/advisory.schema.json
 
 id: LBSEC-20180131-1
-title: LoopBack Security Advisory 01-31-2018
+title: 'Record owners can change foreign keys to transfer records in loopback-datasource-juggler'
 status: final
 revisions:
   - number: 1

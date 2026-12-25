@@ -22,9 +22,10 @@
       "pattern": "^LBSEC-[0-9]{8}-[1-9][0-9]*$"
     },
     "title": {
-      "description": "Title without the ID; the ID is prefixed when generating.",
+      "description": "Short title naming the problem and the package, e.g. `SQL injection through the contains filter in loopback-connector-postgresql`. Used as the title of the CSAF, Gemnasium, CVE and GHSA records. Plain text, without the ID.",
       "type": "string",
-      "minLength": 1
+      "minLength": 1,
+      "pattern": "^(?!TODO)"
     },
     "status": {
       "description": "CSAF document status.",
